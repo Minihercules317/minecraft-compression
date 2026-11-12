@@ -1,0 +1,326 @@
+Below is a complete, exact description of a small Minecraft region of size 16x16x16 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..15, y 0..15, z 0..15. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps ids to block states. After `layers`: one section per horizontal layer, bottom to top, headed `y=<n>`. Each section has one text row per z (first row z=0, increasing downward); within a row the cells run x=0,1,2,... left to right, separated by spaces. Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 16 16 16
+origin 0 0 0
+palette
+a minecraft:stone
+b minecraft:deepslate[axis=y]
+c minecraft:air
+d minecraft:lava[level=0]
+e minecraft:tuff
+f minecraft:diorite
+g minecraft:andesite
+h minecraft:granite
+i minecraft:gravel
+j minecraft:moss_block
+k minecraft:deepslate_coal_ore
+l minecraft:dirt
+m minecraft:iron_ore
+n minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]
+o minecraft:copper_ore
+p minecraft:deepslate_iron_ore
+q minecraft:deepslate_diamond_ore
+r minecraft:deepslate_redstone_ore[lit=false]
+layers
+y=0
+i i i b e e e e e e b b b b b d
+i i i b e e e e e e b b b b b b
+d d d d b e e e e d b b b b b b
+d d d d d b b b d d d d d d b b
+b b b d d b b b d d b b b b d d
+b b b d d b b b d d b b b b b b
+b b b d d d d d d d b b b b b b
+b b b d d d d d d d b b b b b b
+b b b d d d d d d b b b b b b b
+b b b d d d d d d b b b b b b b
+b b b d d d d d b b b b b b b b
+b b b d d d d b b b b b b b b b
+b b b d d d d b b b b b b b b b
+d d d d d d d b b b b b b b b b
+d d d d d d b b b b b b b b b b
+d d d d d b b b b b b b b b b b
+y=1
+i i i b e e e e e e b b b b b b
+i i i b e e e e e e b b b b b b
+d d d d b e e e e b b b b b b b
+d d d d d b b b d d d d d d d d
+b b b d d b b b d d d d d j d d
+b b b d d d b d d d b b b b b b
+b b b d d d d d d d b b b b b b
+b b b d d d d d d d b b b b b b
+b b b j d d d d d b b b b b b b
+b b b d d d d j d b b b b b b b
+b b b d d j d d b b b b b b b b
+b b b d j d d b b b b b b b b b
+b b b d d d d b b b b b b b b b
+b b b d d d d b b b b b b b b b
+d d d d d d b b b b b b b b b b
+d d d d d b b b b b b b b b b b
+y=2
+i i c c e e e e e e b b b b b b
+i i c c e e e e e e b b b b b b
+i c c c c e e e e b b b b b b c
+c c c c c b b b b b b b c c c c
+c c b b c c b b b c c c c c b b
+b b b b c n c c c c c c c b b b
+b b b b b c b c c c b b b b b b
+b b b b c c c c c b b b b b b b
+b b b c c c c c c b b b b b b b
+b b b c c c c c c b b b b b b b
+b b b c c c c c b b b b b b b b
+b b b b c c c b b b b b b b b b
+b b b b b b b b b b b b b b b b
+b b b b b c b b b b b b b b b b
+c c b b c c c b b b b b b b b b
+b c c c c c c b b b b b b b b b
+y=3
+c c c c c e e e e e b b b b b b
+c c c c c e e e e e b b b b b b
+b c c c c e e e e b b b b b b c
+b c c b c b b b b b b b b b c c
+c c b b c c c c b b b b c c c b
+c b b b b b b c c c c c c c b b
+b b b b b b b b b c c c c c b b
+b b b b b b b b b b c c c b j b
+c j b b c c c c c c b b b b b b
+c c b b c c c c c b b b b b b b
+b b b b c c c c q b b b b b b b
+b b b b b b r b b b b b b b b b
+b b b b b b b b b b b b b b b b
+b b b b b b b k b b b b b b b b
+c c b b b c c b b b b b b b b b
+b c c b c c c c b b b b b b b c
+y=4
+c c n c c e e e e e b b b b b b
+c c c c c e e e e e b b b b b b
+c c c c c e e e e b b b b b b b
+c c c c c j e e b b b b b b b c
+c c c b c c c c b b b b b b c c
+c c j b b b b b c c b b b b c b
+c b b b b b b b b c c b b b c b
+c c b b b b b b b c c c b c c b
+c c c b b c c c c c c c c c b b
+c c b b c c c c c b b b b b b b
+b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b
+b b b b b b b k k b b b b b b b
+c b b b b b b b b b b b b b b c
+c c c b c c c b b b b b b b b c
+y=5
+b b e c c e e e e e b b b b b b
+b b e c c e e e e e b b b b b b
+c c c c c e e e e e b b b b b b
+c c c c c c e e e b b b b b b b
+c c c c c c c c b b b b b b b c
+c c c c b b b c c b b b b b b c
+c c c c b b b b c b b b p b c c
+c c c c b b b b c c b b p b c b
+c c c c b b b b c c c c c c c b
+c c c c b b b b b b c c c c b b
+b b b b b b b b b b b b b b b c
+b b b b b b b b b b b b b b b c
+b b b b b b b b b b b b b b j c
+b b b b b b b b b b b b b b b c
+b b b b b b b b b b b b b b b c
+c c c c b b b b k k b b b b b c
+y=6
+a a e c c c e e e e b b b b a a
+e e e n c c e e e e b b b b a a
+b b c c c e e e e e b b b b b b
+c c c c c c e e e b b b b b b b
+c c c c c c c c a a a b b b b b
+c c c c c a a c c a a b b b b c
+c c c c f f a c c a a b b b b c
+c c c c b b b c c b b b b b c c
+c c c c c b b b c c c b b b c c
+b c c c b b b b b c c c c c c c
+b b b b b b b b b b b b b b c c
+b b b b b b b b b b b b b b c c
+b b b b b b b b b b k b b b c b
+b b b b b b b b k b k b b b b c
+b b b b b b b b k b b b b b e c
+c c c c b b b b k b b b b b b c
+y=7
+a a a a c c e e e e b b a a l a
+a a a a c c e e e e b b a a a a
+a a a a c c a a a a a a a a a a
+b b b a c c a a a a a a a b b b
+b b b a a c c c a a a a a b b b
+b b b a a a c c a a a a a b b c
+c c c f f f f c c a a a a b b c
+c c n f f f f c c f a a b b b c
+c c c f f f f c c c b b b b b c
+g g f b b b b b b c c b b a c c
+g g g b b b b b b b c c c c c c
+g g b b b b b b b b b b b a c a
+b b b b b b b b b b k b b b c b
+b b b b b b b b b b b b b b c b
+b b b b b b b b b b b b b c c e
+b b c c c b b b b b b c c c c c
+y=8
+a a a a c a a a a a a a a a a a
+a a a a c a a a a a a a a a a a
+a a a a c c a a a a a a a a a a
+a a a a a c a a a a a a a a a a
+b b a a a c c a a a a a a a b b
+b b a a a a c c a a a a a a b b
+b b f f f f c c a a a a a a b b
+b f f f f f f c c a a a a a a b
+f f f f f f a a c c a a a a a c
+g g f a a a a a c c c a a a a c
+g g a a a a a j c c c a a a a a
+g g g a a a a a c n c c c c a a
+g g g a a a a l c c c c c c a a
+g g g g a a l l c c c c c c a a
+b b b c a a l j c c c a a a e e
+b b c c c a l c c c a a a b e e
+y=9
+a a a a c a a a a a a a a a a a
+a a a a c a a a a a a a a a a a
+a a a a a c a a a a a a a a a a
+a a a a a c a a a a a a a a a a
+a a a a a c c a a a a a a a a a
+a a a a a a c c a a a a a a a a
+a a a a a a c c a a a a a a a a
+g a a a a a c c a a a a a a a a
+g a a a a a a c c a a a a a a a
+g g a a a a a a c c a a a a a a
+g g a a a a a c c c a a a a a a
+g g a a m a a c c a a a a a a a
+g g g a j a a c a a a a a a a a
+g g g c c j a c a a a a a a a a
+g g c c c a l c l a a a a a a a
+g g c c c c c c m a a a a a a a
+y=10
+a a a a c a a a a a a a a a a a
+a a a a c a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a c a a a a a a a a a a
+a a a a a c a a a a a a a a a a
+a a a a a c c a a a a a a a a a
+g a a a a c c a a a a a a a a a
+g g a a a c c a a a a a a a a a
+g g a a a c c c a a a a a a a a
+g a a a a a c c a a a a a a a a
+g a a c c c c c a a a a a a a a
+a a c c c c c c a a a a a a a a
+f a c c c c c a a a a a a a a a
+f f c c c c c c a a a a a a a a
+f f c c c c c c a a a a a a a a
+f c c c c c c c m a a a a a a a
+y=11
+a a a c c a a a a a a a a a a a
+a a a a c a a a a a a a a a a a
+a a a a c a a a a a a a a a a a
+a a a a a c a a a a a a a a a a
+a a a a a c a a a a a a a a a a
+a a a a a c c a a a a a a a a a
+g g a a a a c a a a a a a a a a
+g g a a a c c a a a a a a a a a
+g g a a a c c a a a a a a a a a
+g a a a a c c a a a a a a a a a
+a a a a c c c a a a a a a a a a
+a a c c c c a a a a a a a a a a
+f a c c c c a a a a a m a a a a
+f c c c c c c h h a a m m a a a
+f c c c n c c h h a a a m m a a
+c c c a c c c c h a a a a a a a
+y=12
+a a a c c a a a a a a a c a a a
+a a a a c a a a a a a a c a a a
+a a a a c a a a a a a a c a a a
+a a a a a c a a a a a a a a a a
+a a a a a c a a a a a a a a a a
+a a a a a a c a a a a a a a a a
+g g a a a a c c a a a a a a a a
+g g g a a c c a a a a a a a a a
+g g a a a c c a a a a a a a a a
+g a a a a c a a a a a a a a a a
+a a a a c c a a a a a a a a a a
+a a c c c a a a a a a a a a a a
+a a c a a j a h a a a a a a a a
+f c c a a h h h h a a a a a a a
+f c c a a c c h h a a a a f f f
+c c c a c c c c h a c c a f f f
+y=13
+i i a c c a a a o o a a a a a a
+i a a a c a a a a a a a a a a a
+a a a a c a a a a a a a c a a a
+a a a a c c a a a a a a a a a a
+a a a a a c a a a a a a a a a a
+g a a a a c c a a a a a a a a a
+g g g a a c c a a a a a a a a a
+g g g a a c c a a a a a a a a a
+g g g a a c a a a a a a a a a a
+a a a a a c a a a a a a a a a a
+a a a a c c a a a a a a a a a a
+a a c c c c a a a a a a a a a a
+a a c c c c h h h a a a a a a a
+f f c c c c c h h a a a a f f a
+f c c c c c c h h h a f f f f f
+c c c c c c c c h h a a f f f f
+y=14
+i i a a c c a a a o a a a a a a
+i a a c c a a a a a a a a a a a
+a a a c c a a a a a a a a a a a
+a a a c c a a a a a a a a a a a
+a a a c c a a a a a a a a a a a
+g a j a c c a a a a a a a a a a
+g g g a c c a a a a a a a a a a
+g g g a c c a a a a a a a a a a
+g g g a c c a a a a a a a a a a
+c a a a a c c a a a a a a a a a
+c a a a a n c a a a a a a a a a
+a a a a a c c c a a a a a a a a
+a a a c c c c c h a a a a a a a
+f f f c c c c c h a a a a f f a
+f f c n c c c c h h a f f f f f
+c c c c c c c c h h a f f f f f
+y=15
+i a a a c c a a a a a a a a a a
+a a a c c c a a a a a a a a a a
+a a c c c a a a a a a a a a a a
+a c c c a a a a a a a a a a a a
+a c c c a a a a a a a a a a a a
+g c c c a a a a a a a a a a a a
+c c c c c a a a a a a a a a a a
+c c c c c a a a a a a a a a a c
+c c g a c c a a a a a a a a a c
+c c a a a c c a a a a a a a a a
+c a a a a a c c a a a a a a a a
+a a a a a a a c a a a a a a a a
+a a a a a a h c h a a a a a a a
+f f f a a h h c h a a a a a a a
+f f f f a h c c h h a a f f f f
+f f c c c c c c h h a a a f f f
+
+## Questions
+cave-01: What is the exact block state at x=2, y=4, z=0?
+cave-02: What is the exact block state at x=8, y=3, z=10?
+cave-03: What is the exact block state at x=1, y=3, z=8?
+cave-04: What is the exact block state at x=9, y=8, z=10?
+cave-05: How many blocks with id `minecraft:deepslate_coal_ore` (any properties) are in the region?
+cave-06: How many blocks with id `minecraft:gravel` (any properties) are in the region?
+cave-07: Which `minecraft:deepslate_coal_ore` block is nearest to the position x=5, y=1, z=1 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+cave-08: Which `minecraft:iron_ore` block is nearest to the position x=7, y=2, z=7 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+cave-09: Can you get from x=4, y=15, z=1 to x=15, y=5, z=14 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-10: Can you get from x=0, y=2, z=14 to x=12, y=12, z=0 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-11: Can you get from x=12, y=12, z=0 to x=12, y=13, z=2 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-12: Can you get from x=12, y=13, z=2 to x=1, y=2, z=15 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-13: How many `minecraft:air` blocks are inside the box x=4..9, y=4..8, z=4..9 (inclusive)?
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

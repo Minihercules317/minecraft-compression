@@ -1,0 +1,231 @@
+size 24 8 24
+origin 0 0 0
+palette
+air minecraft:air
+a minecraft:smooth_stone
+b gtceu:tin_cable
+c gtceu:cupronickel_coil_block
+d gtceu:heat_proof_casing
+e gtceu:bronze_fluid_pipe
+f gtceu:electric_blast_furnace[facing=north]
+g gtceu:lv_energy_input_hatch[facing=south]
+h gtceu:lv_input_bus[facing=north]
+i gtceu:lv_output_bus[facing=north]
+j gtceu:muffler_hatch[facing=up]
+k gtceu:bronze_drum
+l gtceu:lv_assembler[facing=west]
+m gtceu:lv_bender[facing=east]
+n gtceu:lv_centrifuge[facing=east]
+o gtceu:lv_chemical_reactor[facing=east]
+p gtceu:lv_compressor[facing=east]
+q gtceu:lv_electric_furnace[facing=west]
+r gtceu:lv_electrolyzer[facing=west]
+s gtceu:lv_extruder[facing=west]
+t gtceu:lv_lathe[facing=east]
+u gtceu:lv_macerator[facing=east]
+v gtceu:lv_ore_washer[facing=west]
+w gtceu:lv_wiremill[facing=west]
+x gtceu:kanthal_coil_block
+y gtceu:lv_fluid_solidifier[facing=north]
+z gtceu:lv_steam_turbine[facing=east]
+layers
+y=0
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=1
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+b z b b b b b b b b b b b b b b b b b b b b air air
+b air air air b air air air air b air air air air b air air air air b air air air air
+b air air u b air air air n b air air air u b air air air n b air air air air
+b air air air b air air air air b air air air air b air air air air b air air air air
+b air air air b q air air air b r air air air b air q air air b r air air air
+b air air air b air air air air b air air air air b air air air air b air air air air
+b air air p b air air air o b air air air p b air air air o b air air air air
+b air air air b air air air air b air air air air air air air air air b air air air air
+b air air air b w air air air b v air air air b w air air air b v air air air
+b air air air b air air air air b air air air air b air air air air b air air air air
+b air air m b air air air t b air air air m b air air air t b air air air air
+b air air air b air air air air b air air air air b air air air air b air air air air
+b air air air b l air air air b s air air air b l air air air b s air air air
+b air air air air air y air air air air air air air air air air air air air air air air air
+b k e e e e e e e e e e e e e e e e e e e e k air
+b air air air air air air air air air air air air air air air air air air air air air air air
+b air air air air air air air air air air air air air air air air air air air air air air air
+b air h f i air air air h f i air air air h f i air air air air air air air
+b air d d d air air air d d d air air air d d d air air air air air air air
+b air d g d air air air d g d air air air d g d air air air air air air air
+b b b b b b b b b b b b b b b b b air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+y=2
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air c c c air air air c c c air air air c c c air air air air air air air
+air air c air c air air air c air c air air air c air c air air air air air air air
+air air c c c air air air c c c air air air x c c air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+y=3
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air c c c air air air c c c air air air c c c air air air air air air air
+air air c air c air air air c air air air air air c air c air air air air air air air
+air air c c c air air air c c c air air air c c c air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+y=4
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air d d d air air air d d d air air air d d d air air air air air air air
+air air d j d air air air d j d air air air d j d air air air air air air air
+air air d d d air air air d d d air air air d d d air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+y=5
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+y=6
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+y=7
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air
+air air air air air air air air air air air air air air air air air air air air air air air air

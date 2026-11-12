@@ -1,0 +1,17 @@
+{
+ "arm": "pa_mcmcp_slice",
+ "world": "village",
+ "agent": "a48af65eee927b94a",
+ "model": "claude-sonnet-5-5",
+ "completed": true,
+ "api_responses": 3,
+ "resumed_after_limit": true,
+ "tool_calls": 0,
+ "input_tokens": 105300,
+ "output_tokens": 1518,
+ "real_prompt_tokens_as_read": 8372,
+ "proxy_prompt_tokens_as_read": 3929,
+ "proxy_prompt_tokens_raw": 3875,
+ "protocol_violations": [],
+ "seen_ok": true
+}

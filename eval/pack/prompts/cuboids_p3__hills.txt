@@ -1,0 +1,123 @@
+Below is a complete, exact description of a small Minecraft region of size 16x16x16 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..15, y 0..15, z 0..15. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps ids to block states. After `boxes`: `default <id>` fills the whole box first. Then groups: a line with just a palette id, followed by boxes of that block, one per line, written as digits only. Read the digits three at a time; each group of three is one zero-padded number. A line of 18 digits is a box `x1 x2 y1 y2 z1 z2` (inclusive ranges, so `000015004004002003` is x 0..15, y 4, z 2..3). A line of 9 digits is the single cell `x y z`. Groups are applied IN ORDER and a later box OVERWRITES earlier ones: the block at a cell is given by the LAST box that contains it (or the default if none does). Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 16 16 16
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:sand
+c minecraft:stone
+d minecraft:deepslate[axis=y]
+e minecraft:bedrock
+f minecraft:dirt
+g minecraft:water[level=0]
+h minecraft:grass_block[snowy=false]
+i minecraft:deepslate_coal_ore
+j minecraft:deepslate_diamond_ore
+k minecraft:gold_ore
+l minecraft:dandelion
+m minecraft:deepslate_redstone_ore[lit=false]
+boxes
+default a
+b
+000014003007008015
+000014004007000015
+009014008008000004
+010014008008005015
+009014008008008014
+c
+011015001004000015
+010015001004012015
+006015002003000015
+004015002002010015
+002015002002011015
+000015002002012015
+002015003003000007
+000015003003003007
+003015003003008008
+004015003003009011
+005015003003012014
+009015004004000004
+010015004004005015
+009015004004008014
+015015005005000015
+014015005005007014
+013015005005009014
+012015005005010013
+011015005005012012
+d
+000010001001000011
+014015001001000015
+011015001001002010
+000009001001012015
+010010001001014015
+000005002002000009
+006006002002002008
+008009002002003008
+010014002002004008
+007014002002006008
+000003002002010010
+001002011
+000001002002013015
+002003002002014015
+004002015
+000001003003000002
+011012003003006006
+e
+000015000000000015
+f
+015015006008000015
+014015006008007014
+013015006008009014
+012015006008010013
+011015006008012012
+g
+000002007007008015
+003003007007009015
+004004007007012015
+005007015
+h
+015015009009000015
+014015009009007014
+013015009009009014
+012015009009010013
+011015009009012012
+i
+006006001001004005
+007007002002003005
+006007002002005005
+j
+010010001001007008
+k
+011012004004007007
+l
+013010009
+m
+000002011
+
+## Questions
+hills-01: What is the exact block state at x=14, y=9, z=12?
+hills-02: What is the exact block state at x=11, y=7, z=12?
+hills-03: What is the exact block state at x=0, y=1, z=11?
+hills-04: What is the exact block state at x=8, y=2, z=15?
+hills-05: How many blocks with id `minecraft:dirt` (any properties) are in the region?
+hills-06: How many blocks with id `minecraft:deepslate_coal_ore` (any properties) are in the region?
+hills-07: In the vertical column x=3, z=12, what is the y of the highest block that is not `minecraft:air`?
+hills-08: In the vertical column x=10, z=5, what is the y of the highest block that is not `minecraft:air`?
+hills-09: In the vertical column x=14, z=14, what is the y of the highest block that is not `minecraft:air`?
+hills-10: Which `minecraft:deepslate_coal_ore` block is nearest to the position x=2, y=10, z=6 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+hills-11: Give the bounding box of all `minecraft:water` blocks (any properties) as [xmin,ymin,zmin,xmax,ymax,zmax].
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

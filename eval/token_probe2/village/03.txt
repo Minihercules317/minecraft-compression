@@ -1,0 +1,26 @@
+size 24 16 16
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:stone
+c minecraft:dirt
+d minecraft:grass_block[snowy=false]
+e minecraft:stone_bricks
+f minecraft:oak_planks
+g minecraft:oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+h minecraft:oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+i minecraft:rail[shape=east_west,waterlogged=false]
+j minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+k minecraft:oak_log[axis=y]
+l minecraft:gravel
+m minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+n minecraft:wall_torch[facing=south]
+o minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+p minecraft:chest[facing=west,type=single,waterlogged=false]
+q minecraft:crafting_table
+r minecraft:furnace[facing=west,lit=false]
+s minecraft:oak_door[facing=east,half=lower,hinge=left,open=false,powered=false]
+t minecraft:oak_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+u minecraft:wall_torch[facing=north]
+stream
+b648 a j a3 j a3 j a3 j l a2 j a3 j a2 i14 l i9 a j a3 j a3 j a3 j l a2 j a3 j a2 b48 c264 a j a n a j a3 n a3 j l n a j a3 n a16 l a10 j a3 j a3 j a3 j l a2 j a3 j a2 c312 a f a3 f a3 f a3 f l a2 f a3 f a3 f a3 f a3 f a3 f l a2 f a3 f a3 f a3 f a3 f a3 f l a2 f a3 f a2 c48 d50 e9 d15 e f7 e d15 e f7 e d15 e f7 e d15 e f7 e d15 e f7 e d15 e9 d181 a50 k e7 k a15 e a6 q e a15 e a6 r e a15 s a7 e a15 e a7 e a15 e a6 p e a15 k e7 k a231 k e m e m e m e k a15 e a7 e a15 e a7 o a15 t a7 e a15 e a7 o a15 e a7 e a15 k e m e m e m e k a231 k e7 k a15 e a7 e a15 e a7 e a15 e a7 e a15 e a7 e a15 e u a6 e a15 k e7 k a231 k e7 k a15 e a7 e a15 e a7 e a15 e a7 e a15 e a7 e a15 e a7 e a15 k e7 k a206 h11 a14 e9 a15 e a7 e a15 e a7 e a15 e a7 e a15 e a7 e a15 e a7 e a15 e9 a14 g11 a205 h11 a14 e a7 e a15 e a7 e a15 e a7 e a15 e a7 e a15 e a7 e a14 g11 a253 h11 a14 e a7 e a15 e a7 e a15 e a7 e a14 g11 a301 h11 a37 g11 a349 f11 a1020

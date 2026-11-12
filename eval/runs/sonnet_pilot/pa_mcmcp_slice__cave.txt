@@ -1,0 +1,16 @@
+SEEN: 15|DD......ggsssDDD"]}]}
+
+ANSWERS
+cave-01: "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]"
+cave-02: "minecraft:deepslate_diamond_ore"
+cave-03: "minecraft:moss_block"
+cave-04: "minecraft:air"
+cave-05: 11
+cave-06: 24
+cave-07: [7,3,13]
+cave-08: [4,9,11]
+cave-09: true
+cave-10: false
+cave-11: true
+cave-12: false
+cave-13: 69

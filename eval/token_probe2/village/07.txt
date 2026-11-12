@@ -1,0 +1,112 @@
+size 24 16 16
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:stone
+c minecraft:dirt
+d minecraft:grass_block[snowy=false]
+e minecraft:stone_bricks
+f minecraft:oak_planks
+g minecraft:oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+h minecraft:oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+i minecraft:rail[shape=east_west,waterlogged=false]
+j minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+k minecraft:oak_log[axis=y]
+l minecraft:gravel
+m minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+n minecraft:wall_torch[facing=south]
+o minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+p minecraft:chest[facing=west,type=single,waterlogged=false]
+q minecraft:crafting_table
+r minecraft:furnace[facing=west,lit=false]
+s minecraft:oak_door[facing=east,half=lower,hinge=left,open=false,powered=false]
+t minecraft:oak_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+u minecraft:wall_torch[facing=north]
+boxes
+default a
+b
+000023000000000015
+000023001001000010
+000023001001014015
+c
+000023002003000010
+000023002003014015
+d
+000023004004000015
+e
+002010004004002008
+003010005010002002
+002002005010003008
+010010005010003008
+003010005010008008
+002010009010002002
+002002011011004007
+010010011011004007
+f
+001001003003011013
+005005003003011013
+009009003003011013
+013014003003011013
+017017003003011013
+021021003003011013
+003009004004003007
+001011013013005005
+g
+001011009009009009
+001011010010008008
+001011011011007007
+001011012012006006
+h
+001011009009001001
+001011010010002002
+001011011011003003
+001011012012004004
+i
+000023001001012012
+j
+001001001002011011
+005005001002011011
+009009001002011011
+013014001002011011
+017017001002011011
+021021001002011011
+001001001002013013
+005005001002013013
+009009001002013013
+013014001002013013
+017017001002013013
+021021001002013013
+k
+002002005008002002
+010010005008002002
+002002005008008008
+010010005008008008
+l
+014014001003011013
+m
+004006002
+006006002
+008006002
+004006008
+006006008
+008006008
+n
+003002011
+009002011
+015002011
+021002011
+o
+010006004
+010006006
+p
+009005007
+q
+009005003
+r
+009005004
+s
+002005005
+t
+002006005
+u
+003007007

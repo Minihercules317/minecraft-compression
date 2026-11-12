@@ -1,0 +1,297 @@
+size 24 16 16
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:stone
+c minecraft:dirt
+d minecraft:grass_block[snowy=false]
+e minecraft:stone_bricks
+f minecraft:oak_planks
+g minecraft:oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+h minecraft:oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+i minecraft:rail[shape=east_west,waterlogged=false]
+j minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+k minecraft:oak_log[axis=y]
+l minecraft:gravel
+m minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+n minecraft:wall_torch[facing=south]
+o minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+p minecraft:chest[facing=west,type=single,waterlogged=false]
+q minecraft:crafting_table
+r minecraft:furnace[facing=west,lit=false]
+s minecraft:oak_door[facing=east,half=lower,hinge=left,open=false,powered=false]
+t minecraft:oak_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+u minecraft:wall_torch[facing=north]
+layers
+y=0
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+y=1
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+a j a a a j a a a j a a a j l a a j a a a j a a
+i i i i i i i i i i i i i i l i i i i i i i i i
+a j a a a j a a a j a a a j l a a j a a a j a a
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+y=2
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+a j a n a j a a a n a a a j l n a j a a a n a a
+a a a a a a a a a a a a a a l a a a a a a a a a
+a j a a a j a a a j a a a j l a a j a a a j a a
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+y=3
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+a f a a a f a a a f a a a f l a a f a a a f a a
+a f a a a f a a a f a a a f l a a f a a a f a a
+a f a a a f a a a f a a a f l a a f a a a f a a
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+y=4
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d e e e e e e e e e d d d d d d d d d d d d d
+d d e f f f f f f f e d d d d d d d d d d d d d
+d d e f f f f f f f e d d d d d d d d d d d d d
+d d e f f f f f f f e d d d d d d d d d d d d d
+d d e f f f f f f f e d d d d d d d d d d d d d
+d d e f f f f f f f e d d d d d d d d d d d d d
+d d e e e e e e e e e d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+y=5
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a k e e e e e e e k a a a a a a a a a a a a a
+a a e a a a a a a q e a a a a a a a a a a a a a
+a a e a a a a a a r e a a a a a a a a a a a a a
+a a s a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a p e a a a a a a a a a a a a a
+a a k e e e e e e e k a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=6
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a k e m e m e m e k a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a o a a a a a a a a a a a a a
+a a t a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a o a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a k e m e m e m e k a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=7
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a k e e e e e e e k a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e u a a a a a a e a a a a a a a a a a a a a
+a a k e e e e e e e k a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=8
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a k e e e e e e e k a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a k e e e e e e e k a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=9
+a a a a a a a a a a a a a a a a a a a a a a a a
+a h h h h h h h h h h h a a a a a a a a a a a a
+a a e e e e e e e e e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e e e e e e e e e a a a a a a a a a a a a a
+a g g g g g g g g g g g a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=10
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a h h h h h h h h h h h a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a g g g g g g g g g g g a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=11
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a h h h h h h h h h h h a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a g g g g g g g g g g g a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=12
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a h h h h h h h h h h h a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a g g g g g g g g g g g a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=13
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a f f f f f f f f f f f a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=14
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=15
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a

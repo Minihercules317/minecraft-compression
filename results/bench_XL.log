@@ -1,0 +1,131 @@
+terrain-XL     grid            bytes=  2098584 cl100k= 1057308 o200k= 1057309 claude_legacy= 1057370 enc=   19.7ms dec=   33.8ms exact
+terrain-XL     grid_packed     bytes=  1058027 cl100k=  237732 o200k=  236443 claude_legacy=  180209 enc=   18.2ms dec=   44.9ms exact
+terrain-XL     rle_rows        bytes=   153055 cl100k=   90204 o200k=   90205 claude_legacy=   90266 enc=   39.4ms dec=   19.3ms exact
+terrain-XL     rle_rows_dedup  bytes=   138305 cl100k=   81733 o200k=   81734 claude_legacy=   81795 enc=   36.8ms dec=   17.4ms exact
+terrain-XL     rle_flat        bytes=   124374 cl100k=   68106 o200k=   68107 claude_legacy=   68169 enc=    9.4ms dec=   12.0ms exact
+terrain-XL     cuboids         bytes=   399701 cl100k=  262345 o200k=  262346 claude_legacy=  201867 enc=  400.0ms dec=   25.5ms exact
+terrain-XL     cuboids_paint   bytes=   196371 cl100k=  127311 o200k=  127312 claude_legacy=   98071 enc=  113.0ms dec=   12.4ms exact
+terrain-XL     octree          bytes=   385953 cl100k=  192703 o200k=  192704 claude_legacy=  192765 enc=  141.6ms dec=   55.0ms exact
+terrain-XL     hybrid          bytes=   143707 cl100k=   82463 o200k=   82464 claude_legacy=   81513 enc=  326.8ms dec=   14.6ms exact
+terrain-XL     zlib_b64        bytes=    52442 cl100k=   36983 o200k=   35515 claude_legacy=   37165 enc=  103.1ms dec=    2.1ms exact
+terrain-XL     grid_words      bytes=  4548746 cl100k= 1074066 o200k= 1074067 claude_legacy= 1074128 enc=   23.8ms dec=   53.1ms exact
+terrain-XL     cuboids_paint_words bytes=   196427 cl100k=  127321 o200k=  127322 claude_legacy=   98081 enc=  114.6ms dec=   12.1ms exact
+terrain-XL     cuboids_paint_dpal bytes=   196209 cl100k=  127278 o200k=  127279 claude_legacy=   98023 enc=  111.8ms dec=   12.2ms exact
+terrain-XL     rle_rows_dedup_dpal bytes=   138143 cl100k=   81700 o200k=   81701 claude_legacy=   81747 enc=   34.9ms dec=   17.0ms exact
+terrain-XL     hybrid_dpal     bytes=   143545 cl100k=   82430 o200k=   82431 claude_legacy=   81465 enc=  327.2ms dec=   14.6ms exact
+terrain-XL     hybrid_boxes_rows bytes=   165168 cl100k=  122479 o200k=  122480 claude_legacy=  112844 enc=  318.7ms dec=   22.1ms exact
+terrain-XL     hybrid_boxes_grid bytes=   192271 cl100k=  155514 o200k=  155515 claude_legacy=  120939 enc=  200.9ms dec=   15.7ms exact
+terrain-XL     hybrid_s32      bytes=   133274 cl100k=   73934 o200k=   73935 claude_legacy=   73878 enc=  225.6ms dec=   13.0ms exact
+terrain-XL     dotgrid         bytes=   698616 cl100k=  143928 o200k=  142710 claude_legacy=  130127 enc=   16.4ms dec=   27.0ms exact
+terrain-XL     cuboids_p3      bytes=   258766 cl100k=   96025 o200k=   96026 claude_legacy=  111107 enc=  128.6ms dec=   12.0ms exact
+terrain-XL     pa_mcmcp_boxes  bytes=   691137 cl100k=  424375 o200k=  424377 claude_legacy=  424434 enc=  396.5ms dec=   15.9ms exact
+terrain-XL     pa_mcmcp_slice  bytes=  1110072 cl100k=  299871 o200k=  225460 claude_legacy=  231172 enc=   30.4ms dec=   48.5ms exact
+terrain-XL     pa_mcagent_layers bytes=  1065853 cl100k=  153454 o200k=  115558 claude_legacy=  150825 enc=   29.6ms dec=   58.4ms LOSSY 49.70% cells exact
+terrain-XL     pa_mcagent_layers+states bytes=  1066079 cl100k=  155393 o200k=  117498 claude_legacy=  153393 enc=   27.5ms dec=   58.5ms LOSSY 49.72% cells exact
+terrain-XL     pa_mcpfm_layers bytes=   209831 cl100k=  129029 o200k=  129029 claude_legacy=  160113 enc=   32.6ms dec=   16.4ms LOSSY 81.65% cells exact
+terrain-XL     pa_mcpfm_layers+states bytes=   215305 cl100k=  131364 o200k=  131366 claude_legacy=  165376 enc=   30.8ms dec=   17.7ms exact
+caves-XL       grid            bytes=  2098192 cl100k= 1057254 o200k= 1057257 claude_legacy= 1057297 enc=   18.7ms dec=   32.3ms exact
+caves-XL       grid_packed     bytes=  1057808 cl100k=  371898 o200k=  363071 claude_legacy=  347133 enc=   20.9ms dec=   45.5ms exact
+caves-XL       rle_rows        bytes=   674338 cl100k=  424158 o200k=  424161 claude_legacy=  424201 enc=   53.3ms dec=   83.3ms exact
+caves-XL       rle_rows_dedup  bytes=   674338 cl100k=  424158 o200k=  424161 claude_legacy=  424201 enc=   54.4ms dec=   81.0ms exact
+caves-XL       rle_flat        bytes=   667069 cl100k=  411045 o200k=  411048 claude_legacy=  411088 enc=   27.3ms dec=   67.4ms exact
+caves-XL       cuboids         bytes=  1660742 cl100k= 1086821 o200k= 1086824 claude_legacy=  825788 enc= 1166.3ms dec=  110.8ms exact
+caves-XL       cuboids_paint   bytes=  1121183 cl100k=  731463 o200k=  731466 claude_legacy=  569784 enc=  407.7ms dec=   67.7ms exact
+caves-XL       octree          bytes=  1682374 cl100k=  841054 o200k=  841057 claude_legacy=  841097 enc=  473.2ms dec=  226.4ms exact
+caves-XL       hybrid          bytes=   881348 cl100k=  442024 o200k=  438460 claude_legacy=  434869 enc=  907.1ms dec=   69.9ms exact
+caves-XL       zlib_b64        bytes=   271588 cl100k=  196430 o200k=  188315 claude_legacy=  196852 enc=  978.3ms dec=    2.7ms exact
+caves-XL       grid_words      bytes=  4725626 cl100k= 1265126 o200k= 1215556 claude_legacy= 1265169 enc=   25.7ms dec=   54.7ms exact
+caves-XL       cuboids_paint_words bytes=  1121255 cl100k=  731477 o200k=  731480 claude_legacy=  569798 enc=  416.6ms dec=   67.5ms exact
+caves-XL       cuboids_paint_dpal bytes=  1121183 cl100k=  731463 o200k=  731466 claude_legacy=  569784 enc=  407.7ms dec=   67.6ms exact
+caves-XL       rle_rows_dedup_dpal bytes=   674338 cl100k=  424158 o200k=  424161 claude_legacy=  424201 enc=   55.0ms dec=   80.4ms exact
+caves-XL       hybrid_dpal     bytes=   881348 cl100k=  442024 o200k=  438460 claude_legacy=  434869 enc=  904.8ms dec=   68.5ms exact
+caves-XL       hybrid_boxes_rows bytes=   768856 cl100k=  547877 o200k=  547880 claude_legacy=  547151 enc=  771.0ms dec=  115.8ms exact
+caves-XL       hybrid_boxes_grid bytes=   957832 cl100k=  790640 o200k=  790643 claude_legacy=  616318 enc=  538.9ms dec=   79.1ms exact
+caves-XL       hybrid_s32      bytes=  1087423 cl100k=  408108 o200k=  399285 claude_legacy=  386602 enc=  702.3ms dec=   55.4ms exact
+caves-XL       dotgrid         bytes=  1083536 cl100k=  356459 o200k=  347649 claude_legacy=  351168 enc=   19.2ms dec=   40.4ms exact
+caves-XL       cuboids_p3      bytes=  1451871 cl100k=  537883 o200k=  537886 claude_legacy=  618979 enc=  516.0ms dec=   67.2ms exact
+caves-XL       pa_mcmcp_boxes  bytes=  2664998 cl100k= 1641073 o200k= 1641077 claude_legacy= 1641118 enc= 1046.0ms dec=   70.3ms exact
+caves-XL       pa_mcmcp_slice  bytes=  1109529 cl100k=  431023 o200k=  387233 claude_legacy=  397531 enc=   35.0ms dec=   50.0ms exact
+caves-XL       pa_mcagent_layers bytes=  1065860 cl100k=  312166 o200k=  305655 claude_legacy=  317630 enc=   30.4ms dec=   58.9ms LOSSY 60.57% cells exact
+caves-XL       pa_mcagent_layers+states bytes=  1065917 cl100k=  312180 o200k=  305670 claude_legacy=  317646 enc=   28.6ms dec=   59.1ms LOSSY 60.74% cells exact
+caves-XL       pa_mcpfm_layers bytes=   885039 cl100k=  625963 o200k=  625966 claude_legacy=  776587 enc=   44.8ms dec=   82.6ms LOSSY 70.39% cells exact
+caves-XL       pa_mcpfm_layers+states bytes=   885133 cl100k=  625988 o200k=  625993 claude_legacy=  776619 enc=   44.4ms dec=   82.5ms exact
+structures-XL  grid            bytes=  2098723 cl100k= 1057385 o200k= 1057395 claude_legacy= 1057474 enc=   20.5ms dec=   31.2ms exact
+structures-XL  grid_packed     bytes=  1058336 cl100k=  177796 o200k=  177306 claude_legacy=  123321 enc=   20.1ms dec=   44.6ms exact
+structures-XL  rle_rows        bytes=    50247 cl100k=   29667 o200k=   29677 claude_legacy=   29756 enc=   36.3ms dec=    6.0ms exact
+structures-XL  rle_rows_dedup  bytes=     8855 cl100k=    4927 o200k=    4937 claude_legacy=    5016 enc=   17.0ms dec=    1.3ms exact
+structures-XL  rle_flat        bytes=    11107 cl100k=    5778 o200k=    5788 claude_legacy=    5868 enc=    6.1ms dec=    1.3ms exact
+structures-XL  cuboids         bytes=     9392 cl100k=    5976 o200k=    5986 claude_legacy=    4559 enc=   29.9ms dec=    1.2ms exact
+structures-XL  cuboids_paint   bytes=     7852 cl100k=    4920 o200k=    4930 claude_legacy=    3781 enc=   42.9ms dec=    0.7ms exact
+structures-XL  octree          bytes=    65297 cl100k=   32381 o200k=   32391 claude_legacy=   32470 enc=   32.5ms dec=    9.8ms exact
+structures-XL  hybrid          bytes=    13248 cl100k=    8169 o200k=    8179 claude_legacy=    6726 enc=   57.6ms dec=    1.3ms exact
+structures-XL  zlib_b64        bytes=     6218 cl100k=    2613 o200k=    2578 claude_legacy=    2765 enc=   11.5ms dec=    2.7ms exact
+structures-XL  grid_words      bytes=  4665213 cl100k= 1061707 o200k= 1062166 claude_legacy= 1061796 enc=   23.3ms dec=   57.0ms exact
+structures-XL  cuboids_paint_words bytes=     7906 cl100k=    4928 o200k=    4940 claude_legacy=    3789 enc=   44.1ms dec=    0.9ms exact
+structures-XL  cuboids_paint_dpal bytes=     7667 cl100k=    4875 o200k=    4883 claude_legacy=    3720 enc=   45.5ms dec=    0.9ms exact
+structures-XL  rle_rows_dedup_dpal bytes=     8670 cl100k=    4882 o200k=    4890 claude_legacy=    4955 enc=   16.5ms dec=    1.2ms exact
+structures-XL  hybrid_dpal     bytes=    13063 cl100k=    8124 o200k=    8132 claude_legacy=    6665 enc=   57.9ms dec=    1.5ms exact
+structures-XL  hybrid_boxes_rows bytes=    14929 cl100k=    9897 o200k=    9907 claude_legacy=    7979 enc=   57.6ms dec=    1.5ms exact
+structures-XL  hybrid_boxes_grid bytes=    14934 cl100k=   10069 o200k=   10079 claude_legacy=    7801 enc=   72.4ms dec=    1.3ms exact
+structures-XL  hybrid_s32      bytes=     8576 cl100k=    5419 o200k=    5429 claude_legacy=    4493 enc=   46.8ms dec=    1.0ms exact
+structures-XL  dotgrid         bytes=    48638 cl100k=    5901 o200k=    5779 claude_legacy=    6303 enc=    9.7ms dec=    2.1ms exact
+structures-XL  cuboids_p3      bytes=     9909 cl100k=    3688 o200k=    3698 claude_legacy=    4102 enc=   47.6ms dec=    0.8ms exact
+structures-XL  pa_mcmcp_boxes  bytes=    18945 cl100k=   11205 o200k=   11216 claude_legacy=   11284 enc=   35.4ms dec=    0.6ms exact
+structures-XL  pa_mcmcp_slice  bytes=  1110622 cl100k=  180120 o200k=  123018 claude_legacy=  128610 enc=   29.2ms dec=   48.4ms exact
+structures-XL  pa_mcagent_layers bytes=  1065864 cl100k=   93758 o200k=   63286 claude_legacy=   49357 enc=   29.9ms dec=   58.7ms LOSSY 73.19% cells exact
+structures-XL  pa_mcagent_layers+states bytes=  1066332 cl100k=   93925 o200k=   63455 claude_legacy=   49541 enc=   28.0ms dec=   58.5ms LOSSY 73.21% cells exact
+structures-XL  pa_mcpfm_layers bytes=    87351 cl100k=   43311 o200k=   43318 claude_legacy=   44771 enc=   30.7ms dec=    4.7ms LOSSY 98.43% cells exact
+structures-XL  pa_mcpfm_layers+states bytes=    88098 cl100k=   43524 o200k=   43535 claude_legacy=   45023 enc=   29.6ms dec=    4.8ms exact
+industrial-XL  grid            bytes=  2098594 cl100k= 1057419 o200k= 1057420 claude_legacy= 1057492 enc=   19.7ms dec=   31.3ms exact
+industrial-XL  grid_packed     bytes=  1058196 cl100k=  151380 o200k=  150680 claude_legacy=   87283 enc=   21.1ms dec=   45.0ms exact
+industrial-XL  rle_rows        bytes=    64034 cl100k=   37841 o200k=   37842 claude_legacy=   37914 enc=   36.7ms dec=    7.8ms exact
+industrial-XL  rle_rows_dedup  bytes=    23106 cl100k=   13469 o200k=   13470 claude_legacy=   13542 enc=   11.2ms dec=    3.0ms exact
+industrial-XL  rle_flat        bytes=    27932 cl100k=   15051 o200k=   15052 claude_legacy=   15125 enc=    6.3ms dec=    3.1ms exact
+industrial-XL  cuboids         bytes=    23333 cl100k=   16412 o200k=   16413 claude_legacy=   11735 enc=   32.7ms dec=    1.9ms exact
+industrial-XL  cuboids_paint   bytes=    17643 cl100k=   12354 o200k=   12355 claude_legacy=    8651 enc=   38.8ms dec=    1.9ms exact
+industrial-XL  octree          bytes=    98034 cl100k=   48848 o200k=   48849 claude_legacy=   48921 enc=   41.7ms dec=   14.1ms exact
+industrial-XL  hybrid          bytes=    28178 cl100k=   16571 o200k=   16572 claude_legacy=   15269 enc=   68.8ms dec=    3.0ms exact
+industrial-XL  zlib_b64        bytes=     5810 cl100k=    2213 o200k=    2178 claude_legacy=    2328 enc=   10.4ms dec=    3.0ms exact
+industrial-XL  grid_words      bytes=  4116618 cl100k= 1057419 o200k= 1057420 claude_legacy= 1057492 enc=   24.1ms dec=   56.8ms exact
+industrial-XL  cuboids_paint_words bytes=    17651 cl100k=   12354 o200k=   12355 claude_legacy=    8651 enc=   35.0ms dec=    1.8ms exact
+industrial-XL  cuboids_paint_dpal bytes=    17643 cl100k=   12354 o200k=   12355 claude_legacy=    8651 enc=   35.0ms dec=    1.9ms exact
+industrial-XL  rle_rows_dedup_dpal bytes=    23106 cl100k=   13469 o200k=   13470 claude_legacy=   13542 enc=    9.8ms dec=    3.0ms exact
+industrial-XL  hybrid_dpal     bytes=    28178 cl100k=   16571 o200k=   16572 claude_legacy=   15269 enc=   64.8ms dec=    2.9ms exact
+industrial-XL  hybrid_boxes_rows bytes=    25901 cl100k=   19994 o200k=   19995 claude_legacy=   15378 enc=   62.1ms dec=    2.7ms exact
+industrial-XL  hybrid_boxes_grid bytes=    25578 cl100k=   20251 o200k=   20252 claude_legacy=   15059 enc=   58.4ms dec=    2.4ms exact
+industrial-XL  hybrid_s32      bytes=    20897 cl100k=   13478 o200k=   13479 claude_legacy=   11711 enc=   47.2ms dec=    2.3ms exact
+industrial-XL  dotgrid         bytes=    42112 cl100k=   10454 o200k=   10444 claude_legacy=   10800 enc=    6.9ms dec=    1.7ms exact
+industrial-XL  cuboids_p3      bytes=    21517 cl100k=    8490 o200k=    8491 claude_legacy=    9111 enc=   35.9ms dec=    1.5ms exact
+industrial-XL  pa_mcmcp_boxes  bytes=    52840 cl100k=   33987 o200k=   33989 claude_legacy=   34045 enc=   35.6ms dec=    1.4ms exact
+industrial-XL  pa_mcmcp_slice  bytes=  1110492 cl100k=   76599 o200k=   71812 claude_legacy=   81655 enc=   29.0ms dec=   47.7ms exact
+industrial-XL  pa_mcagent_layers bytes=  1065905 cl100k=   46487 o200k=   44192 claude_legacy=   43138 enc=   28.6ms dec=   57.8ms LOSSY 96.18% cells exact
+industrial-XL  pa_mcagent_layers+states bytes=  1066064 cl100k=   46537 o200k=   44242 claude_legacy=   43195 enc=   26.6ms dec=   57.8ms LOSSY 97.75% cells exact
+industrial-XL  pa_mcpfm_layers bytes=   103700 cl100k=   52696 o200k=   52698 claude_legacy=   57431 enc=   29.3ms dec=    6.5ms LOSSY 98.30% cells exact
+industrial-XL  pa_mcpfm_layers+states bytes=   104042 cl100k=   52796 o200k=   52798 claude_legacy=   57538 enc=   27.6ms dec=    6.5ms exact
+modded-XL      grid            bytes=  2638031 cl100k= 1219870 o200k= 1214060 claude_legacy= 1249131 enc=   27.5ms dec=   37.4ms exact
+modded-XL      grid_packed     bytes=  3607998 cl100k=  636522 o200k=  630464 claude_legacy=  484174 enc=   27.8ms dec=   75.2ms exact
+modded-XL      rle_rows        bytes=   720247 cl100k=  269388 o200k=  263964 claude_legacy=  298123 enc=   47.5ms dec=   31.1ms exact
+modded-XL      rle_rows_dedup  bytes=   674907 cl100k=  242974 o200k=  237568 claude_legacy=  271595 enc=   21.3ms dec=   25.6ms exact
+modded-XL      rle_flat        bytes=   682537 cl100k=  246160 o200k=  240736 claude_legacy=  274920 enc=   19.0ms dec=   23.1ms exact
+modded-XL      cuboids         bytes=   776785 cl100k=  370579 o200k=  368887 claude_legacy=  331620 enc=  217.5ms dec=   29.1ms exact
+modded-XL      cuboids_paint   bytes=   704648 cl100k=  317117 o200k=  315425 claude_legacy=  297372 enc=  176.6ms dec=   22.0ms exact
+modded-XL      octree          bytes=   899927 cl100k=  342527 o200k=  336717 claude_legacy=  371812 enc=   97.7ms dec=   53.5ms exact
+modded-XL      hybrid          bytes=   688006 cl100k=  248904 o200k=  243483 claude_legacy=  276891 enc=  224.2ms dec=   22.4ms exact
+modded-XL      zlib_b64        bytes=   537872 cl100k=  190668 o200k=  187855 claude_legacy=  217599 enc=   72.4ms dec=    6.1ms exact
+modded-XL      grid_words      bytes=  4619526 cl100k= 1219864 o200k= 1214046 claude_legacy= 1249138 enc=   31.8ms dec=   61.9ms exact
+modded-XL      cuboids_paint_words bytes=   704648 cl100k=  317117 o200k=  315425 claude_legacy=  297372 enc=  184.9ms dec=   22.1ms exact
+modded-XL      cuboids_paint_dpal bytes=   504117 cl100k=  265775 o200k=  264717 claude_legacy=  231773 enc=  178.5ms dec=   27.3ms exact
+modded-XL      rle_rows_dedup_dpal bytes=   474376 cl100k=  191632 o200k=  186860 claude_legacy=  205996 enc=   25.1ms dec=   31.1ms exact
+modded-XL      hybrid_dpal     bytes=   487475 cl100k=  197562 o200k=  192775 claude_legacy=  211292 enc=  215.1ms dec=   26.9ms exact
+modded-XL      hybrid_boxes_rows bytes=   692864 cl100k=  258476 o200k=  253110 claude_legacy=  286296 enc=  202.3ms dec=   30.4ms exact
+modded-XL      hybrid_boxes_grid bytes=   667683 cl100k=  317449 o200k=  315741 claude_legacy=  297721 enc=  181.7ms dec=   22.7ms exact
+modded-XL      hybrid_s32      bytes=   683382 cl100k=  246525 o200k=  241102 claude_legacy=  275186 enc=  197.1ms dec=   21.2ms exact
+modded-XL      dotgrid         bytes=   792633 cl100k=  264977 o200k=  253764 claude_legacy=  291156 enc=   14.6ms dec=   10.7ms exact
+modded-XL      cuboids_p3      bytes=   798711 cl100k=  274665 o200k=  272973 claude_legacy=  312668 enc=  200.4ms dec=   20.4ms exact
+modded-XL      pa_mcmcp_boxes  bytes=  1418367 cl100k=  678816 o200k=  678709 claude_legacy=  697135 enc=  205.5ms dec=   23.3ms exact
+modded-XL      pa_mcmcp_slice  bytes=  1779223 cl100k=  295769 o200k=  295078 claude_legacy=  322805 enc=   44.7ms dec=   51.5ms LOSSY 94.90% cells exact
+modded-XL      pa_mcagent_layers bytes=  1065965 cl100k=   88019 o200k=   88002 claude_legacy=   88385 enc=   36.8ms dec=   59.1ms LOSSY 94.52% cells exact
+modded-XL      pa_mcagent_layers+states bytes=  1066021 cl100k=   90384 o200k=   90535 claude_legacy=   90872 enc=   34.4ms dec=   58.7ms LOSSY 94.50% cells exact
+modded-XL      pa_mcpfm_layers bytes=   541209 cl100k=  243274 o200k=  242849 claude_legacy=  242108 enc=   35.1ms dec=   25.8ms LOSSY 97.10% cells exact
+modded-XL      pa_mcpfm_layers+states bytes=   996336 cl100k=  394109 o200k=  394002 claude_legacy=  411485 enc=   36.3ms dec=   29.6ms exact
+wrote results/bench_XL.md

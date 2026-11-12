@@ -1,0 +1,16 @@
+SEEN:  c2 h2 a2 f6 c6 h2 a3 f3
+
+ANSWERS
+cave-01: "minecraft:stone"
+cave-02: "minecraft:air"
+cave-03: "minecraft:deepslate[axis=y]"
+cave-04: "minecraft:stone"
+cave-05: 11
+cave-06: 24
+cave-07: [4,2,2]
+cave-08: [4,6,7]
+cave-09: true
+cave-10: true
+cave-11: true
+cave-12: true
+cave-13: 40

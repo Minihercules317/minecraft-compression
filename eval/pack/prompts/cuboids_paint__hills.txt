@@ -1,0 +1,123 @@
+Below is a complete, exact description of a small Minecraft region of size 16x16x16 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..15, y 0..15, z 0..15. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps ids to block states. After `boxes`: `default <id>` fills the whole box first. Then groups: a line with just a palette id, followed by boxes of that block, one per line, written `X Y Z` where each of X, Y, Z is either one number or an inclusive range `a-b` (so `0-15 4 2-3` is the 16x1x2 box x 0..15, y 4, z 2..3). Groups are applied IN ORDER and a later box OVERWRITES earlier ones: the block at a cell is given by the LAST box that contains it (or the default if none does). Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 16 16 16
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:sand
+c minecraft:stone
+d minecraft:deepslate[axis=y]
+e minecraft:bedrock
+f minecraft:dirt
+g minecraft:water[level=0]
+h minecraft:grass_block[snowy=false]
+i minecraft:deepslate_coal_ore
+j minecraft:deepslate_diamond_ore
+k minecraft:gold_ore
+l minecraft:dandelion
+m minecraft:deepslate_redstone_ore[lit=false]
+boxes
+default a
+b
+0-14 3-7 8-15
+0-14 4-7 0-15
+9-14 8 0-4
+10-14 8 5-15
+9-14 8 8-14
+c
+11-15 1-4 0-15
+10-15 1-4 12-15
+6-15 2-3 0-15
+4-15 2 10-15
+2-15 2 11-15
+0-15 2 12-15
+2-15 3 0-7
+0-15 3 3-7
+3-15 3 8
+4-15 3 9-11
+5-15 3 12-14
+9-15 4 0-4
+10-15 4 5-15
+9-15 4 8-14
+15 5 0-15
+14-15 5 7-14
+13-15 5 9-14
+12-15 5 10-13
+11-15 5 12
+d
+0-10 1 0-11
+14-15 1 0-15
+11-15 1 2-10
+0-9 1 12-15
+10 1 14-15
+0-5 2 0-9
+6 2 2-8
+8-9 2 3-8
+10-14 2 4-8
+7-14 2 6-8
+0-3 2 10
+1 2 11
+0-1 2 13-15
+2-3 2 14-15
+4 2 15
+0-1 3 0-2
+11-12 3 6
+e
+0-15 0 0-15
+f
+15 6-8 0-15
+14-15 6-8 7-14
+13-15 6-8 9-14
+12-15 6-8 10-13
+11-15 6-8 12
+g
+0-2 7 8-15
+3 7 9-15
+4 7 12-15
+5 7 15
+h
+15 9 0-15
+14-15 9 7-14
+13-15 9 9-14
+12-15 9 10-13
+11-15 9 12
+i
+6 1 4-5
+7 2 3-5
+6-7 2 5
+j
+10 1 7-8
+k
+11-12 4 7
+l
+13 10 9
+m
+0 2 11
+
+## Questions
+hills-01: What is the exact block state at x=14, y=9, z=12?
+hills-02: What is the exact block state at x=11, y=7, z=12?
+hills-03: What is the exact block state at x=0, y=1, z=11?
+hills-04: What is the exact block state at x=8, y=2, z=15?
+hills-05: How many blocks with id `minecraft:dirt` (any properties) are in the region?
+hills-06: How many blocks with id `minecraft:deepslate_coal_ore` (any properties) are in the region?
+hills-07: In the vertical column x=3, z=12, what is the y of the highest block that is not `minecraft:air`?
+hills-08: In the vertical column x=10, z=5, what is the y of the highest block that is not `minecraft:air`?
+hills-09: In the vertical column x=14, z=14, what is the y of the highest block that is not `minecraft:air`?
+hills-10: Which `minecraft:deepslate_coal_ore` block is nearest to the position x=2, y=10, z=6 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+hills-11: Give the bounding box of all `minecraft:water` blocks (any properties) as [xmin,ymin,zmin,xmax,ymax,zmax].
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

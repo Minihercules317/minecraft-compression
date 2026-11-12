@@ -1,0 +1,17 @@
+{
+ "arm": "cuboids",
+ "world": "factory",
+ "agent": "aa84d8000f3816c20",
+ "model": "claude-sonnet-5-5",
+ "completed": true,
+ "api_responses": 2,
+ "resumed_after_limit": true,
+ "tool_calls": 0,
+ "input_tokens": 64313,
+ "output_tokens": 3897,
+ "real_prompt_tokens_as_read": 6153,
+ "proxy_prompt_tokens_as_read": 2617,
+ "proxy_prompt_tokens_raw": 2308,
+ "protocol_violations": [],
+ "seen_ok": true
+}

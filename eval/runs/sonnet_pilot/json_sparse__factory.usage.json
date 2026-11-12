@@ -1,0 +1,17 @@
+{
+ "arm": "json_sparse",
+ "world": "factory",
+ "agent": "a149cd96c27bf7c77",
+ "model": "claude-sonnet-5-5",
+ "completed": true,
+ "api_responses": 2,
+ "resumed_after_limit": false,
+ "tool_calls": 0,
+ "input_tokens": 90167,
+ "output_tokens": 4553,
+ "real_prompt_tokens_as_read": 31920,
+ "proxy_prompt_tokens_as_read": 18679,
+ "proxy_prompt_tokens_raw": 18610,
+ "protocol_violations": [],
+ "seen_ok": true
+}

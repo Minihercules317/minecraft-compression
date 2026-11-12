@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Run any project module with the local venv:  ./run.sh -m mcspatial.bench ...
+cd "$(dirname "$0")" && PYTHONPATH=src exec .venv/bin/python "$@"

@@ -1,0 +1,165 @@
+Below is a complete, exact description of a small Minecraft region of size 24x8x24 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..23, y 0..7, z 0..23. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps ids to block states. After `boxes`: `default <id>` fills the whole box first. Then groups: a line with just a palette id, followed by boxes of that block, one per line, written as digits only. Read the digits three at a time; each group of three is one zero-padded number. A line of 18 digits is a box `x1 x2 y1 y2 z1 z2` (inclusive ranges, so `000015004004002003` is x 0..15, y 4, z 2..3). A line of 9 digits is the single cell `x y z`. Groups are applied IN ORDER and a later box OVERWRITES earlier ones: the block at a cell is given by the LAST box that contains it (or the default if none does). Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 24 8 24
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:smooth_stone
+c gtceu:tin_cable
+d gtceu:cupronickel_coil_block
+e gtceu:heat_proof_casing
+f gtceu:bronze_fluid_pipe
+g gtceu:electric_blast_furnace[facing=north]
+h gtceu:lv_energy_input_hatch[facing=south]
+i gtceu:lv_input_bus[facing=north]
+j gtceu:lv_output_bus[facing=north]
+k gtceu:muffler_hatch[facing=up]
+l gtceu:bronze_drum
+m gtceu:lv_assembler[facing=west]
+n gtceu:lv_bender[facing=east]
+o gtceu:lv_centrifuge[facing=east]
+p gtceu:lv_chemical_reactor[facing=east]
+q gtceu:lv_compressor[facing=east]
+r gtceu:lv_electric_furnace[facing=west]
+s gtceu:lv_electrolyzer[facing=west]
+t gtceu:lv_extruder[facing=west]
+u gtceu:lv_lathe[facing=east]
+v gtceu:lv_macerator[facing=east]
+w gtceu:lv_ore_washer[facing=west]
+x gtceu:lv_wiremill[facing=west]
+y gtceu:kanthal_coil_block
+z gtceu:lv_fluid_solidifier[facing=north]
+aa gtceu:lv_steam_turbine[facing=east]
+boxes
+default a
+b
+000023000000000023
+c
+000021001001002002
+000000001001003022
+004004001001003014
+009009001001003014
+014014001001003008
+019019001001003014
+014015001001010010
+014014001001011014
+001016001001022022
+d
+002004002003019019
+008010002003019019
+014016002003019019
+002002002003020021
+004004002003020021
+008008002003020021
+010010002002020021
+014014002003020021
+016016002003020021
+003004002003021021
+009010002003021021
+015016002003021021
+e
+002004001001020021
+008010001001020021
+014016001001020021
+002004004004019021
+008010004004019021
+014016004004019021
+f
+002021001001016016
+g
+003004001001019019
+009010001001019019
+015001019
+h
+003001021
+009001021
+015001021
+i
+002001019
+008001019
+014001019
+j
+004001019
+010001019
+016001019
+k
+003004020
+009004020
+015004020
+l
+001001016
+022001016
+m
+005001014
+015001014
+n
+003001012
+013001012
+o
+008001004
+018001004
+p
+008001008
+018001008
+q
+003001008
+013001008
+r
+005001006
+016001006
+s
+010001006
+020001006
+t
+010001014
+020001014
+u
+008001012
+018001012
+v
+003001004
+013001004
+w
+010001010
+020001010
+x
+005001010
+015001010
+y
+014002021
+z
+006001015
+aa
+001001002
+
+## Questions
+factory-01: What is the exact block state at x=3, y=4, z=20?
+factory-02: What is the exact block state at x=15, y=1, z=10?
+factory-03: What is the exact block state at x=3, y=1, z=21?
+factory-04: What is the exact block state at x=12, y=3, z=4?
+factory-05: How many blocks with id `gtceu:tin_cable` (any properties) are in the region?
+factory-06: How many blocks with id `gtceu:cupronickel_coil_block` (any properties) are in the region?
+factory-07: Which `gtceu:heat_proof_casing` block is nearest to the position x=14, y=4, z=7 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+factory-08: Which block state is directly west (x-1) of the position x=11, y=1, z=6?
+factory-09: The steam turbine is at x=1, y=1, z=2. A "machine" is any block whose id starts with `gtceu:lv_`, except `gtceu:lv_steam_turbine`, `gtceu:lv_input_bus`, `gtceu:lv_output_bus` and `gtceu:lv_energy_input_hatch`. A machine is "powered" if it shares a face with a `gtceu:tin_cable` block that is linked to the steam turbine through a chain of face-adjacent `gtceu:tin_cable` blocks whose first cable shares a face with the turbine. Only tin_cable conducts; fluid pipes do not. List the positions of ALL machines that are NOT powered.
+factory-10: A machine is "powered" if it shares a face with a `gtceu:tin_cable` block that is linked to the steam turbine through a chain of face-adjacent `gtceu:tin_cable` blocks whose first cable shares a face with the turbine. Only tin_cable conducts; fluid pipes do not. Exactly one air block, if replaced by a single `gtceu:tin_cable`, would make 3 currently unpowered machines powered at once. Give that position.
+factory-11: Consider only `gtceu:tin_cable` blocks; two cables belong to the same group if they are linked by a chain of face-adjacent cables. How many separate groups are there?
+factory-12: There are 3 Electric Blast Furnace multiblocks, each a 3x4x3 box (x,y,z sizes) with minimum corners (2,1,19), (8,1,19), (14,1,19). The first one is built correctly and all of them are meant to be identical. Furnace number 2 has exactly one cell that differs from the correct pattern. Give its position.
+factory-13: There are 3 Electric Blast Furnace multiblocks, each a 3x4x3 box (x,y,z sizes) with minimum corners (2,1,19), (8,1,19), (14,1,19). The first one is built correctly and all of them are meant to be identical. Furnace number 2 has exactly one wrong cell. Which block state SHOULD be at that cell?
+factory-14: There are 3 Electric Blast Furnace multiblocks, each a 3x4x3 box (x,y,z sizes) with minimum corners (2,1,19), (8,1,19), (14,1,19). The first one is built correctly and all of them are meant to be identical. Furnace number 3 has exactly one cell that differs from the correct pattern. Give its position.
+factory-15: There are 3 Electric Blast Furnace multiblocks, each a 3x4x3 box (x,y,z sizes) with minimum corners (2,1,19), (8,1,19), (14,1,19). The first one is built correctly and all of them are meant to be identical. Furnace number 3 has exactly one wrong cell. Which block state SHOULD be at that cell?
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

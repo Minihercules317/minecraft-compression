@@ -1,0 +1,323 @@
+Below is a complete, exact description of a small Minecraft region of size 16x16x16 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..15, y 0..15, z 0..15. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps one-character ids to block states; `.` is the most common block. After `layers`: one section per horizontal layer headed `y=<n>`, bottom to top. Each row is `<z>|<cells>`: the number before the bar is the row's z, and after the bar there is exactly one id per cell for x=0,1,2,... with no separators (if ids are 2 characters wide, every cell is 2 characters). A line `^N` means the next N rows (the z values that are skipped) are identical to the row above. A header `y=A..B` means layers A through B are all identical to the section that follows. Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 16 16 16
+origin 0 0 0
+palette
+. minecraft:stone
+a minecraft:deepslate[axis=y]
+b minecraft:air
+c minecraft:lava[level=0]
+d minecraft:tuff
+e minecraft:diorite
+f minecraft:andesite
+g minecraft:granite
+h minecraft:gravel
+i minecraft:moss_block
+j minecraft:deepslate_coal_ore
+k minecraft:dirt
+l minecraft:iron_ore
+m minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]
+n minecraft:copper_ore
+o minecraft:deepslate_iron_ore
+p minecraft:deepslate_diamond_ore
+q minecraft:deepslate_redstone_ore[lit=false]
+layers
+y=0
+0|hhhaddddddaaaaac
+1|hhhaddddddaaaaaa
+2|ccccaddddcaaaaaa
+3|cccccaaaccccccaa
+4|aaaccaaaccaaaacc
+5|aaaccaaaccaaaaaa
+6|aaacccccccaaaaaa
+^1
+8|aaaccccccaaaaaaa
+^1
+10|aaacccccaaaaaaaa
+11|aaaccccaaaaaaaaa
+^1
+13|cccccccaaaaaaaaa
+14|ccccccaaaaaaaaaa
+15|cccccaaaaaaaaaaa
+y=1
+0|hhhaddddddaaaaaa
+^1
+2|ccccaddddaaaaaaa
+3|cccccaaacccccccc
+4|aaaccaaacccccicc
+5|aaacccacccaaaaaa
+6|aaacccccccaaaaaa
+^1
+8|aaaicccccaaaaaaa
+9|aaaccccicaaaaaaa
+10|aaacciccaaaaaaaa
+11|aaaciccaaaaaaaaa
+12|aaaccccaaaaaaaaa
+^1
+14|ccccccaaaaaaaaaa
+15|cccccaaaaaaaaaaa
+y=2
+0|hhbbddddddaaaaaa
+^1
+2|hbbbbddddaaaaaab
+3|bbbbbaaaaaaabbbb
+4|bbaabbaaabbbbbaa
+5|aaaabmbbbbbbbaaa
+6|aaaaababbbaaaaaa
+7|aaaabbbbbaaaaaaa
+8|aaabbbbbbaaaaaaa
+^1
+10|aaabbbbbaaaaaaaa
+11|aaaabbbaaaaaaaaa
+12|aaaaaaaaaaaaaaaa
+13|aaaaabaaaaaaaaaa
+14|bbaabbbaaaaaaaaa
+15|abbbbbbaaaaaaaaa
+y=3
+0|bbbbbdddddaaaaaa
+^1
+2|abbbbddddaaaaaab
+3|abbabaaaaaaaaabb
+4|bbaabbbbaaaabbba
+5|baaaaaabbbbbbbaa
+6|aaaaaaaaabbbbbaa
+7|aaaaaaaaaabbbaia
+8|biaabbbbbbaaaaaa
+9|bbaabbbbbaaaaaaa
+10|aaaabbbbpaaaaaaa
+11|aaaaaaqaaaaaaaaa
+12|aaaaaaaaaaaaaaaa
+13|aaaaaaajaaaaaaaa
+14|bbaaabbaaaaaaaaa
+15|abbabbbbaaaaaaab
+y=4
+0|bbmbbdddddaaaaaa
+1|bbbbbdddddaaaaaa
+2|bbbbbddddaaaaaaa
+3|bbbbbiddaaaaaaab
+4|bbbabbbbaaaaaabb
+5|bbiaaaaabbaaaaba
+6|baaaaaaaabbaaaba
+7|bbaaaaaaabbbabba
+8|bbbaabbbbbbbbbaa
+9|bbaabbbbbaaaaaaa
+10|aaaaaaaaaaaaaaaa
+^2
+13|aaaaaaajjaaaaaaa
+14|baaaaaaaaaaaaaab
+15|bbbabbbaaaaaaaab
+y=5
+0|aadbbdddddaaaaaa
+^1
+2|bbbbbdddddaaaaaa
+3|bbbbbbdddaaaaaaa
+4|bbbbbbbbaaaaaaab
+5|bbbbaaabbaaaaaab
+6|bbbbaaaabaaaoabb
+7|bbbbaaaabbaaoaba
+8|bbbbaaaabbbbbbba
+9|bbbbaaaaaabbbbaa
+10|aaaaaaaaaaaaaaab
+^1
+12|aaaaaaaaaaaaaaib
+13|aaaaaaaaaaaaaaab
+^1
+15|bbbbaaaajjaaaaab
+y=6
+0|..dbbbddddaaaa..
+1|dddmbbddddaaaa..
+2|aabbbdddddaaaaaa
+3|bbbbbbdddaaaaaaa
+4|bbbbbbbb...aaaaa
+5|bbbbb..bb..aaaab
+6|bbbbee.bb..aaaab
+7|bbbbaaabbaaaaabb
+8|bbbbbaaabbbaaabb
+9|abbbaaaaabbbbbbb
+10|aaaaaaaaaaaaaabb
+^1
+12|aaaaaaaaaajaaaba
+13|aaaaaaaajajaaaab
+14|aaaaaaaajaaaaadb
+15|bbbbaaaajaaaaaab
+y=7
+0|....bbddddaa..k.
+1|....bbddddaa....
+2|....bb..........
+3|aaa.bb.......aaa
+4|aaa..bbb.....aaa
+5|aaa...bb.....aab
+6|bbbeeeebb....aab
+7|bbmeeeebbe..aaab
+8|bbbeeeebbbaaaaab
+9|ffeaaaaaabbaa.bb
+10|fffaaaaaaabbbbbb
+11|ffaaaaaaaaaaa.b.
+12|aaaaaaaaaajaaaba
+13|aaaaaaaaaaaaaaba
+14|aaaaaaaaaaaaabbd
+15|aabbbaaaaaabbbbb
+y=8
+0|....b...........
+^1
+2|....bb..........
+3|.....b..........
+4|aa...bb.......aa
+5|aa....bb......aa
+6|aaeeeebb......aa
+7|aeeeeeebb......a
+8|eeeeee..bb.....b
+9|ffe.....bbb....b
+10|ff.....ibbb.....
+11|fff.....bmbbbb..
+12|fff....kbbbbbb..
+13|ffff..kkbbbbbb..
+14|aaab..kibbb...dd
+15|aabbb.kbbb...add
+y=9
+0|....b...........
+^1
+2|.....b..........
+^1
+4|.....bb.........
+5|......bb........
+^1
+7|f.....bb........
+8|f......bb.......
+9|ff......bb......
+10|ff.....bbb......
+11|ff..l..bb.......
+12|fff.i..b........
+13|fffbbi.b........
+14|ffbbb.kbk.......
+15|ffbbbbbbl.......
+y=10
+0|....b...........
+^1
+2|................
+3|.....b..........
+^1
+5|.....bb.........
+6|f....bb.........
+7|ff...bb.........
+8|ff...bbb........
+9|f.....bb........
+10|f..bbbbb........
+11|..bbbbbb........
+12|e.bbbbb.........
+13|eebbbbbb........
+^1
+15|ebbbbbbbl.......
+y=11
+0|...bb...........
+1|....b...........
+^1
+3|.....b..........
+^1
+5|.....bb.........
+6|ff....b.........
+7|ff...bb.........
+^1
+9|f....bb.........
+10|....bbb.........
+11|..bbbb..........
+12|e.bbbb.....l....
+13|ebbbbbbgg..ll...
+14|ebbbmbbgg...ll..
+15|bbb.bbbbg.......
+y=12
+0|...bb.......b...
+1|....b.......b...
+^1
+3|.....b..........
+^1
+5|......b.........
+6|ff....bb........
+7|fff..bb.........
+8|ff...bb.........
+9|f....b..........
+10|....bb..........
+11|..bbb...........
+12|..b..i.g........
+13|ebb..gggg.......
+14|ebb..bbgg....eee
+15|bbb.bbbbg.bb.eee
+y=13
+0|hh.bb...nn......
+1|h...b...........
+2|....b.......b...
+3|....bb..........
+4|.....b..........
+5|f....bb.........
+6|fff..bb.........
+^1
+8|fff..b..........
+9|.....b..........
+10|....bb..........
+11|..bbbb..........
+12|..bbbbggg.......
+13|eebbbbbgg....ee.
+14|ebbbbbbggg.eeeee
+15|bbbbbbbbgg..eeee
+y=14
+0|hh..bb...n......
+1|h..bb...........
+2|...bb...........
+^2
+5|f.i.bb..........
+6|fff.bb..........
+^2
+9|b....bb.........
+10|b....mb.........
+11|.....bbb........
+12|...bbbbbg.......
+13|eeebbbbbg....ee.
+14|eebmbbbbgg.eeeee
+15|bbbbbbbbgg.eeeee
+y=15
+0|h...bb..........
+1|...bbb..........
+2|..bbb...........
+3|.bbb............
+^1
+5|fbbb............
+6|bbbbb...........
+7|bbbbb..........b
+8|bbf.bb.........b
+9|bb...bb.........
+10|b.....bb........
+11|.......b........
+12|......gbg.......
+13|eee..ggbg.......
+14|eeee.gbbgg..eeee
+15|eebbbbbbgg...eee
+
+## Questions
+cave-01: What is the exact block state at x=2, y=4, z=0?
+cave-02: What is the exact block state at x=8, y=3, z=10?
+cave-03: What is the exact block state at x=1, y=3, z=8?
+cave-04: What is the exact block state at x=9, y=8, z=10?
+cave-05: How many blocks with id `minecraft:deepslate_coal_ore` (any properties) are in the region?
+cave-06: How many blocks with id `minecraft:gravel` (any properties) are in the region?
+cave-07: Which `minecraft:deepslate_coal_ore` block is nearest to the position x=5, y=1, z=1 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+cave-08: Which `minecraft:iron_ore` block is nearest to the position x=7, y=2, z=7 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+cave-09: Can you get from x=4, y=15, z=1 to x=15, y=5, z=14 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-10: Can you get from x=0, y=2, z=14 to x=12, y=12, z=0 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-11: Can you get from x=12, y=12, z=0 to x=12, y=13, z=2 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-12: Can you get from x=12, y=13, z=2 to x=1, y=2, z=15 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-13: How many `minecraft:air` blocks are inside the box x=4..9, y=4..8, z=4..9 (inclusive)?
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

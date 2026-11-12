@@ -1,0 +1,87 @@
+{
+ "00_calibration": {
+  "description": "x",
+  "items": 20,
+  "lines": 20
+ },
+ "01_letters_spaced": {
+  "description": "grid cell, space separated: `a b c`",
+  "items": 500,
+  "lines": 20
+ },
+ "02_letters_packed": {
+  "description": "grid cell, no separator: `abc`",
+  "items": 500,
+  "lines": 20
+ },
+ "03_same_letter_packed": {
+  "description": "run of one id written out: `aaaa`",
+  "items": 500,
+  "lines": 20
+ },
+ "04_dots_packed": {
+  "description": "air as `.` written out (MCMCP slice style)",
+  "items": 500,
+  "lines": 20
+ },
+ "05_two_letter_ids_spaced": {
+  "description": "2-letter ids, space separated: `ab cd`",
+  "items": 500,
+  "lines": 20
+ },
+ "06_rle_runs": {
+  "description": "RLE run, id then count: `a12 b3`",
+  "items": 500,
+  "lines": 20
+ },
+ "07_rle_runs_star": {
+  "description": "RLE run, MCP-for-Minecraft style: `A*6,.*4`",
+  "items": 500,
+  "lines": 20
+ },
+ "08_numbers_spaced": {
+  "description": "coordinate, space separated: `12 5 7`",
+  "items": 500,
+  "lines": 20
+ },
+ "09_numbers_comma": {
+  "description": "coordinate, comma separated: `12,5,7`",
+  "items": 500,
+  "lines": 20
+ },
+ "10_ranges_spaced": {
+  "description": "box axis range: `3-12 4 0-15`",
+  "items": 500,
+  "lines": 20
+ },
+ "11_padded3_packed": {
+  "description": "zero-padded 3-digit coords, no separator: `012005007`",
+  "items": 500,
+  "lines": 20
+ },
+ "12_vanilla_states": {
+  "description": "full vanilla block state",
+  "items": 100,
+  "lines": 20
+ },
+ "13_modded_states": {
+  "description": "full modded block state",
+  "items": 100,
+  "lines": 20
+ },
+ "14_json_cells": {
+  "description": "naive JSON cell object",
+  "items": 100,
+  "lines": 20
+ },
+ "15_mcmcp_box_json": {
+  "description": "MCMCP box: `[3,0,0,0,15,5,15],`",
+  "items": 100,
+  "lines": 20
+ },
+ "16_short_words_spaced": {
+  "description": "mnemonic one-word ids: `stone dirt air`",
+  "items": 500,
+  "lines": 20
+ }
+}

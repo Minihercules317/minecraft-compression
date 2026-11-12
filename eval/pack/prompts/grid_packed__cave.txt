@@ -1,0 +1,326 @@
+Below is a complete, exact description of a small Minecraft region of size 16x16x16 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..15, y 0..15, z 0..15. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps ids to block states. After `layers`: one section per horizontal layer, bottom to top, headed `y=<n>`. Each section has one text row per z (first row z=0, increasing downward); within a row the cells run x=0,1,2,... left to right, with NO separator: every id is exactly the same number of characters wide. Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 16 16 16
+origin 0 0 0
+palette
+a minecraft:stone
+b minecraft:deepslate[axis=y]
+c minecraft:air
+d minecraft:lava[level=0]
+e minecraft:tuff
+f minecraft:diorite
+g minecraft:andesite
+h minecraft:granite
+i minecraft:gravel
+j minecraft:moss_block
+k minecraft:deepslate_coal_ore
+l minecraft:dirt
+m minecraft:iron_ore
+n minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]
+o minecraft:copper_ore
+p minecraft:deepslate_iron_ore
+q minecraft:deepslate_diamond_ore
+r minecraft:deepslate_redstone_ore[lit=false]
+layers
+y=0
+iiibeeeeeebbbbbd
+iiibeeeeeebbbbbb
+ddddbeeeedbbbbbb
+dddddbbbddddddbb
+bbbddbbbddbbbbdd
+bbbddbbbddbbbbbb
+bbbdddddddbbbbbb
+bbbdddddddbbbbbb
+bbbddddddbbbbbbb
+bbbddddddbbbbbbb
+bbbdddddbbbbbbbb
+bbbddddbbbbbbbbb
+bbbddddbbbbbbbbb
+dddddddbbbbbbbbb
+ddddddbbbbbbbbbb
+dddddbbbbbbbbbbb
+y=1
+iiibeeeeeebbbbbb
+iiibeeeeeebbbbbb
+ddddbeeeebbbbbbb
+dddddbbbdddddddd
+bbbddbbbdddddjdd
+bbbdddbdddbbbbbb
+bbbdddddddbbbbbb
+bbbdddddddbbbbbb
+bbbjdddddbbbbbbb
+bbbddddjdbbbbbbb
+bbbddjddbbbbbbbb
+bbbdjddbbbbbbbbb
+bbbddddbbbbbbbbb
+bbbddddbbbbbbbbb
+ddddddbbbbbbbbbb
+dddddbbbbbbbbbbb
+y=2
+iicceeeeeebbbbbb
+iicceeeeeebbbbbb
+icccceeeebbbbbbc
+cccccbbbbbbbcccc
+ccbbccbbbcccccbb
+bbbbcncccccccbbb
+bbbbbcbcccbbbbbb
+bbbbcccccbbbbbbb
+bbbccccccbbbbbbb
+bbbccccccbbbbbbb
+bbbcccccbbbbbbbb
+bbbbcccbbbbbbbbb
+bbbbbbbbbbbbbbbb
+bbbbbcbbbbbbbbbb
+ccbbcccbbbbbbbbb
+bccccccbbbbbbbbb
+y=3
+ccccceeeeebbbbbb
+ccccceeeeebbbbbb
+bcccceeeebbbbbbc
+bccbcbbbbbbbbbcc
+ccbbccccbbbbcccb
+cbbbbbbcccccccbb
+bbbbbbbbbcccccbb
+bbbbbbbbbbcccbjb
+cjbbccccccbbbbbb
+ccbbcccccbbbbbbb
+bbbbccccqbbbbbbb
+bbbbbbrbbbbbbbbb
+bbbbbbbbbbbbbbbb
+bbbbbbbkbbbbbbbb
+ccbbbccbbbbbbbbb
+bccbccccbbbbbbbc
+y=4
+ccncceeeeebbbbbb
+ccccceeeeebbbbbb
+ccccceeeebbbbbbb
+cccccjeebbbbbbbc
+cccbccccbbbbbbcc
+ccjbbbbbccbbbbcb
+cbbbbbbbbccbbbcb
+ccbbbbbbbcccbccb
+cccbbcccccccccbb
+ccbbcccccbbbbbbb
+bbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbb
+bbbbbbbkkbbbbbbb
+cbbbbbbbbbbbbbbc
+cccbcccbbbbbbbbc
+y=5
+bbecceeeeebbbbbb
+bbecceeeeebbbbbb
+ccccceeeeebbbbbb
+cccccceeebbbbbbb
+ccccccccbbbbbbbc
+ccccbbbccbbbbbbc
+ccccbbbbcbbbpbcc
+ccccbbbbccbbpbcb
+ccccbbbbcccccccb
+ccccbbbbbbccccbb
+bbbbbbbbbbbbbbbc
+bbbbbbbbbbbbbbbc
+bbbbbbbbbbbbbbjc
+bbbbbbbbbbbbbbbc
+bbbbbbbbbbbbbbbc
+ccccbbbbkkbbbbbc
+y=6
+aaeccceeeebbbbaa
+eeencceeeebbbbaa
+bbccceeeeebbbbbb
+cccccceeebbbbbbb
+ccccccccaaabbbbb
+cccccaaccaabbbbc
+ccccffaccaabbbbc
+ccccbbbccbbbbbcc
+cccccbbbcccbbbcc
+bcccbbbbbccccccc
+bbbbbbbbbbbbbbcc
+bbbbbbbbbbbbbbcc
+bbbbbbbbbbkbbbcb
+bbbbbbbbkbkbbbbc
+bbbbbbbbkbbbbbec
+ccccbbbbkbbbbbbc
+y=7
+aaaacceeeebbaala
+aaaacceeeebbaaaa
+aaaaccaaaaaaaaaa
+bbbaccaaaaaaabbb
+bbbaacccaaaaabbb
+bbbaaaccaaaaabbc
+cccffffccaaaabbc
+ccnffffccfaabbbc
+cccffffcccbbbbbc
+ggfbbbbbbccbbacc
+gggbbbbbbbcccccc
+ggbbbbbbbbbbbaca
+bbbbbbbbbbkbbbcb
+bbbbbbbbbbbbbbcb
+bbbbbbbbbbbbbcce
+bbcccbbbbbbccccc
+y=8
+aaaacaaaaaaaaaaa
+aaaacaaaaaaaaaaa
+aaaaccaaaaaaaaaa
+aaaaacaaaaaaaaaa
+bbaaaccaaaaaaabb
+bbaaaaccaaaaaabb
+bbffffccaaaaaabb
+bffffffccaaaaaab
+ffffffaaccaaaaac
+ggfaaaaacccaaaac
+ggaaaaajcccaaaaa
+gggaaaaacnccccaa
+gggaaaalccccccaa
+ggggaallccccccaa
+bbbcaaljcccaaaee
+bbcccalcccaaabee
+y=9
+aaaacaaaaaaaaaaa
+aaaacaaaaaaaaaaa
+aaaaacaaaaaaaaaa
+aaaaacaaaaaaaaaa
+aaaaaccaaaaaaaaa
+aaaaaaccaaaaaaaa
+aaaaaaccaaaaaaaa
+gaaaaaccaaaaaaaa
+gaaaaaaccaaaaaaa
+ggaaaaaaccaaaaaa
+ggaaaaacccaaaaaa
+ggaamaaccaaaaaaa
+gggajaacaaaaaaaa
+gggccjacaaaaaaaa
+ggcccalclaaaaaaa
+ggccccccmaaaaaaa
+y=10
+aaaacaaaaaaaaaaa
+aaaacaaaaaaaaaaa
+aaaaaaaaaaaaaaaa
+aaaaacaaaaaaaaaa
+aaaaacaaaaaaaaaa
+aaaaaccaaaaaaaaa
+gaaaaccaaaaaaaaa
+ggaaaccaaaaaaaaa
+ggaaacccaaaaaaaa
+gaaaaaccaaaaaaaa
+gaacccccaaaaaaaa
+aaccccccaaaaaaaa
+facccccaaaaaaaaa
+ffccccccaaaaaaaa
+ffccccccaaaaaaaa
+fcccccccmaaaaaaa
+y=11
+aaaccaaaaaaaaaaa
+aaaacaaaaaaaaaaa
+aaaacaaaaaaaaaaa
+aaaaacaaaaaaaaaa
+aaaaacaaaaaaaaaa
+aaaaaccaaaaaaaaa
+ggaaaacaaaaaaaaa
+ggaaaccaaaaaaaaa
+ggaaaccaaaaaaaaa
+gaaaaccaaaaaaaaa
+aaaacccaaaaaaaaa
+aaccccaaaaaaaaaa
+faccccaaaaamaaaa
+fcccccchhaammaaa
+fcccncchhaaammaa
+cccacccchaaaaaaa
+y=12
+aaaccaaaaaaacaaa
+aaaacaaaaaaacaaa
+aaaacaaaaaaacaaa
+aaaaacaaaaaaaaaa
+aaaaacaaaaaaaaaa
+aaaaaacaaaaaaaaa
+ggaaaaccaaaaaaaa
+gggaaccaaaaaaaaa
+ggaaaccaaaaaaaaa
+gaaaacaaaaaaaaaa
+aaaaccaaaaaaaaaa
+aacccaaaaaaaaaaa
+aacaajahaaaaaaaa
+fccaahhhhaaaaaaa
+fccaacchhaaaafff
+cccacccchaccafff
+y=13
+iiaccaaaooaaaaaa
+iaaacaaaaaaaaaaa
+aaaacaaaaaaacaaa
+aaaaccaaaaaaaaaa
+aaaaacaaaaaaaaaa
+gaaaaccaaaaaaaaa
+gggaaccaaaaaaaaa
+gggaaccaaaaaaaaa
+gggaacaaaaaaaaaa
+aaaaacaaaaaaaaaa
+aaaaccaaaaaaaaaa
+aaccccaaaaaaaaaa
+aacccchhhaaaaaaa
+ffccccchhaaaaffa
+fcccccchhhafffff
+cccccccchhaaffff
+y=14
+iiaaccaaaoaaaaaa
+iaaccaaaaaaaaaaa
+aaaccaaaaaaaaaaa
+aaaccaaaaaaaaaaa
+aaaccaaaaaaaaaaa
+gajaccaaaaaaaaaa
+gggaccaaaaaaaaaa
+gggaccaaaaaaaaaa
+gggaccaaaaaaaaaa
+caaaaccaaaaaaaaa
+caaaancaaaaaaaaa
+aaaaacccaaaaaaaa
+aaaccccchaaaaaaa
+fffccccchaaaaffa
+ffcncccchhafffff
+cccccccchhafffff
+y=15
+iaaaccaaaaaaaaaa
+aaacccaaaaaaaaaa
+aacccaaaaaaaaaaa
+acccaaaaaaaaaaaa
+acccaaaaaaaaaaaa
+gcccaaaaaaaaaaaa
+cccccaaaaaaaaaaa
+cccccaaaaaaaaaac
+ccgaccaaaaaaaaac
+ccaaaccaaaaaaaaa
+caaaaaccaaaaaaaa
+aaaaaaacaaaaaaaa
+aaaaaahchaaaaaaa
+fffaahhchaaaaaaa
+ffffahcchhaaffff
+ffcccccchhaaafff
+
+## Questions
+cave-01: What is the exact block state at x=2, y=4, z=0?
+cave-02: What is the exact block state at x=8, y=3, z=10?
+cave-03: What is the exact block state at x=1, y=3, z=8?
+cave-04: What is the exact block state at x=9, y=8, z=10?
+cave-05: How many blocks with id `minecraft:deepslate_coal_ore` (any properties) are in the region?
+cave-06: How many blocks with id `minecraft:gravel` (any properties) are in the region?
+cave-07: Which `minecraft:deepslate_coal_ore` block is nearest to the position x=5, y=1, z=1 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+cave-08: Which `minecraft:iron_ore` block is nearest to the position x=7, y=2, z=7 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+cave-09: Can you get from x=4, y=15, z=1 to x=15, y=5, z=14 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-10: Can you get from x=0, y=2, z=14 to x=12, y=12, z=0 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-11: Can you get from x=12, y=12, z=0 to x=12, y=13, z=2 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-12: Can you get from x=12, y=13, z=2 to x=1, y=2, z=15 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-13: How many `minecraft:air` blocks are inside the box x=4..9, y=4..8, z=4..9 (inclusive)?
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

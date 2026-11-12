@@ -1,0 +1,4644 @@
+[
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "got": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:deepslate_diamond_ore",
+  "got": "minecraft:deepslate_diamond_ore",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:moss_block",
+  "got": "minecraft:moss_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 11,
+  "got": 11,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 24,
+  "got": 24,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   7,
+   3,
+   13
+  ],
+  "got": [
+   7,
+   3,
+   13
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-08",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   4,
+   9,
+   11
+  ],
+  "got": [
+   4,
+   9,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-09",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-10",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "cave",
+  "id": "cave-13",
+  "category": "geometric",
+  "type": "region_count",
+  "expected": 69,
+  "got": 69,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:muffler_hatch[facing=up]",
+  "got": "gtceu:muffler_hatch[facing=up]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_wiremill[facing=west]",
+  "got": "gtceu:lv_wiremill[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_energy_input_hatch[facing=south]",
+  "got": "gtceu:lv_energy_input_hatch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 104,
+  "got": 104,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 46,
+  "got": 46,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   14,
+   4,
+   19
+  ],
+  "got": [
+   14,
+   4,
+   19
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-08",
+  "category": "geometric",
+  "type": "relation",
+  "expected": "gtceu:lv_electrolyzer[facing=west]",
+  "got": "gtceu:lv_electrolyzer[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-09",
+  "category": "topological",
+  "type": "unpowered",
+  "expected": [
+   [
+    6,
+    1,
+    15
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    16,
+    1,
+    6
+   ]
+  ],
+  "got": [
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    16,
+    1,
+    6
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    6,
+    1,
+    15
+   ]
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-10",
+  "category": "topological",
+  "type": "cable_gap",
+  "expected": [
+   14,
+   1,
+   9
+  ],
+  "got": [
+   14,
+   1,
+   9
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-11",
+  "category": "topological",
+  "type": "components",
+  "expected": 3,
+  "got": 2,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-12",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   10,
+   3,
+   20
+  ],
+  "got": [
+   10,
+   3,
+   20
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-13",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-14",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   14,
+   2,
+   21
+  ],
+  "got": [
+   14,
+   2,
+   21
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "factory",
+  "id": "factory-15",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:wall_torch[facing=south]",
+  "got": "minecraft:wall_torch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:stone_bricks",
+  "got": "minecraft:stone_bricks",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:grass_block[snowy=false]",
+  "got": "minecraft:grass_block[snowy=false]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 8,
+  "got": 8,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 22,
+  "got": 22,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-07",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 13,
+  "got": 13,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-08",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 4,
+  "got": 4,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-09",
+  "category": "geometric",
+  "type": "bbox",
+  "expected": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "got": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-10",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   9,
+   2,
+   11
+  ],
+  "got": [
+   9,
+   2,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-13",
+  "category": "topological",
+  "type": "obstruction",
+  "expected": 14,
+  "got": 14,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids",
+  "world": "village",
+  "id": "village-14",
+  "category": "structural",
+  "type": "door",
+  "expected": [
+   2,
+   5,
+   5
+  ],
+  "got": [
+   2,
+   5,
+   5
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "got": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:deepslate_diamond_ore",
+  "got": "minecraft:deepslate_diamond_ore",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:moss_block",
+  "got": "minecraft:moss_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 11,
+  "got": 11,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 24,
+  "got": 24,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   7,
+   3,
+   13
+  ],
+  "got": [
+   7,
+   3,
+   13
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-08",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   4,
+   9,
+   11
+  ],
+  "got": [
+   4,
+   9,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-09",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-10",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "cave",
+  "id": "cave-13",
+  "category": "geometric",
+  "type": "region_count",
+  "expected": 69,
+  "got": 70,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:muffler_hatch[facing=up]",
+  "got": "gtceu:muffler_hatch[facing=up]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_wiremill[facing=west]",
+  "got": "gtceu:lv_wiremill[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_energy_input_hatch[facing=south]",
+  "got": "gtceu:lv_energy_input_hatch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 104,
+  "got": 104,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 46,
+  "got": 46,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   14,
+   4,
+   19
+  ],
+  "got": [
+   14,
+   4,
+   19
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-08",
+  "category": "geometric",
+  "type": "relation",
+  "expected": "gtceu:lv_electrolyzer[facing=west]",
+  "got": "gtceu:lv_electrolyzer[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-09",
+  "category": "topological",
+  "type": "unpowered",
+  "expected": [
+   [
+    6,
+    1,
+    15
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    16,
+    1,
+    6
+   ]
+  ],
+  "got": [
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    16,
+    1,
+    6
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    6,
+    1,
+    15
+   ]
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-10",
+  "category": "topological",
+  "type": "cable_gap",
+  "expected": [
+   14,
+   1,
+   9
+  ],
+  "got": [
+   14,
+   1,
+   9
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-11",
+  "category": "topological",
+  "type": "components",
+  "expected": 3,
+  "got": 3,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-12",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   10,
+   3,
+   20
+  ],
+  "got": [
+   10,
+   3,
+   20
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-13",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-14",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   14,
+   2,
+   21
+  ],
+  "got": [
+   14,
+   2,
+   21
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "factory",
+  "id": "factory-15",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:wall_torch[facing=south]",
+  "got": "minecraft:wall_torch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:stone_bricks",
+  "got": "minecraft:stone_bricks",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:grass_block[snowy=false]",
+  "got": "minecraft:grass_block[snowy=false]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 8,
+  "got": 8,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 22,
+  "got": 24,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-07",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 13,
+  "got": 13,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-08",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 4,
+  "got": 4,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-09",
+  "category": "geometric",
+  "type": "bbox",
+  "expected": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "got": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-10",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   9,
+   2,
+   11
+  ],
+  "got": [
+   9,
+   2,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-13",
+  "category": "topological",
+  "type": "obstruction",
+  "expected": 14,
+  "got": 14,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "cuboids_paint",
+  "world": "village",
+  "id": "village-14",
+  "category": "structural",
+  "type": "door",
+  "expected": [
+   2,
+   5,
+   5
+  ],
+  "got": [
+   2,
+   5,
+   5
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "got": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:deepslate_diamond_ore",
+  "got": "minecraft:deepslate_diamond_ore",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:moss_block",
+  "got": "minecraft:moss_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 11,
+  "got": 11,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 24,
+  "got": 24,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   7,
+   3,
+   13
+  ],
+  "got": [
+   7,
+   3,
+   13
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-08",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   4,
+   9,
+   11
+  ],
+  "got": [
+   4,
+   9,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-09",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-10",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "cave",
+  "id": "cave-13",
+  "category": "geometric",
+  "type": "region_count",
+  "expected": 69,
+  "got": 69,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:muffler_hatch[facing=up]",
+  "got": "gtceu:muffler_hatch[facing=up]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_wiremill[facing=west]",
+  "got": "gtceu:lv_wiremill[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_energy_input_hatch[facing=south]",
+  "got": "gtceu:lv_energy_input_hatch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 104,
+  "got": 104,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 46,
+  "got": 46,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   14,
+   4,
+   19
+  ],
+  "got": [
+   14,
+   4,
+   19
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-08",
+  "category": "geometric",
+  "type": "relation",
+  "expected": "gtceu:lv_electrolyzer[facing=west]",
+  "got": "gtceu:lv_electrolyzer[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-09",
+  "category": "topological",
+  "type": "unpowered",
+  "expected": [
+   [
+    6,
+    1,
+    15
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    16,
+    1,
+    6
+   ]
+  ],
+  "got": [
+   [
+    16,
+    1,
+    6
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    6,
+    1,
+    15
+   ]
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-10",
+  "category": "topological",
+  "type": "cable_gap",
+  "expected": [
+   14,
+   1,
+   9
+  ],
+  "got": [
+   14,
+   1,
+   9
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-11",
+  "category": "topological",
+  "type": "components",
+  "expected": 3,
+  "got": 2,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-12",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   10,
+   3,
+   20
+  ],
+  "got": [
+   10,
+   3,
+   20
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-13",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-14",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   14,
+   2,
+   21
+  ],
+  "got": [
+   14,
+   2,
+   21
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "factory",
+  "id": "factory-15",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:wall_torch[facing=south]",
+  "got": "minecraft:wall_torch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:stone_bricks",
+  "got": "minecraft:stone_bricks",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:grass_block[snowy=false]",
+  "got": "minecraft:stone_bricks",
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 8,
+  "got": 8,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 22,
+  "got": 24,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-07",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 13,
+  "got": 13,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-08",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 4,
+  "got": 4,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-09",
+  "category": "geometric",
+  "type": "bbox",
+  "expected": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "got": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-10",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   9,
+   2,
+   11
+  ],
+  "got": [
+   9,
+   2,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-13",
+  "category": "topological",
+  "type": "obstruction",
+  "expected": 14,
+  "got": 14,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid",
+  "world": "village",
+  "id": "village-14",
+  "category": "structural",
+  "type": "door",
+  "expected": [
+   2,
+   5,
+   5
+  ],
+  "got": [
+   2,
+   5,
+   5
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "got": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:deepslate_diamond_ore",
+  "got": "minecraft:deepslate_diamond_ore",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:moss_block",
+  "got": "minecraft:moss_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 11,
+  "got": 11,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 24,
+  "got": 24,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   7,
+   3,
+   13
+  ],
+  "got": [
+   7,
+   3,
+   13
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-08",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   4,
+   9,
+   11
+  ],
+  "got": [
+   4,
+   9,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-09",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-10",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "cave",
+  "id": "cave-13",
+  "category": "geometric",
+  "type": "region_count",
+  "expected": 69,
+  "got": 70,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:muffler_hatch[facing=up]",
+  "got": "gtceu:muffler_hatch[facing=up]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_wiremill[facing=west]",
+  "got": "gtceu:lv_wiremill[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_energy_input_hatch[facing=south]",
+  "got": "gtceu:lv_energy_input_hatch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 104,
+  "got": 104,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 46,
+  "got": 46,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   14,
+   4,
+   19
+  ],
+  "got": [
+   14,
+   4,
+   19
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-08",
+  "category": "geometric",
+  "type": "relation",
+  "expected": "gtceu:lv_electrolyzer[facing=west]",
+  "got": "gtceu:lv_electrolyzer[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-09",
+  "category": "topological",
+  "type": "unpowered",
+  "expected": [
+   [
+    6,
+    1,
+    15
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    16,
+    1,
+    6
+   ]
+  ],
+  "got": [
+   [
+    16,
+    1,
+    6
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    6,
+    1,
+    15
+   ]
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-10",
+  "category": "topological",
+  "type": "cable_gap",
+  "expected": [
+   14,
+   1,
+   9
+  ],
+  "got": [
+   14,
+   1,
+   9
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-11",
+  "category": "topological",
+  "type": "components",
+  "expected": 3,
+  "got": 2,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-12",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   10,
+   3,
+   20
+  ],
+  "got": [
+   10,
+   3,
+   20
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-13",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-14",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   14,
+   2,
+   21
+  ],
+  "got": [
+   14,
+   2,
+   21
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "factory",
+  "id": "factory-15",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:wall_torch[facing=south]",
+  "got": "minecraft:wall_torch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:stone_bricks",
+  "got": "minecraft:stone_bricks",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:grass_block[snowy=false]",
+  "got": "minecraft:grass_block[snowy=false]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 8,
+  "got": 8,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 22,
+  "got": 22,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-07",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 13,
+  "got": 13,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-08",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 4,
+  "got": 4,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-09",
+  "category": "geometric",
+  "type": "bbox",
+  "expected": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "got": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-10",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   9,
+   2,
+   11
+  ],
+  "got": [
+   9,
+   2,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-13",
+  "category": "topological",
+  "type": "obstruction",
+  "expected": 14,
+  "got": 14,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "grid_packed",
+  "world": "village",
+  "id": "village-14",
+  "category": "structural",
+  "type": "door",
+  "expected": [
+   2,
+   5,
+   5
+  ],
+  "got": [
+   2,
+   5,
+   5
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:muffler_hatch[facing=up]",
+  "got": "gtceu:muffler_hatch[facing=up]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_wiremill[facing=west]",
+  "got": "gtceu:lv_wiremill[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_energy_input_hatch[facing=south]",
+  "got": "gtceu:lv_energy_input_hatch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 104,
+  "got": 104,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 46,
+  "got": 46,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   14,
+   4,
+   19
+  ],
+  "got": [
+   14,
+   4,
+   19
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-08",
+  "category": "geometric",
+  "type": "relation",
+  "expected": "gtceu:lv_electrolyzer[facing=west]",
+  "got": "gtceu:lv_electrolyzer[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-09",
+  "category": "topological",
+  "type": "unpowered",
+  "expected": [
+   [
+    6,
+    1,
+    15
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    16,
+    1,
+    6
+   ]
+  ],
+  "got": [
+   [
+    16,
+    1,
+    6
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    6,
+    1,
+    15
+   ]
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-10",
+  "category": "topological",
+  "type": "cable_gap",
+  "expected": [
+   14,
+   1,
+   9
+  ],
+  "got": [
+   14,
+   1,
+   9
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-11",
+  "category": "topological",
+  "type": "components",
+  "expected": 3,
+  "got": 3,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-12",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   10,
+   3,
+   20
+  ],
+  "got": [
+   10,
+   3,
+   20
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-13",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-14",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   14,
+   2,
+   21
+  ],
+  "got": [
+   14,
+   2,
+   21
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "json_sparse",
+  "world": "factory",
+  "id": "factory-15",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "got": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:deepslate_diamond_ore",
+  "got": "minecraft:deepslate_diamond_ore",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:moss_block",
+  "got": "minecraft:moss_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 11,
+  "got": 11,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 24,
+  "got": 24,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   7,
+   3,
+   13
+  ],
+  "got": [
+   7,
+   3,
+   13
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-08",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   4,
+   9,
+   11
+  ],
+  "got": [
+   4,
+   9,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-09",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-10",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "cave",
+  "id": "cave-13",
+  "category": "geometric",
+  "type": "region_count",
+  "expected": 69,
+  "got": 69,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:muffler_hatch[facing=up]",
+  "got": "gtceu:muffler_hatch[facing=up]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_wiremill[facing=west]",
+  "got": "gtceu:lv_wiremill[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_energy_input_hatch[facing=south]",
+  "got": "gtceu:lv_energy_input_hatch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 104,
+  "got": 104,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 46,
+  "got": 46,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   14,
+   4,
+   19
+  ],
+  "got": [
+   14,
+   4,
+   19
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-08",
+  "category": "geometric",
+  "type": "relation",
+  "expected": "gtceu:lv_electrolyzer[facing=west]",
+  "got": "gtceu:lv_electrolyzer[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-09",
+  "category": "topological",
+  "type": "unpowered",
+  "expected": [
+   [
+    6,
+    1,
+    15
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    16,
+    1,
+    6
+   ]
+  ],
+  "got": [
+   [
+    16,
+    1,
+    6
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    6,
+    1,
+    15
+   ]
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-10",
+  "category": "topological",
+  "type": "cable_gap",
+  "expected": [
+   14,
+   1,
+   9
+  ],
+  "got": [
+   14,
+   1,
+   9
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-11",
+  "category": "topological",
+  "type": "components",
+  "expected": 3,
+  "got": 2,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-12",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   10,
+   3,
+   20
+  ],
+  "got": [
+   10,
+   3,
+   20
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-13",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-14",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   14,
+   2,
+   21
+  ],
+  "got": [
+   14,
+   2,
+   21
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "factory",
+  "id": "factory-15",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:wall_torch[facing=south]",
+  "got": "minecraft:wall_torch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:stone_bricks",
+  "got": "minecraft:stone_bricks",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:grass_block[snowy=false]",
+  "got": "minecraft:grass_block[snowy=false]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 8,
+  "got": 8,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 22,
+  "got": 22,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-07",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 13,
+  "got": 13,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-08",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 4,
+  "got": 4,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-09",
+  "category": "geometric",
+  "type": "bbox",
+  "expected": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "got": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-10",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   9,
+   2,
+   11
+  ],
+  "got": [
+   9,
+   2,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-13",
+  "category": "topological",
+  "type": "obstruction",
+  "expected": 14,
+  "got": 14,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "pa_mcmcp_slice",
+  "world": "village",
+  "id": "village-14",
+  "category": "structural",
+  "type": "door",
+  "expected": [
+   2,
+   5,
+   5
+  ],
+  "got": [
+   2,
+   5,
+   5
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "got": "minecraft:stone",
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:deepslate_diamond_ore",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:moss_block",
+  "got": "minecraft:deepslate[axis=y]",
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:stone",
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 11,
+  "got": 11,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 24,
+  "got": 24,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   7,
+   3,
+   13
+  ],
+  "got": [
+   4,
+   2,
+   2
+  ],
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-08",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   4,
+   9,
+   11
+  ],
+  "got": [
+   4,
+   6,
+   7
+  ],
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-09",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-10",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": true,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": true,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "rle_flat",
+  "world": "cave",
+  "id": "cave-13",
+  "category": "geometric",
+  "type": "region_count",
+  "expected": 69,
+  "got": 40,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:muffler_hatch[facing=up]",
+  "got": "gtceu:muffler_hatch[facing=up]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_wiremill[facing=west]",
+  "got": "gtceu:lv_wiremill[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_energy_input_hatch[facing=south]",
+  "got": "gtceu:lv_energy_input_hatch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 104,
+  "got": 104,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 46,
+  "got": 46,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   14,
+   4,
+   19
+  ],
+  "got": [
+   14,
+   4,
+   19
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-08",
+  "category": "geometric",
+  "type": "relation",
+  "expected": "gtceu:lv_electrolyzer[facing=west]",
+  "got": "gtceu:lv_electrolyzer[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-09",
+  "category": "topological",
+  "type": "unpowered",
+  "expected": [
+   [
+    6,
+    1,
+    15
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    16,
+    1,
+    6
+   ]
+  ],
+  "got": [
+   [
+    16,
+    1,
+    6
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    6,
+    1,
+    15
+   ]
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-10",
+  "category": "topological",
+  "type": "cable_gap",
+  "expected": [
+   14,
+   1,
+   9
+  ],
+  "got": [
+   14,
+   1,
+   9
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-11",
+  "category": "topological",
+  "type": "components",
+  "expected": 3,
+  "got": 3,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-12",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   10,
+   3,
+   20
+  ],
+  "got": [
+   10,
+   3,
+   20
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-13",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-14",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   14,
+   2,
+   21
+  ],
+  "got": [
+   14,
+   2,
+   21
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "factory",
+  "id": "factory-15",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:wall_torch[facing=south]",
+  "got": "minecraft:wall_torch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:stone_bricks",
+  "got": "minecraft:stone_bricks",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:grass_block[snowy=false]",
+  "got": "minecraft:grass_block[snowy=false]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 8,
+  "got": 8,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 22,
+  "got": 22,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-07",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 13,
+  "got": 13,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-08",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 4,
+  "got": 4,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-09",
+  "category": "geometric",
+  "type": "bbox",
+  "expected": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "got": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-10",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   9,
+   2,
+   11
+  ],
+  "got": [
+   9,
+   2,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-13",
+  "category": "topological",
+  "type": "obstruction",
+  "expected": 14,
+  "got": 14,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "rle_flat",
+  "world": "village",
+  "id": "village-14",
+  "category": "structural",
+  "type": "door",
+  "expected": [
+   2,
+   5,
+   5
+  ],
+  "got": [
+   2,
+   5,
+   5
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "got": "minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:deepslate_diamond_ore",
+  "got": "minecraft:deepslate_diamond_ore",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:moss_block",
+  "got": "minecraft:moss_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 11,
+  "got": 11,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 24,
+  "got": 24,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   7,
+   3,
+   13
+  ],
+  "got": [
+   7,
+   3,
+   13
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-08",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   4,
+   9,
+   11
+  ],
+  "got": [
+   4,
+   9,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-09",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-10",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "cave",
+  "id": "cave-13",
+  "category": "geometric",
+  "type": "region_count",
+  "expected": 69,
+  "got": 69,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:muffler_hatch[facing=up]",
+  "got": "gtceu:muffler_hatch[facing=up]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_wiremill[facing=west]",
+  "got": "gtceu:lv_wiremill[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_energy_input_hatch[facing=south]",
+  "got": "gtceu:lv_energy_input_hatch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 104,
+  "got": 104,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 46,
+  "got": 46,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   14,
+   4,
+   19
+  ],
+  "got": [
+   14,
+   4,
+   19
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-08",
+  "category": "geometric",
+  "type": "relation",
+  "expected": "gtceu:lv_electrolyzer[facing=west]",
+  "got": "gtceu:lv_electrolyzer[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-09",
+  "category": "topological",
+  "type": "unpowered",
+  "expected": [
+   [
+    6,
+    1,
+    15
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    16,
+    1,
+    6
+   ]
+  ],
+  "got": [
+   [
+    16,
+    1,
+    6
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    6,
+    1,
+    15
+   ]
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-10",
+  "category": "topological",
+  "type": "cable_gap",
+  "expected": [
+   14,
+   1,
+   9
+  ],
+  "got": [
+   14,
+   1,
+   9
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-11",
+  "category": "topological",
+  "type": "components",
+  "expected": 3,
+  "got": 2,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-12",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   10,
+   3,
+   20
+  ],
+  "got": [
+   10,
+   3,
+   20
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-13",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-14",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   14,
+   2,
+   21
+  ],
+  "got": [
+   14,
+   2,
+   21
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "factory",
+  "id": "factory-15",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:wall_torch[facing=south]",
+  "got": "minecraft:wall_torch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:stone_bricks",
+  "got": "minecraft:stone_bricks",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:grass_block[snowy=false]",
+  "got": "minecraft:grass_block[snowy=false]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 8,
+  "got": 8,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 22,
+  "got": 22,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-07",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 13,
+  "got": 13,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-08",
+  "category": "geometric",
+  "type": "column_top",
+  "expected": 4,
+  "got": 4,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-09",
+  "category": "geometric",
+  "type": "bbox",
+  "expected": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "got": [
+   2,
+   4,
+   2,
+   10,
+   11,
+   8
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-10",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   9,
+   2,
+   11
+  ],
+  "got": [
+   9,
+   2,
+   11
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-11",
+  "category": "topological",
+  "type": "air_path",
+  "expected": false,
+  "got": false,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-12",
+  "category": "topological",
+  "type": "air_path",
+  "expected": true,
+  "got": true,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-13",
+  "category": "topological",
+  "type": "obstruction",
+  "expected": 14,
+  "got": 14,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools",
+  "world": "village",
+  "id": "village-14",
+  "category": "structural",
+  "type": "door",
+  "expected": [
+   2,
+   5,
+   5
+  ],
+  "got": [
+   2,
+   5,
+   5
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-01",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:muffler_hatch[facing=up]",
+  "got": "gtceu:heat_proof_casing",
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-02",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_wiremill[facing=west]",
+  "got": "gtceu:lv_wiremill[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-03",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "gtceu:lv_energy_input_hatch[facing=south]",
+  "got": "gtceu:lv_energy_input_hatch[facing=south]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-04",
+  "category": "retrieval",
+  "type": "block_at",
+  "expected": "minecraft:air",
+  "got": "minecraft:air",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-05",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 104,
+  "got": 104,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-06",
+  "category": "retrieval",
+  "type": "count",
+  "expected": 46,
+  "got": 46,
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-07",
+  "category": "geometric",
+  "type": "nearest",
+  "expected": [
+   14,
+   4,
+   19
+  ],
+  "got": [
+   14,
+   4,
+   19
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-08",
+  "category": "geometric",
+  "type": "relation",
+  "expected": "gtceu:lv_electrolyzer[facing=west]",
+  "got": "gtceu:lv_electrolyzer[facing=west]",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-09",
+  "category": "topological",
+  "type": "unpowered",
+  "expected": [
+   [
+    6,
+    1,
+    15
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    16,
+    1,
+    6
+   ]
+  ],
+  "got": [
+   [
+    16,
+    1,
+    6
+   ],
+   [
+    15,
+    1,
+    10
+   ],
+   [
+    13,
+    1,
+    12
+   ],
+   [
+    15,
+    1,
+    14
+   ],
+   [
+    6,
+    1,
+    15
+   ]
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-10",
+  "category": "topological",
+  "type": "cable_gap",
+  "expected": [
+   14,
+   1,
+   9
+  ],
+  "got": [
+   14,
+   1,
+   9
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-11",
+  "category": "topological",
+  "type": "components",
+  "expected": 3,
+  "got": 2,
+  "answered": true,
+  "correct": false
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-12",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   10,
+   3,
+   20
+  ],
+  "got": [
+   10,
+   3,
+   20
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-13",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-14",
+  "category": "structural",
+  "type": "multiblock_defect_pos",
+  "expected": [
+   14,
+   2,
+   21
+  ],
+  "got": [
+   14,
+   2,
+   21
+  ],
+  "answered": true,
+  "correct": true
+ },
+ {
+  "arm": "tools_econ",
+  "world": "factory",
+  "id": "factory-15",
+  "category": "structural",
+  "type": "multiblock_defect_expected",
+  "expected": "gtceu:cupronickel_coil_block",
+  "got": "gtceu:cupronickel_coil_block",
+  "answered": true,
+  "correct": true
+ }
+]

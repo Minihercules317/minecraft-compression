@@ -1,0 +1,61 @@
+Tool transcript on the same world (what the model sees when it queries instead of reading a dump).
+
+>>> trace_network {'x': 1, 'y': 1, 'z': 2, 'via': 'gtceu:tin_cable', 'targets': 'gtceu:lv_'}
+network from 1 1 2 (gtceu:lv_steam_turbine[facing=east]) through `gtceu:tin_cable` BY FACE ADJACENCY (geometric only; real mod connection rules may differ): 99 conductor blocks reached.
+extent 0,1,2..21,1,22
+34 blocks match `gtceu:lv_`: 23 touch this network, 11 do NOT.
+NOT touching (11): 16 1 6 gtceu:lv_electric_furnace[facing=west]; 15 1 10 gtceu:lv_wiremill[facing=west]; 13 1 12 gtceu:lv_bender[facing=east]; 15 1 14 gtceu:lv_assembler[facing=west]; 6 1 15 gtceu:lv_fluid_solidifier[facing=north]; 2 1 19 gtceu:lv_input_bus[facing=north]; 4 1 19 gtceu:lv_output_bus[facing=north]; 8 1 19 gtceu:lv_input_bus[facing=north]; 10 1 19 gtceu:lv_output_bus[facing=north]; 14 1 19 gtceu:lv_input_bus[facing=north]; 16 1 19 gtceu:lv_output_bus[facing=north]
+touching (23): 3 1 4 gtceu:lv_macerator[facing=east]; 8 1 4 gtceu:lv_centrifuge[facing=east]; 13 1 4 gtceu:lv_macerator[facing=east]; 18 1 4 gtceu:lv_centrifuge[facing=east]; 5 1 6 gtceu:lv_electric_furnace[facing=west]; 10 1 6 gtceu:lv_electrolyzer[facing=west]; 20 1 6 gtceu:lv_electrolyzer[facing=west]; 3 1 8 gtceu:lv_compressor[facing=east]; 8 1 8 gtceu:lv_chemical_reactor[facing=east]; 13 1 8 gtceu:lv_compressor[facing=east]; 18 1 8 gtceu:lv_chemical_reactor[facing=east]; 5 1 10 gtceu:lv_wiremill[facing=west]; 10 1 10 gtceu:lv_ore_washer[facing=west]; 20 1 10 gtceu:lv_ore_washer[facing=west]; 3 1 12 gtceu:lv_bender[facing=east]; 8 1 12 gtceu:lv_lathe[facing=east]; 18 1 12 gtceu:lv_lathe[facing=east]; 5 1 14 gtceu:lv_assembler[facing=west]; 10 1 14 gtceu:lv_extruder[facing=west]; 20 1 14 gtceu:lv_extruder[facing=west]; 3 1 21 gtceu:lv_energy_input_hatch[facing=south]; 9 1 21 gtceu:lv_energy_input_hatch[facing=south]; 15 1 21 gtceu:lv_energy_input_hatch[facing=south]
+
+>>> diff_regions {'ax': 2, 'ay': 1, 'az': 19, 'bx': 8, 'by': 1, 'bz': 19, 'sx': 3, 'sy': 4, 'sz': 3}
+1 of 36 cells differ between A@2,1,19 and B@8,1,19 (size 3x4x3)
+offset 2 2 1: A 4 3 20 = gtceu:cupronickel_coil_block | B 10 3 20 = minecraft:air
+
+>>> connected_components {'query': 'gtceu:tin_cable'}
+3 connected component(s) of `gtceu:tin_cable` by face adjacency (104 blocks)
+#2: 62 blocks, bbox 2,1,2..21,1,14
+#1: 37 blocks, bbox 0,1,2..16,1,22
+#3: 5 blocks, bbox 14,1,10..14,1,14
+
+>>> get_region {'x1': 2, 'y1': 1, 'z1': 19, 'x2': 10, 'y2': 4, 'z2': 21}
+region 2,1,19..10,4,21 (9x4x3). Air omitted. Each box is `X Y Z`, a number or inclusive range per axis; boxes do not overlap.
+gtceu:heat_proof_casing: 2-4 1 20; 8-10 1 20; 2 1 21; 4 1 21; 8 1 21; 10 1 21; 2-4 4 19; 8-10 4 19; 2 4 20-21; 4 4 20-21; 8 4 20-21; 10 4 20-21; 3 4 21; 9 4 21
+gtceu:cupronickel_coil_block: 2-4 2-3 19; 8-10 2-3 19; 2 2-3 20-21; 4 2-3 20-21; 8 2-3 20-21; 10 2 20-21; 3 2-3 21; 9 2-3 21; 10 3 21
+gtceu:lv_input_bus[facing=north]: 2 1 19; 8 1 19
+gtceu:electric_blast_furnace[facing=north]: 3 1 19; 9 1 19
+gtceu:lv_output_bus[facing=north]: 4 1 19; 10 1 19
+gtceu:lv_energy_input_hatch[facing=south]: 3 1 21; 9 1 21
+gtceu:muffler_hatch[facing=up]: 3 4 20; 9 4 20
+
+>>> get_region {'x1': 2, 'y1': 1, 'z1': 19, 'x2': 10, 'y2': 2, 'z2': 21, 'view': 'layers'}
+region 2,1,19..10,2,21 (9x2x3). One grid per y level, bottom first; each row is one z (label at left), cells run x=2..10 left to right.
+legend: . minecraft:air, a gtceu:cupronickel_coil_block, b gtceu:heat_proof_casing, c gtceu:electric_blast_furnace[facing=north], d gtceu:lv_energy_input_hatch[facing=south], e gtceu:lv_input_bus[facing=north], f gtceu:lv_output_bus[facing=north]
+y=1
+z=19 e c f . . . e c f
+z=20 b b b . . . b b b
+z=21 b d b . . . b d b
+y=2
+z=19 a a a . . . a a a
+z=20 a . a . . . a . a
+z=21 a a a . . . a a a
+
+>>> path_exists {'x1': 4, 'y1': 1, 'z1': 3, 'x2': 14, 'y2': 1, 'z2': 14, 'through': 'gtceu:tin_cable'}
+NOT connected through `gtceu:tin_cable`. Reachable from the start: 62 cells. Closest reached cell to the destination: 9 1 14 (Manhattan distance 5); its non-`gtceu:tin_cable` neighbours: 10 1 14 gtceu:lv_extruder[facing=west]; 8 1 14 minecraft:air; 9 2 14 minecraft:air; 9 0 14 minecraft:smooth_stone; 9 1 15 minecraft:air
+
+>>> summarize_region {'x1': 0, 'y1': 0, 'z1': 0, 'x2': 23, 'y2': 7, 'z2': 23, 'cell': 8}
+summary of 0,0,0..23,7,23 in 8^3 cells (min corner: composition). All-air cells are omitted.
+0 0 0: 83% minecraft:air, 12% minecraft:smooth_stone, 3% gtceu:tin_cable; also gtceu:lv_electric_furnace x1, gtceu:lv_macerator x1, gtceu:lv_steam_turbine x1
+8 0 0: 83% minecraft:air, 12% minecraft:smooth_stone, 3% gtceu:tin_cable; also gtceu:lv_centrifuge x1, gtceu:lv_electrolyzer x1, gtceu:lv_macerator x1
+16 0 0: 84% minecraft:air, 12% minecraft:smooth_stone, 2% gtceu:tin_cable; also gtceu:lv_centrifuge x1, gtceu:lv_electric_furnace x1, gtceu:lv_electrolyzer x1
+0 0 8: 83% minecraft:air, 12% minecraft:smooth_stone, 2% gtceu:tin_cable; also gtceu:lv_assembler x1, gtceu:lv_bender x1, gtceu:lv_compressor x1, gtceu:lv_wiremill x1, gtceu:lv_fluid_solidifier x1
+8 0 8: 83% minecraft:air, 12% minecraft:smooth_stone, 2% gtceu:tin_cable; also gtceu:lv_assembler x1, gtceu:lv_bender x1, gtceu:lv_chemical_reactor x1, gtceu:lv_compressor x1, gtceu:lv_extruder x1, gtceu:lv_lathe x1 (+2 more)
+16 0 8: 85% minecraft:air, 12% minecraft:smooth_stone, 1% gtceu:tin_cable; also gtceu:lv_chemical_reactor x1, gtceu:lv_extruder x1, gtceu:lv_lathe x1, gtceu:lv_ore_washer x1
+0 0 16: 76% minecraft:air, 12% minecraft:smooth_stone, 3% gtceu:cupronickel_coil_block; also gtceu:tin_cable x14, gtceu:heat_proof_casing x13, gtceu:bronze_fluid_pipe x6, gtceu:electric_blast_furnace x1, gtceu:lv_energy_input_hatch x1, gtceu:lv_input_bus x1 (+3 more)
+8 0 16: 73% minecraft:air, 12% minecraft:smooth_stone, 4% gtceu:cupronickel_coil_block; also gtceu:heat_proof_casing x21, gtceu:tin_cable x8, gtceu:bronze_fluid_pipe x8, gtceu:electric_blast_furnace x2, gtceu:lv_energy_input_hatch x2, gtceu:lv_input_bus x2 (+3 more)
+16 0 16: 83% minecraft:air, 12% minecraft:smooth_stone, 1% gtceu:cupronickel_coil_block; also gtceu:bronze_fluid_pipe x6, gtceu:heat_proof_casing x5, gtceu:tin_cable x1, gtceu:lv_output_bus x1, gtceu:bronze_drum x1
+
+>>> find_blocks {'query': 'electric_blast_furnace'}
+3 matches for `electric_blast_furnace`
+3 1 19 gtceu:electric_blast_furnace[facing=north]
+9 1 19 gtceu:electric_blast_furnace[facing=north]
+15 1 19 gtceu:electric_blast_furnace[facing=north]

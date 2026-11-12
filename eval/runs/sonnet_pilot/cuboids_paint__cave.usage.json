@@ -1,0 +1,17 @@
+{
+ "arm": "cuboids_paint",
+ "world": "cave",
+ "agent": "a0fef40a2b3ab98e7",
+ "model": "claude-sonnet-5-5",
+ "completed": true,
+ "api_responses": 3,
+ "resumed_after_limit": true,
+ "tool_calls": 0,
+ "input_tokens": 112213,
+ "output_tokens": 9330,
+ "real_prompt_tokens_as_read": 7942,
+ "proxy_prompt_tokens_as_read": 4679,
+ "proxy_prompt_tokens_raw": 3953,
+ "protocol_violations": [],
+ "seen_ok": true
+}

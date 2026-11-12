@@ -1,0 +1,148 @@
+size 24 16 16
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:stone
+c minecraft:dirt
+d minecraft:grass_block[snowy=false]
+e minecraft:stone_bricks
+f minecraft:oak_planks
+g minecraft:oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+h minecraft:oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+i minecraft:rail[shape=east_west,waterlogged=false]
+j minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+k minecraft:oak_log[axis=y]
+l minecraft:gravel
+m minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+n minecraft:wall_torch[facing=south]
+o minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+p minecraft:chest[facing=west,type=single,waterlogged=false]
+q minecraft:crafting_table
+r minecraft:furnace[facing=west,lit=false]
+s minecraft:oak_door[facing=east,half=lower,hinge=left,open=false,powered=false]
+t minecraft:oak_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+u minecraft:wall_torch[facing=north]
+layers
+y=0
+b24
+^15
+y=1
+b24
+^10
+a j a3 j a3 j a3 j l a2 j a3 j a2
+i14 l i9
+a j a3 j a3 j a3 j l a2 j a3 j a2
+b24
+^1
+y=2
+c24
+^10
+a j a n a j a3 n a3 j l n a j a3 n a2
+a14 l a9
+a j a3 j a3 j a3 j l a2 j a3 j a2
+c24
+^1
+y=3
+c24
+^10
+a f a3 f a3 f a3 f l a2 f a3 f a2
+^2
+c24
+^1
+y=4
+d24
+^1
+d2 e9 d13
+d2 e f7 e d13
+^4
+d2 e9 d13
+d24
+^6
+y=5
+a24
+^1
+a2 k e7 k a13
+a2 e a6 q e a13
+a2 e a6 r e a13
+a2 s a7 e a13
+a2 e a7 e a13
+a2 e a6 p e a13
+a2 k e7 k a13
+a24
+^6
+y=6
+a24
+^1
+a2 k e m e m e m e k a13
+a2 e a7 e a13
+a2 e a7 o a13
+a2 t a7 e a13
+a2 e a7 o a13
+a2 e a7 e a13
+a2 k e m e m e m e k a13
+a24
+^6
+y=7
+a24
+^1
+a2 k e7 k a13
+a2 e a7 e a13
+^3
+a2 e u a6 e a13
+a2 k e7 k a13
+a24
+^6
+y=8
+a24
+^1
+a2 k e7 k a13
+a2 e a7 e a13
+^4
+a2 k e7 k a13
+a24
+^6
+y=9
+a24
+a h11 a12
+a2 e9 a13
+a2 e a7 e a13
+^4
+a2 e9 a13
+a g11 a12
+a24
+^5
+y=10
+a24
+^1
+a h11 a12
+a2 e a7 e a13
+^4
+a g11 a12
+a24
+^6
+y=11
+a24
+^2
+a h11 a12
+a2 e a7 e a13
+^2
+a g11 a12
+a24
+^7
+y=12
+a24
+^3
+a h11 a12
+a24
+a g11 a12
+a24
+^8
+y=13
+a24
+^4
+a f11 a12
+a24
+^9
+y=14..15
+a24
+^15

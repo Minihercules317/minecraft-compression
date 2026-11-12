@@ -1,0 +1,17 @@
+{
+ "arm": "tools",
+ "world": "cave",
+ "agent": "a2c5cebbc317ed84a",
+ "model": "claude-sonnet-5-5",
+ "completed": true,
+ "api_responses": 3,
+ "resumed_after_limit": false,
+ "tool_calls": 13,
+ "input_tokens": 95659,
+ "output_tokens": 1809,
+ "real_prompt_tokens_as_read": 4154,
+ "proxy_prompt_tokens_as_read": 1706,
+ "proxy_prompt_tokens_raw": 1635,
+ "protocol_violations": [],
+ "seen_ok": null
+}

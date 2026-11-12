@@ -1,0 +1,17 @@
+{
+ "arm": "pa_mcmcp_slice",
+ "world": "cave",
+ "agent": "a8de5b648da7235c8",
+ "model": "claude-sonnet-5-5",
+ "completed": true,
+ "api_responses": 3,
+ "resumed_after_limit": true,
+ "tool_calls": 0,
+ "input_tokens": 110343,
+ "output_tokens": 5958,
+ "real_prompt_tokens_as_read": 8683,
+ "proxy_prompt_tokens_as_read": 3983,
+ "proxy_prompt_tokens_raw": 3930,
+ "protocol_violations": [],
+ "seen_ok": true
+}

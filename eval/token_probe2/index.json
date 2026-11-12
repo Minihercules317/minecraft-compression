@@ -1,0 +1,44 @@
+{
+ "factory": {
+  "00": "calibration",
+  "01": "grid",
+  "02": "grid_packed",
+  "03": "rle_flat",
+  "04": "rle_rows_dedup",
+  "05": "cuboids",
+  "06": "cuboids_paint",
+  "07": "cuboids_p3",
+  "08": "hybrid",
+  "09": "dotgrid",
+  "10": "pa_mcmcp_slice",
+  "11": "pa_mcmcp_boxes"
+ },
+ "village": {
+  "00": "calibration",
+  "01": "grid",
+  "02": "grid_packed",
+  "03": "rle_flat",
+  "04": "rle_rows_dedup",
+  "05": "cuboids",
+  "06": "cuboids_paint",
+  "07": "cuboids_p3",
+  "08": "hybrid",
+  "09": "dotgrid",
+  "10": "pa_mcmcp_slice",
+  "11": "pa_mcmcp_boxes"
+ },
+ "cave": {
+  "00": "calibration",
+  "01": "grid",
+  "02": "grid_packed",
+  "03": "rle_flat",
+  "04": "rle_rows_dedup",
+  "05": "cuboids",
+  "06": "cuboids_paint",
+  "07": "cuboids_p3",
+  "08": "hybrid",
+  "09": "dotgrid",
+  "10": "pa_mcmcp_slice",
+  "11": "pa_mcmcp_boxes"
+ }
+}

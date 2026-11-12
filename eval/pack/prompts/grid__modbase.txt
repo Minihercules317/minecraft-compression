@@ -1,0 +1,268 @@
+Below is a complete, exact description of a small Minecraft region of size 16x8x16 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..15, y 0..7, z 0..15. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps ids to block states. After `layers`: one section per horizontal layer, bottom to top, headed `y=<n>`. Each section has one text row per z (first row z=0, increasing downward); within a row the cells run x=0,1,2,... left to right, separated by spaces. Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 16 8 16
+origin 0 0 0
+palette
+a minecraft:air
+b bloodmagic:hempcrete_bricks
+c draconicevolution:elementium_bricks
+d botania:slate_bricks
+e decorative_blocks:vibrant_bricks
+f decorative_blocks:constantan_slab[type=double,waterlogged=false]
+g bloodmagic:concrete_slab[type=double,waterlogged=false]
+h botania:nickel_slab[type=double,waterlogged=false]
+i draconicevolution:steel_slab[type=double,waterlogged=false]
+j bloodmagic:hempcrete_block
+k bloodmagic:vibrant_tiles
+l botania:sky_stone_tiles
+m botania:slate_block
+n decorative_blocks:slate_tiles
+o decorative_blocks:vibrant_block
+p draconicevolution:certus_tiles
+q draconicevolution:elementium_block
+r bloodmagic:vibrant_pillar[axis=y]
+s botania:sky_stone_pillar[axis=y]
+t decorative_blocks:slate_pillar[axis=y]
+u draconicevolution:certus_pillar[axis=y]
+v bloodmagic:concrete_slab[type=double,waterlogged=true]
+w botania:nickel_slab[type=double,waterlogged=true]
+x decorative_blocks:constantan_slab[type=double,waterlogged=true]
+y bloodmagic:concrete_slab[type=top,waterlogged=false]
+z bloodmagic:vibrant_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+aa bloodmagic:vibrant_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+ab bloodmagic:vibrant_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+ac bloodmagic:vibrant_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+ad botania:nickel_slab[type=top,waterlogged=true]
+ae botania:sky_stone_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+af botania:sky_stone_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+ag botania:sky_stone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+ah botania:sky_stone_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+ai decorative_blocks:slate_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+aj decorative_blocks:slate_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+ak decorative_blocks:slate_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+al decorative_blocks:slate_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+am draconicevolution:certus_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+an draconicevolution:certus_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+ao draconicevolution:certus_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+ap draconicevolution:certus_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+aq draconicevolution:steel_slab[type=bottom,waterlogged=false]
+ar draconicevolution:steel_slab[type=top,waterlogged=false]
+as bloodmagic:concrete_slab[type=bottom,waterlogged=false]
+at botania:slate_lamp[lit=false]
+au botania:slate_lamp[lit=true]
+av decorative_blocks:constantan_slab[type=bottom,waterlogged=false]
+aw decorative_blocks:vibrant_lamp[lit=false]
+ax decorative_blocks:vibrant_lamp[lit=true]
+ay draconicevolution:steel_slab[type=bottom,waterlogged=true]
+az draconicevolution:steel_slab[type=double,waterlogged=true]
+ba bloodmagic:hempcrete_lamp[lit=false]
+bb bloodmagic:hempcrete_pipe[down=false,east=true,north=false,south=false,up=false,west=true]
+bc bloodmagic:vibrant_stairs[facing=north,half=bottom,shape=outer_left,waterlogged=false]
+bd bloodmagic:vibrant_stairs[facing=south,half=bottom,shape=outer_right,waterlogged=false]
+be botania:nickel_slab[type=bottom,waterlogged=false]
+bf botania:nickel_slab[type=bottom,waterlogged=true]
+bg botania:nickel_slab[type=top,waterlogged=false]
+bh botania:sky_stone_stairs[facing=north,half=bottom,shape=outer_left,waterlogged=false]
+bi botania:sky_stone_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]
+bj decorative_blocks:constantan_slab[type=top,waterlogged=true]
+bk decorative_blocks:slate_stairs[facing=north,half=bottom,shape=outer_right,waterlogged=false]
+bl decorative_blocks:vibrant_pipe[down=false,east=true,north=false,south=false,up=false,west=true]
+bm draconicevolution:certus_stairs[facing=north,half=bottom,shape=outer_left,waterlogged=false]
+bn draconicevolution:elementium_lamp[lit=true]
+bo bloodmagic:concrete_slab[type=bottom,waterlogged=true]
+bp bloodmagic:concrete_slab[type=top,waterlogged=true]
+bq bloodmagic:hempcrete_lamp[lit=true]
+br bloodmagic:hempcrete_pipe[down=false,east=false,north=false,south=true,up=false,west=true]
+bs bloodmagic:hempcrete_pipe[down=false,east=true,north=false,south=false,up=false,west=false]
+bt bloodmagic:vibrant_machine[active=false,facing=south]
+bu botania:nickel_machine[active=false,facing=north]
+bv botania:sky_stone_machine[active=false,facing=east]
+bw botania:slate_machine[active=true,facing=west]
+bx botania:slate_pipe[down=false,east=false,north=true,south=false,up=false,west=true]
+by botania:slate_pipe[down=false,east=true,north=false,south=false,up=false,west=false]
+bz botania:slate_pipe[down=false,east=true,north=false,south=false,up=false,west=true]
+ca botania:slate_pipe[down=false,east=true,north=false,south=true,up=false,west=true]
+cb decorative_blocks:constantan_machine[active=true,facing=south]
+cc decorative_blocks:constantan_slab[type=bottom,waterlogged=true]
+cd decorative_blocks:constantan_slab[type=top,waterlogged=false]
+ce decorative_blocks:slate_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]
+cf decorative_blocks:slate_stairs[facing=south,half=bottom,shape=outer_right,waterlogged=false]
+cg decorative_blocks:vibrant_machine[active=false,facing=south]
+ch decorative_blocks:vibrant_pipe[down=false,east=false,north=false,south=false,up=false,west=true]
+ci decorative_blocks:vibrant_pipe[down=false,east=true,north=true,south=true,up=false,west=false]
+cj draconicevolution:certus_machine[active=false,facing=north]
+ck draconicevolution:certus_machine[active=true,facing=west]
+cl draconicevolution:certus_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]
+cm draconicevolution:certus_stairs[facing=south,half=bottom,shape=outer_right,waterlogged=false]
+cn draconicevolution:elementium_lamp[lit=false]
+co draconicevolution:elementium_machine[active=false,facing=west]
+cp draconicevolution:elementium_machine[active=true,facing=east]
+cq draconicevolution:elementium_pipe[down=false,east=false,north=true,south=false,up=false,west=true]
+cr draconicevolution:elementium_pipe[down=false,east=false,north=true,south=true,up=false,west=false]
+cs draconicevolution:elementium_pipe[down=false,east=true,north=false,south=false,up=false,west=true]
+ct draconicevolution:elementium_pipe[down=false,east=true,north=false,south=true,up=false,west=false]
+cu draconicevolution:elementium_pipe[down=false,east=true,north=false,south=true,up=false,west=true]
+cv draconicevolution:steel_slab[type=top,waterlogged=true]
+layers
+y=0
+f f f f f f f f i i i i i i i i
+f o n o n o n f i q p q p q p i
+f n o n o n o f i p q p q p q i
+f o n o n o n f i q p q p q p i
+f n o n o n o f i p q p q p q i
+f o n o n o n f i q p q p q p i
+f n o n o n o f i p q p q p q i
+f f f f f f f f i i i i i i i i
+g g g g g g g g h h h h h h h h
+g j k j k j k g h m l m l m l h
+g k j k j k j g h l m l m l m h
+g j k j k j k g h m l m l m l h
+g k j k j k j g h l m l m l m h
+g j k j k j k g h m l m l m l h
+g k j k j k j g h l m l m l m h
+g g g g g g g g h h h h h h h h
+y=1
+a a a a a a a a a a a a a a a a
+a t e a e e t a a u c a c c u a
+a e cg a a a e a a c a a a cp c a
+a e ci bl bl ch e a a c ct cs cu cq c a
+a e cb a a a e a a c ck a cr a c a
+a e a a a a e a a c co a cj a c a
+a t e e e e t a a u c c c c u a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a r b a b b r a a s d a d d s a
+a b a a a a b a a d a a a bu d a
+a b bs bb bb br b a a d by ca bz bx d a
+a b a a a bt b a a d a bv a a d a
+a b a a a a b a a d a bw a a d a
+a r b b b b r a a s d d d d s a
+a a a a a a a a a a a a a a a a
+y=2
+a a a a a a a a a a a a a a a a
+a t ax a e aw t a a u c a c c u a
+a aw a a a a e a a c a a a a c a
+a e a a a a ax a a cn a a a a c a
+a e a a a a e a a c a a a a bn a
+a aw a a a a e a a c a a a a c a
+a t e ax e e t a a u c c bn c u a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a r b a b b r a a s d a au d s a
+a b a a a a b a a d a a a a au a
+a ba a a a a b a a d a a a a d a
+a b a a a a bq a a at a a a a d a
+a b a a a a b a a d a a a a au a
+a r b b ba b r a a s at d d at s a
+a a a a a a a a a a a a a a a a
+y=3
+a a a a a a a a a a a a a a a a
+a t e e e e t a a u c c c c u a
+a e a a a a e a a c a a a a c a
+a e a a a a e a a c a a a a c a
+a e a a a a e a a c a a a a c a
+a e a a a a e a a c a a a a c a
+a t e e e e t a a u c c c c u a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a r b b b b r a a s d d d d s a
+a b a a a a b a a d a a a a d a
+a b a a a a b a a d a a a a d a
+a b a a a a b a a d a a a a d a
+a b a a a a b a a d a a a a d a
+a r b b b b r a a s d d d d s a
+a a a a a a a a a a a a a a a a
+y=4
+a a a a a a a a a a a a a a a a
+a ce ak ak ak ak cf a a cl ao ao ao ao cm a
+a ai f cc f f al a a am aq aq ar az ap a
+a ai cd av bj av al a a am ay aq az ar ap a
+a ai x x x av al a a am aq cv ay ay ap a
+a ai x x bj f al a a am ar ar i az ap a
+a bk aj aj aj aj bk a a bm an an an an bm a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a bd ab ab ab ab bd a a bi ag ag ag ag bi a
+a z y y bp as ac a a ae ad w bf w ah a
+a z v g as g ac a a ae be h w ad ah a
+a z v v y as ac a a ae bg w be ad ah a
+a z y bo v v ac a a ae w bg bf ad ah a
+a bc aa aa aa aa bc a a bh af af af af bh a
+a a a a a a a a a a a a a a a a
+y=5
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+y=6
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+y=7
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a
+
+## Questions
+modbase-01: What is the exact block state at x=3, y=4, z=3?
+modbase-02: What is the exact block state at x=14, y=4, z=14?
+modbase-03: What is the exact block state at x=1, y=0, z=13?
+modbase-04: What is the exact block state at x=5, y=3, z=2?
+modbase-05: What is the exact block state at x=6, y=3, z=13?
+modbase-06: How many blocks with id `bloodmagic:vibrant_stairs` (any properties) are in the region?
+modbase-07: How many blocks with id `draconicevolution:elementium_pipe` (any properties) are in the region?
+modbase-08: How many blocks whose id ends with `_machine` have the property `active=true`?
+modbase-09: Which `draconicevolution:elementium_pipe` block is nearest to the position x=6, y=2, z=3 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

@@ -1,0 +1,32 @@
+size 24 8 24
+origin 0 0 0
+palette
+0 minecraft:air
+1 minecraft:smooth_stone
+2 gtceu:tin_cable
+3 gtceu:cupronickel_coil_block
+4 gtceu:heat_proof_casing
+5 gtceu:bronze_fluid_pipe
+6 gtceu:electric_blast_furnace[facing=north]
+7 gtceu:lv_energy_input_hatch[facing=south]
+8 gtceu:lv_input_bus[facing=north]
+9 gtceu:lv_output_bus[facing=north]
+10 gtceu:muffler_hatch[facing=up]
+11 gtceu:bronze_drum
+12 gtceu:lv_assembler[facing=west]
+13 gtceu:lv_bender[facing=east]
+14 gtceu:lv_centrifuge[facing=east]
+15 gtceu:lv_chemical_reactor[facing=east]
+16 gtceu:lv_compressor[facing=east]
+17 gtceu:lv_electric_furnace[facing=west]
+18 gtceu:lv_electrolyzer[facing=west]
+19 gtceu:lv_extruder[facing=west]
+20 gtceu:lv_lathe[facing=east]
+21 gtceu:lv_macerator[facing=east]
+22 gtceu:lv_ore_washer[facing=west]
+23 gtceu:lv_wiremill[facing=west]
+24 gtceu:kanthal_coil_block
+25 gtceu:lv_fluid_solidifier[facing=north]
+26 gtceu:lv_steam_turbine[facing=east]
+blob
+eNrtl4sKgkAQRafsbS971/9/aKUxrjC7jEpEdc5F9nq9DCK64EAGCCH0Eb2bodweh09VXxqrzx01Wauzsq7zn2uhbhdcK4ys/fytJht1VpaeL8n7P6s7JbMu97/S5KDOyvo8/6W6fTKrubrez1zGTuWRp52e374/k4nMX+cxH/ZHpSpivtmfBh3b133PVwsAv0JWKu2bfQk6tvfMv0TmAwD7j3f/kY77T8b+A/D3tPmfqvJF0LF9n/kAAAAAAADw/dwBEoUHGA==

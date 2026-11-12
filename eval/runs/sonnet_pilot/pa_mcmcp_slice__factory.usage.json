@@ -1,0 +1,17 @@
+{
+ "arm": "pa_mcmcp_slice",
+ "world": "factory",
+ "agent": "a6af85cbc2adc4607",
+ "model": "claude-sonnet-5-5",
+ "completed": true,
+ "api_responses": 2,
+ "resumed_after_limit": true,
+ "tool_calls": 0,
+ "input_tokens": 66088,
+ "output_tokens": 3611,
+ "real_prompt_tokens_as_read": 7907,
+ "proxy_prompt_tokens_as_read": 3596,
+ "proxy_prompt_tokens_raw": 3526,
+ "protocol_violations": [],
+ "seen_ok": true
+}

@@ -1,0 +1,73 @@
+Below is a complete, exact description of a small Minecraft region of size 24x8x24 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..23, y 0..7, z 0..23. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps ids to block states. The region is cut into cubes of side 16 (smaller at the far edges). Each cube starts with a line `@ x y z <mode>` giving the region-local coordinate of the cube's minimum corner; ALL coordinates inside that cube's body are relative to that corner. Modes: `fill <id>` = the whole cube is one block. `boxes` = `default <id>` fills the whole box first. Then groups: a line with just a palette id, followed by boxes of that block, one per line, written `X Y Z` where each of X, Y, Z is either one number or an inclusive range `a-b` (so `0-15 4 2-3` is the 16x1x2 box x 0..15, y 4, z 2..3). Groups are applied IN ORDER and a later box OVERWRITES earlier ones: the block at a cell is given by the LAST box that contains it (or the default if none does). `rows` = one section per horizontal layer headed `y=<n>`, bottom to top; inside, one text row per z (first row z=0). A row is a list of runs along +x: `<id><count>` means `count` consecutive cells of that block, a bare `<id>` means one cell; runs in a row sum to the x size. A row `^N` means the next N rows are identical to the row above. A header `y=A..B` means layers A through B are all identical to the section that follows. `flat` = ONE run-length stream over the whole box in y-major order: index = (y*sz + z)*sx + x, i.e. x varies fastest, then z, then y. `<id><count>` is a run of `count` cells, a bare `<id>` is one cell; runs continue across row and layer boundaries. `packed` = one section per horizontal layer, bottom to top, headed `y=<n>`. Each section has one text row per z (first row z=0, increasing downward); within a row the cells run x=0,1,2,... left to right, with NO separator (one character per cell). Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 24 8 24
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:smooth_stone
+c gtceu:tin_cable
+d gtceu:cupronickel_coil_block
+e gtceu:heat_proof_casing
+f gtceu:bronze_fluid_pipe
+g gtceu:electric_blast_furnace[facing=north]
+h gtceu:lv_energy_input_hatch[facing=south]
+i gtceu:lv_input_bus[facing=north]
+j gtceu:lv_output_bus[facing=north]
+k gtceu:muffler_hatch[facing=up]
+l gtceu:bronze_drum
+m gtceu:lv_assembler[facing=west]
+n gtceu:lv_bender[facing=east]
+o gtceu:lv_centrifuge[facing=east]
+p gtceu:lv_chemical_reactor[facing=east]
+q gtceu:lv_compressor[facing=east]
+r gtceu:lv_electric_furnace[facing=west]
+s gtceu:lv_electrolyzer[facing=west]
+t gtceu:lv_extruder[facing=west]
+u gtceu:lv_lathe[facing=east]
+v gtceu:lv_macerator[facing=east]
+w gtceu:lv_ore_washer[facing=west]
+x gtceu:lv_wiremill[facing=west]
+y gtceu:kanthal_coil_block
+z gtceu:lv_fluid_solidifier[facing=north]
+aa gtceu:lv_steam_turbine[facing=east]
+sections 16
+@ 0 0 0 flat
+b256 a32 c aa c15 a3 c a4 c a4 c a c a2 v c a3 o c a3 v c a c a3 c a4 c a4 c a c a3 c r a3 c s a3 c a c a3 c a4 c a4 c a c a2 q c a3 p c a3 q c a c a3 c a4 c a6 c a3 c x a3 c w a3 c x c a3 c a4 c a4 c a c a2 n c a3 u c a3 n c a c a3 c a4 c a4 c a c a3 c m a3 c t a3 c m c a5 z a1545
+@ 16 0 0 flat
+b128 a16 c6 a5 c a6 o c a7 c a4 r a2 c s a6 c a6 p c a7 c a7 c w a6 c a6 u c a7 c a7 c t a779
+@ 0 0 16 flat
+b128 c l f14 c a15 c a15 c a i g j a3 i g j a3 i g c a e3 a3 e3 a3 e2 c a e h e a3 e h e a3 e h c16 a66 d3 a3 d3 a3 d2 a2 d a d a3 d a d a3 d a3 d3 a3 d3 a3 y d a82 d3 a3 d3 a3 d2 a2 d a d a3 d a5 d a3 d3 a3 d3 a3 d2 a82 e3 a3 e3 a3 e2 a2 e k e a3 e k e a3 e k a2 e3 a3 e3 a3 e2 a416
+@ 16 0 16 flat
+b64 f6 l a17 j a7 e a7 e a7 c a39 d a7 d a7 d a47 d a7 d a7 d a47 e a7 e a7 e a215
+
+## Questions
+factory-01: What is the exact block state at x=3, y=4, z=20?
+factory-02: What is the exact block state at x=15, y=1, z=10?
+factory-03: What is the exact block state at x=3, y=1, z=21?
+factory-04: What is the exact block state at x=12, y=3, z=4?
+factory-05: How many blocks with id `gtceu:tin_cable` (any properties) are in the region?
+factory-06: How many blocks with id `gtceu:cupronickel_coil_block` (any properties) are in the region?
+factory-07: Which `gtceu:heat_proof_casing` block is nearest to the position x=14, y=4, z=7 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+factory-08: Which block state is directly west (x-1) of the position x=11, y=1, z=6?
+factory-09: The steam turbine is at x=1, y=1, z=2. A "machine" is any block whose id starts with `gtceu:lv_`, except `gtceu:lv_steam_turbine`, `gtceu:lv_input_bus`, `gtceu:lv_output_bus` and `gtceu:lv_energy_input_hatch`. A machine is "powered" if it shares a face with a `gtceu:tin_cable` block that is linked to the steam turbine through a chain of face-adjacent `gtceu:tin_cable` blocks whose first cable shares a face with the turbine. Only tin_cable conducts; fluid pipes do not. List the positions of ALL machines that are NOT powered.
+factory-10: A machine is "powered" if it shares a face with a `gtceu:tin_cable` block that is linked to the steam turbine through a chain of face-adjacent `gtceu:tin_cable` blocks whose first cable shares a face with the turbine. Only tin_cable conducts; fluid pipes do not. Exactly one air block, if replaced by a single `gtceu:tin_cable`, would make 3 currently unpowered machines powered at once. Give that position.
+factory-11: Consider only `gtceu:tin_cable` blocks; two cables belong to the same group if they are linked by a chain of face-adjacent cables. How many separate groups are there?
+factory-12: There are 3 Electric Blast Furnace multiblocks, each a 3x4x3 box (x,y,z sizes) with minimum corners (2,1,19), (8,1,19), (14,1,19). The first one is built correctly and all of them are meant to be identical. Furnace number 2 has exactly one cell that differs from the correct pattern. Give its position.
+factory-13: There are 3 Electric Blast Furnace multiblocks, each a 3x4x3 box (x,y,z sizes) with minimum corners (2,1,19), (8,1,19), (14,1,19). The first one is built correctly and all of them are meant to be identical. Furnace number 2 has exactly one wrong cell. Which block state SHOULD be at that cell?
+factory-14: There are 3 Electric Blast Furnace multiblocks, each a 3x4x3 box (x,y,z sizes) with minimum corners (2,1,19), (8,1,19), (14,1,19). The first one is built correctly and all of them are meant to be identical. Furnace number 3 has exactly one cell that differs from the correct pattern. Give its position.
+factory-15: There are 3 Electric Blast Furnace multiblocks, each a 3x4x3 box (x,y,z sizes) with minimum corners (2,1,19), (8,1,19), (14,1,19). The first one is built correctly and all of them are meant to be identical. Furnace number 3 has exactly one wrong cell. Which block state SHOULD be at that cell?
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

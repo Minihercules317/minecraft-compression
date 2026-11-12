@@ -1,0 +1,16 @@
+ANSWERS
+factory-01: "gtceu:muffler_hatch[facing=up]"
+factory-02: "gtceu:lv_wiremill[facing=west]"
+factory-03: "gtceu:lv_energy_input_hatch[facing=south]"
+factory-04: "minecraft:air"
+factory-05: 104
+factory-06: 46
+factory-07: [14,4,19]
+factory-08: "gtceu:lv_electrolyzer[facing=west]"
+factory-09: [[16,1,6],[15,1,10],[13,1,12],[15,1,14],[6,1,15]]
+factory-10: [14,1,9]
+factory-11: 2
+factory-12: [10,3,20]
+factory-13: "gtceu:cupronickel_coil_block"
+factory-14: [14,2,21]
+factory-15: "gtceu:cupronickel_coil_block"

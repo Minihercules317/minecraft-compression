@@ -1,0 +1,32 @@
+size 24 8 24
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:smooth_stone
+c gtceu:tin_cable
+d gtceu:cupronickel_coil_block
+e gtceu:heat_proof_casing
+f gtceu:bronze_fluid_pipe
+g gtceu:electric_blast_furnace[facing=north]
+h gtceu:lv_energy_input_hatch[facing=south]
+i gtceu:lv_input_bus[facing=north]
+j gtceu:lv_output_bus[facing=north]
+k gtceu:muffler_hatch[facing=up]
+l gtceu:bronze_drum
+m gtceu:lv_assembler[facing=west]
+n gtceu:lv_bender[facing=east]
+o gtceu:lv_centrifuge[facing=east]
+p gtceu:lv_chemical_reactor[facing=east]
+q gtceu:lv_compressor[facing=east]
+r gtceu:lv_electric_furnace[facing=west]
+s gtceu:lv_electrolyzer[facing=west]
+t gtceu:lv_extruder[facing=west]
+u gtceu:lv_lathe[facing=east]
+v gtceu:lv_macerator[facing=east]
+w gtceu:lv_ore_washer[facing=west]
+x gtceu:lv_wiremill[facing=west]
+y gtceu:kanthal_coil_block
+z gtceu:lv_fluid_solidifier[facing=north]
+aa gtceu:lv_steam_turbine[facing=east]
+tree
+( ( ( b b b b ( a a ( a c ) ( a a aa c ) ) ( a a ( a c ) ( a a c c ) ) ( c a c a ) ( a ( c a ) ( v a ) ( c a c a ) ) ) ( b b b b ( a a ( a c ) ( a a c c ) ) ( a a ( a c ) ( a a c c ) ) ( a a a ( a o a a ) ) ( c a c a ) ) ( b b b b ( c a c a ) ( a ( c r ) ( a q ) ( c a c a ) ) ( c a c a ) ( a ( c a ) a ( c x c a ) ) ) ( b b b b ( a a a ( a a a p ) ) ( c ( s a ) c a ) a ( c a c ( w a a a ) ) ) a a a a ) ( ( b b b b ( a a ( a c ) ( a a c c ) ) ( a a ( a c ) ( a a c c ) ) ( a ( a c ) a ( v c a c ) ) a ) ( b b b b ( a a ( a c ) ( a a c c ) ) ( a a ( a c ) a ) ( a ( c a ) ( o a ) ( c a c a ) ) a ) ( b b b b ( a ( a c ) a ( a c q c ) ) ( a ( r a ) a a ) ( a a a ( a c a c ) ) ( a a ( x a ) a ) ) ( b b b b ( a ( c s ) ( a p ) ( c a c a ) ) a ( a ( c a ) a ( c w c a ) ) a ) a a a a ) ( ( b b b b ( c a c a ) ( n ( c a ) a ( c a c m ) ) ( c a c ( l f a a ) ) ( a a ( f a ) ( f f a a ) ) ) ( b b b b ( a ( a u ) a a ) ( c a c ( a a t a ) ) ( z a ( f a ) ( f f a a ) ) ( a a ( f a ) ( f f a a ) ) ) ( b b b b ( c a c ( a i a e ) ) ( a a ( g e ) ( j a e a ) ) ( c ( a e ) ( c a ) ( c c a a ) ) ( h ( e a ) ( c a ) ( c c a a ) ) ) ( b b b b ( a a a ( a i a e ) ) ( a a ( g e ) ( j a e a ) ) ( a ( a e ) ( c a ) ( c c a a ) ) ( h ( e a ) ( c a ) ( c c a a ) ) ) a a ( ( a a a ( a d a d ) ) ( a a ( d a ) ( d a d a ) ) ( a ( a d ) a a ) ( d ( d a ) a a ) ( a a a ( a d a d ) ) ( a a ( d a ) ( d a d a ) ) ( a ( a d ) a a ) ( d ( d a ) a a ) ) ( ( a a a ( a d a d ) ) ( a a ( d a ) ( d a d a ) ) ( a ( a d ) a a ) ( d ( d a ) a a ) ( a a a ( a d a d ) ) ( a a ( d a ) ( d a a a ) ) ( a ( a d ) a a ) ( d ( d a ) a a ) ) ) ( ( b b b b ( a ( n c ) a ( a c a c ) ) ( a a ( a m ) a ) ( a a ( f a ) ( f f a a ) ) ( a a ( f a ) ( f f a a ) ) ) ( b b b b ( u ( c a ) a ( c a c t ) ) a ( a a ( f a ) ( f f a a ) ) ( a a ( f a ) ( l a a a ) ) ) ( b b b b ( a a a ( a i a e ) ) ( a a ( g e ) ( j a e a ) ) ( a ( a e ) ( c a ) ( c c a a ) ) ( h ( e a ) ( c a ) ( c a a a ) ) ) ( b b b b a a a a ) a a ( ( a a a ( a d a d ) ) ( a a ( d a ) ( d a d a ) ) ( a ( a y ) a a ) ( d ( d a ) a a ) ( a a a ( a d a d ) ) ( a a ( d a ) ( d a d a ) ) ( a ( a d ) a a ) ( d ( d a ) a a ) ) a ) a a ( a a ( ( a a a ( a e a e ) ) ( a a ( e k ) ( e a e a ) ) ( a ( a e ) a a ) ( e ( e a ) a a ) a a a a ) ( ( a a a ( a e a e ) ) ( a a ( e k ) ( e a e a ) ) ( a ( a e ) a a ) ( e ( e a ) a a ) a a a a ) a a a a ) ( a a ( ( a a a ( a e a e ) ) ( a a ( e k ) ( e a e a ) ) ( a ( a e ) a a ) ( e ( e a ) a a ) a a a a ) a a a a a ) )

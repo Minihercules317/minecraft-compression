@@ -1,0 +1,475 @@
+Below is a complete, exact description of a small Minecraft region of size 16x8x16 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..15, y 0..7, z 0..15. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps ids to block states. After `boxes`: `default <id>` fills the whole box first. Then groups: a line with just a palette id, followed by boxes of that block, one per line, written as digits only. Read the digits three at a time; each group of three is one zero-padded number. A line of 18 digits is a box `x1 x2 y1 y2 z1 z2` (inclusive ranges, so `000015004004002003` is x 0..15, y 4, z 2..3). A line of 9 digits is the single cell `x y z`. Groups are applied IN ORDER and a later box OVERWRITES earlier ones: the block at a cell is given by the LAST box that contains it (or the default if none does). Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 16 8 16
+origin 0 0 0
+palette
+a minecraft:air
+b bloodmagic:hempcrete_bricks
+c draconicevolution:elementium_bricks
+d botania:slate_bricks
+e decorative_blocks:vibrant_bricks
+f decorative_blocks:constantan_slab[type=double,waterlogged=false]
+g bloodmagic:concrete_slab[type=double,waterlogged=false]
+h botania:nickel_slab[type=double,waterlogged=false]
+i draconicevolution:steel_slab[type=double,waterlogged=false]
+j bloodmagic:hempcrete_block
+k bloodmagic:vibrant_tiles
+l botania:sky_stone_tiles
+m botania:slate_block
+n decorative_blocks:slate_tiles
+o decorative_blocks:vibrant_block
+p draconicevolution:certus_tiles
+q draconicevolution:elementium_block
+r bloodmagic:vibrant_pillar[axis=y]
+s botania:sky_stone_pillar[axis=y]
+t decorative_blocks:slate_pillar[axis=y]
+u draconicevolution:certus_pillar[axis=y]
+v bloodmagic:concrete_slab[type=double,waterlogged=true]
+w botania:nickel_slab[type=double,waterlogged=true]
+x decorative_blocks:constantan_slab[type=double,waterlogged=true]
+y bloodmagic:concrete_slab[type=top,waterlogged=false]
+z bloodmagic:vibrant_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+aa bloodmagic:vibrant_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+ab bloodmagic:vibrant_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+ac bloodmagic:vibrant_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+ad botania:nickel_slab[type=top,waterlogged=true]
+ae botania:sky_stone_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+af botania:sky_stone_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+ag botania:sky_stone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+ah botania:sky_stone_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+ai decorative_blocks:slate_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+aj decorative_blocks:slate_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+ak decorative_blocks:slate_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+al decorative_blocks:slate_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+am draconicevolution:certus_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+an draconicevolution:certus_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+ao draconicevolution:certus_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+ap draconicevolution:certus_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+aq draconicevolution:steel_slab[type=bottom,waterlogged=false]
+ar draconicevolution:steel_slab[type=top,waterlogged=false]
+as bloodmagic:concrete_slab[type=bottom,waterlogged=false]
+at botania:slate_lamp[lit=false]
+au botania:slate_lamp[lit=true]
+av decorative_blocks:constantan_slab[type=bottom,waterlogged=false]
+aw decorative_blocks:vibrant_lamp[lit=false]
+ax decorative_blocks:vibrant_lamp[lit=true]
+ay draconicevolution:steel_slab[type=bottom,waterlogged=true]
+az draconicevolution:steel_slab[type=double,waterlogged=true]
+ba bloodmagic:hempcrete_lamp[lit=false]
+bb bloodmagic:hempcrete_pipe[down=false,east=true,north=false,south=false,up=false,west=true]
+bc bloodmagic:vibrant_stairs[facing=north,half=bottom,shape=outer_left,waterlogged=false]
+bd bloodmagic:vibrant_stairs[facing=south,half=bottom,shape=outer_right,waterlogged=false]
+be botania:nickel_slab[type=bottom,waterlogged=false]
+bf botania:nickel_slab[type=bottom,waterlogged=true]
+bg botania:nickel_slab[type=top,waterlogged=false]
+bh botania:sky_stone_stairs[facing=north,half=bottom,shape=outer_left,waterlogged=false]
+bi botania:sky_stone_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]
+bj decorative_blocks:constantan_slab[type=top,waterlogged=true]
+bk decorative_blocks:slate_stairs[facing=north,half=bottom,shape=outer_right,waterlogged=false]
+bl decorative_blocks:vibrant_pipe[down=false,east=true,north=false,south=false,up=false,west=true]
+bm draconicevolution:certus_stairs[facing=north,half=bottom,shape=outer_left,waterlogged=false]
+bn draconicevolution:elementium_lamp[lit=true]
+bo bloodmagic:concrete_slab[type=bottom,waterlogged=true]
+bp bloodmagic:concrete_slab[type=top,waterlogged=true]
+bq bloodmagic:hempcrete_lamp[lit=true]
+br bloodmagic:hempcrete_pipe[down=false,east=false,north=false,south=true,up=false,west=true]
+bs bloodmagic:hempcrete_pipe[down=false,east=true,north=false,south=false,up=false,west=false]
+bt bloodmagic:vibrant_machine[active=false,facing=south]
+bu botania:nickel_machine[active=false,facing=north]
+bv botania:sky_stone_machine[active=false,facing=east]
+bw botania:slate_machine[active=true,facing=west]
+bx botania:slate_pipe[down=false,east=false,north=true,south=false,up=false,west=true]
+by botania:slate_pipe[down=false,east=true,north=false,south=false,up=false,west=false]
+bz botania:slate_pipe[down=false,east=true,north=false,south=false,up=false,west=true]
+ca botania:slate_pipe[down=false,east=true,north=false,south=true,up=false,west=true]
+cb decorative_blocks:constantan_machine[active=true,facing=south]
+cc decorative_blocks:constantan_slab[type=bottom,waterlogged=true]
+cd decorative_blocks:constantan_slab[type=top,waterlogged=false]
+ce decorative_blocks:slate_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]
+cf decorative_blocks:slate_stairs[facing=south,half=bottom,shape=outer_right,waterlogged=false]
+cg decorative_blocks:vibrant_machine[active=false,facing=south]
+ch decorative_blocks:vibrant_pipe[down=false,east=false,north=false,south=false,up=false,west=true]
+ci decorative_blocks:vibrant_pipe[down=false,east=true,north=true,south=true,up=false,west=false]
+cj draconicevolution:certus_machine[active=false,facing=north]
+ck draconicevolution:certus_machine[active=true,facing=west]
+cl draconicevolution:certus_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]
+cm draconicevolution:certus_stairs[facing=south,half=bottom,shape=outer_right,waterlogged=false]
+cn draconicevolution:elementium_lamp[lit=false]
+co draconicevolution:elementium_machine[active=false,facing=west]
+cp draconicevolution:elementium_machine[active=true,facing=east]
+cq draconicevolution:elementium_pipe[down=false,east=false,north=true,south=false,up=false,west=true]
+cr draconicevolution:elementium_pipe[down=false,east=false,north=true,south=true,up=false,west=false]
+cs draconicevolution:elementium_pipe[down=false,east=true,north=false,south=false,up=false,west=true]
+ct draconicevolution:elementium_pipe[down=false,east=true,north=false,south=true,up=false,west=false]
+cu draconicevolution:elementium_pipe[down=false,east=true,north=false,south=true,up=false,west=true]
+cv draconicevolution:steel_slab[type=top,waterlogged=true]
+boxes
+default a
+b
+002002001003009009
+004006001003009009
+001001001003010014
+006006001003010014
+002006001003014014
+003006003003009009
+c
+010010001003001001
+012014001003001001
+009009001003002006
+014014001003002006
+010014001003006006
+011014003003001001
+d
+010010001003009009
+012014001003009009
+009009001003010014
+014014001003010014
+010014001003014014
+011014003003009009
+e
+002002001001001004
+004006001003001001
+001002001001002004
+006006001003002006
+001001001003005006
+002006001003006006
+001001002003003006
+002006003003001001
+001001003003002006
+f
+000007000000000007
+002006004004002006
+g
+000007000000008015
+003006004004011014
+h
+008015000000008015
+011014004004011014
+i
+008015000000000007
+012014004004005006
+j
+001006000000009014
+k
+002000009
+004000009
+006000009
+001000010
+003000010
+005000010
+002000011
+004000011
+006000011
+001000012
+003000012
+005000012
+002000013
+004000013
+006000013
+001000014
+003000014
+005000014
+l
+010014000000009014
+009014000000010014
+m
+009000009
+011000009
+013000009
+010000010
+012000010
+014000010
+009000011
+011000011
+013000011
+010000012
+012000012
+014000012
+009000013
+011000013
+013000013
+010000014
+012000014
+014000014
+n
+002006000000001006
+001006000000002006
+o
+001000001
+003000001
+005000001
+002000002
+004000002
+006000002
+001000003
+003000003
+005000003
+002000004
+004000004
+006000004
+001000005
+003000005
+005000005
+002000006
+004000006
+006000006
+p
+010014000000001006
+009014000000002006
+q
+009000001
+011000001
+013000001
+010000002
+012000002
+014000002
+009000003
+011000003
+013000003
+010000004
+012000004
+014000004
+009000005
+011000005
+013000005
+010000006
+012000006
+014000006
+r
+001001001003009009
+006006001003009009
+001001001003014014
+006006001003014014
+s
+009009001003009009
+014014001003009009
+009009001003014014
+014014001003014014
+t
+001001001003001001
+006006001003001001
+001001001003006006
+006006001003006006
+u
+009009001003001001
+014014001003001001
+009009001003006006
+014014001003006006
+v
+002002004004011013
+003005004004012013
+w
+011013004004010010
+012013004004011013
+011013004004012013
+010013004004013013
+x
+002004004004004005
+y
+002004004004010010
+004004012
+002003004004013013
+z
+001001004004010013
+aa
+002005004004014014
+ab
+002005004004009009
+ac
+006006004004010013
+ad
+010010004004010012
+013013004004011013
+ae
+009009004004010013
+af
+010013004004014014
+ag
+010013004004009009
+ah
+014014004004010013
+ai
+001001004004002005
+aj
+002005004004006006
+ak
+002005004004001001
+al
+006006004004002005
+am
+009009004004002005
+an
+010013004004006006
+ao
+010013004004001001
+ap
+014014004004002005
+aq
+010011004004002004
+ar
+012013004004002004
+010011004004005005
+as
+005004010
+004004011
+005004012
+at
+009002012
+010002014
+013002014
+au
+012002009
+014002010
+014002013
+av
+003005004004003003
+005004004
+aw
+005002001
+001002002
+001002005
+ax
+002002001
+006002003
+003002006
+ay
+010004003
+012013004004004004
+az
+013004002
+012004003
+013004005
+ba
+001002011
+004002014
+bb
+003004001001011011
+bc
+001004014
+006004014
+bd
+001004009
+006004009
+be
+010010004004011012
+012004012
+bf
+012004010
+012004013
+bg
+010004012
+011004013
+bh
+009004014
+014004014
+bi
+009004009
+014004009
+bj
+004004003
+004004005
+bk
+001004006
+006004006
+bl
+003004001001003003
+bm
+009004006
+014004006
+bn
+014002004
+012002006
+bo
+003004013
+bp
+004004010
+bq
+006002012
+br
+005001011
+bs
+002001011
+bt
+005001012
+bu
+013001010
+bv
+011001012
+bw
+011001013
+bx
+013001011
+by
+010001011
+bz
+012001011
+ca
+011001011
+cb
+002001004
+cc
+003004002
+cd
+002004003
+ce
+001004001
+cf
+006004001
+cg
+002001002
+ch
+005001003
+ci
+002001003
+cj
+012001005
+ck
+010001004
+cl
+009004001
+cm
+014004001
+cn
+009002003
+co
+010001005
+cp
+013001002
+cq
+013001003
+cr
+012001004
+cs
+011001003
+ct
+010001003
+cu
+012001003
+cv
+011004004
+
+## Questions
+modbase-01: What is the exact block state at x=3, y=4, z=3?
+modbase-02: What is the exact block state at x=14, y=4, z=14?
+modbase-03: What is the exact block state at x=1, y=0, z=13?
+modbase-04: What is the exact block state at x=5, y=3, z=2?
+modbase-05: What is the exact block state at x=6, y=3, z=13?
+modbase-06: How many blocks with id `bloodmagic:vibrant_stairs` (any properties) are in the region?
+modbase-07: How many blocks with id `draconicevolution:elementium_pipe` (any properties) are in the region?
+modbase-08: How many blocks whose id ends with `_machine` have the property `active=true`?
+modbase-09: Which `draconicevolution:elementium_pipe` block is nearest to the position x=6, y=2, z=3 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

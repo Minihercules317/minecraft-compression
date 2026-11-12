@@ -1,0 +1,29 @@
+size 24 16 16
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:stone
+c minecraft:dirt
+d minecraft:grass_block[snowy=false]
+e minecraft:stone_bricks
+f minecraft:oak_planks
+g minecraft:oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+h minecraft:oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+i minecraft:rail[shape=east_west,waterlogged=false]
+j minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+k minecraft:oak_log[axis=y]
+l minecraft:gravel
+m minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+n minecraft:wall_torch[facing=south]
+o minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+p minecraft:chest[facing=west,type=single,waterlogged=false]
+q minecraft:crafting_table
+r minecraft:furnace[facing=west,lit=false]
+s minecraft:oak_door[facing=east,half=lower,hinge=left,open=false,powered=false]
+t minecraft:oak_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+u minecraft:wall_torch[facing=north]
+sections 16
+@ 0 0 0 flat
+b432 a j a3 j a3 j a3 j l a i14 l i a j a3 j a3 j a3 j l a b32 c176 a j a n a j a3 n a3 j l n a14 l a2 j a3 j a3 j a3 j l a c208 a f a3 f a3 f a3 f l a2 f a3 f a3 f a3 f l a2 f a3 f a3 f a3 f l a c32 d34 e9 d7 e f7 e d7 e f7 e d7 e f7 e d7 e f7 e d7 e f7 e d7 e9 d117 a34 k e7 k a7 e a6 q e a7 e a6 r e a7 s a7 e a7 e a7 e a7 e a6 p e a7 k e7 k a151 k e m e m e m e k a7 e a7 e a7 e a7 o a7 t a7 e a7 e a7 o a7 e a7 e a7 k e m e m e m e k a151 k e7 k a7 e a7 e a7 e a7 e a7 e a7 e a7 e a7 e a7 e u a6 e a7 k e7 k a151 k e7 k a7 e a7 e a7 e a7 e a7 e a7 e a7 e a7 e a7 e a7 e a7 k e7 k a134 h11 a6 e9 a7 e a7 e a7 e a7 e a7 e a7 e a7 e a7 e a7 e a7 e a7 e9 a6 g11 a133 h11 a6 e a7 e a7 e a7 e a7 e a7 e a7 e a7 e a7 e a7 e a6 g11 a165 h11 a6 e a7 e a7 e a7 e a7 e a7 e a6 g11 a197 h11 a21 g11 a229 f11 a676
+@ 16 0 0 flat
+b216 a j a3 j a2 i8 a j a3 j a2 b16 c88 a j a3 n a11 j a3 j a2 c104 a f a3 f a3 f a3 f a3 f a3 f a2 c16 d128 a1408

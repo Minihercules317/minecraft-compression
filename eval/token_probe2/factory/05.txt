@@ -1,0 +1,147 @@
+size 24 8 24
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:smooth_stone
+c gtceu:tin_cable
+d gtceu:cupronickel_coil_block
+e gtceu:heat_proof_casing
+f gtceu:bronze_fluid_pipe
+g gtceu:electric_blast_furnace[facing=north]
+h gtceu:lv_energy_input_hatch[facing=south]
+i gtceu:lv_input_bus[facing=north]
+j gtceu:lv_output_bus[facing=north]
+k gtceu:muffler_hatch[facing=up]
+l gtceu:bronze_drum
+m gtceu:lv_assembler[facing=west]
+n gtceu:lv_bender[facing=east]
+o gtceu:lv_centrifuge[facing=east]
+p gtceu:lv_chemical_reactor[facing=east]
+q gtceu:lv_compressor[facing=east]
+r gtceu:lv_electric_furnace[facing=west]
+s gtceu:lv_electrolyzer[facing=west]
+t gtceu:lv_extruder[facing=west]
+u gtceu:lv_lathe[facing=east]
+v gtceu:lv_macerator[facing=east]
+w gtceu:lv_ore_washer[facing=west]
+x gtceu:lv_wiremill[facing=west]
+y gtceu:kanthal_coil_block
+z gtceu:lv_fluid_solidifier[facing=north]
+aa gtceu:lv_steam_turbine[facing=east]
+boxes
+default a
+b
+0-23 0 0-23
+c
+0 1 2-22
+2-21 1 2
+4 1 3-14
+9 1 3-14
+14 1 3-8
+19 1 3-14
+14 1 10-14
+1-16 1 22
+d
+2-4 2-3 19
+8-10 2-3 19
+14-16 2-3 19
+2 2-3 20-21
+4 2-3 20-21
+8 2-3 20-21
+10 2 20-21
+14 2-3 20
+16 2-3 20-21
+3 2-3 21
+9 2-3 21
+15 2-3 21
+10 3 21
+14 3 21
+e
+2-4 1 20
+8-10 1 20
+14-16 1 20
+2 1 21
+4 1 21
+8 1 21
+10 1 21
+14 1 21
+16 1 21
+2-4 4 19
+8-10 4 19
+14-16 4 19
+2 4 20-21
+4 4 20-21
+8 4 20-21
+10 4 20-21
+14 4 20-21
+16 4 20-21
+3 4 21
+9 4 21
+15 4 21
+f
+2-21 1 16
+g
+3 1 19
+9 1 19
+15 1 19
+h
+3 1 21
+9 1 21
+15 1 21
+i
+2 1 19
+8 1 19
+14 1 19
+j
+4 1 19
+10 1 19
+16 1 19
+k
+3 4 20
+9 4 20
+15 4 20
+l
+1 1 16
+22 1 16
+m
+5 1 14
+15 1 14
+n
+3 1 12
+13 1 12
+o
+8 1 4
+18 1 4
+p
+8 1 8
+18 1 8
+q
+3 1 8
+13 1 8
+r
+5 1 6
+16 1 6
+s
+10 1 6
+20 1 6
+t
+10 1 14
+20 1 14
+u
+8 1 12
+18 1 12
+v
+3 1 4
+13 1 4
+w
+10 1 10
+20 1 10
+x
+5 1 10
+15 1 10
+y
+14 2 21
+z
+6 1 15
+aa
+1 1 2

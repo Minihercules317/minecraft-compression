@@ -1,0 +1,17 @@
+{
+ "arm": "grid",
+ "world": "village",
+ "agent": "a8dcccdc56bb198f4",
+ "model": "claude-sonnet-5-5",
+ "completed": true,
+ "api_responses": 2,
+ "resumed_after_limit": true,
+ "tool_calls": 0,
+ "input_tokens": 69714,
+ "output_tokens": 1783,
+ "real_prompt_tokens_as_read": 11563,
+ "proxy_prompt_tokens_as_read": 7997,
+ "proxy_prompt_tokens_raw": 7645,
+ "protocol_violations": [],
+ "seen_ok": true
+}

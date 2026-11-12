@@ -1,0 +1,165 @@
+Below is a complete, exact description of a small Minecraft region of size 24x8x24 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..23, y 0..7, z 0..23. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps ids to block states. After `boxes`: `default <id>` fills the whole box first. Then groups: a line with just a palette id, followed by boxes of that block, one per line, written `X Y Z` where each of X, Y, Z is either one number or an inclusive range `a-b` (so `0-15 4 2-3` is the 16x1x2 box x 0..15, y 4, z 2..3). Groups are applied IN ORDER and a later box OVERWRITES earlier ones: the block at a cell is given by the LAST box that contains it (or the default if none does). Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 24 8 24
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:smooth_stone
+c gtceu:tin_cable
+d gtceu:cupronickel_coil_block
+e gtceu:heat_proof_casing
+f gtceu:bronze_fluid_pipe
+g gtceu:electric_blast_furnace[facing=north]
+h gtceu:lv_energy_input_hatch[facing=south]
+i gtceu:lv_input_bus[facing=north]
+j gtceu:lv_output_bus[facing=north]
+k gtceu:muffler_hatch[facing=up]
+l gtceu:bronze_drum
+m gtceu:lv_assembler[facing=west]
+n gtceu:lv_bender[facing=east]
+o gtceu:lv_centrifuge[facing=east]
+p gtceu:lv_chemical_reactor[facing=east]
+q gtceu:lv_compressor[facing=east]
+r gtceu:lv_electric_furnace[facing=west]
+s gtceu:lv_electrolyzer[facing=west]
+t gtceu:lv_extruder[facing=west]
+u gtceu:lv_lathe[facing=east]
+v gtceu:lv_macerator[facing=east]
+w gtceu:lv_ore_washer[facing=west]
+x gtceu:lv_wiremill[facing=west]
+y gtceu:kanthal_coil_block
+z gtceu:lv_fluid_solidifier[facing=north]
+aa gtceu:lv_steam_turbine[facing=east]
+boxes
+default a
+b
+0-23 0 0-23
+c
+0-21 1 2
+0 1 3-22
+4 1 3-14
+9 1 3-14
+14 1 3-8
+19 1 3-14
+14-15 1 10
+14 1 11-14
+1-16 1 22
+d
+2-4 2-3 19
+8-10 2-3 19
+14-16 2-3 19
+2 2-3 20-21
+4 2-3 20-21
+8 2-3 20-21
+10 2 20-21
+14 2-3 20-21
+16 2-3 20-21
+3-4 2-3 21
+9-10 2-3 21
+15-16 2-3 21
+e
+2-4 1 20-21
+8-10 1 20-21
+14-16 1 20-21
+2-4 4 19-21
+8-10 4 19-21
+14-16 4 19-21
+f
+2-21 1 16
+g
+3-4 1 19
+9-10 1 19
+15 1 19
+h
+3 1 21
+9 1 21
+15 1 21
+i
+2 1 19
+8 1 19
+14 1 19
+j
+4 1 19
+10 1 19
+16 1 19
+k
+3 4 20
+9 4 20
+15 4 20
+l
+1 1 16
+22 1 16
+m
+5 1 14
+15 1 14
+n
+3 1 12
+13 1 12
+o
+8 1 4
+18 1 4
+p
+8 1 8
+18 1 8
+q
+3 1 8
+13 1 8
+r
+5 1 6
+16 1 6
+s
+10 1 6
+20 1 6
+t
+10 1 14
+20 1 14
+u
+8 1 12
+18 1 12
+v
+3 1 4
+13 1 4
+w
+10 1 10
+20 1 10
+x
+5 1 10
+15 1 10
+y
+14 2 21
+z
+6 1 15
+aa
+1 1 2
+
+## Questions
+factory-01: What is the exact block state at x=3, y=4, z=20?
+factory-02: What is the exact block state at x=15, y=1, z=10?
+factory-03: What is the exact block state at x=3, y=1, z=21?
+factory-04: What is the exact block state at x=12, y=3, z=4?
+factory-05: How many blocks with id `gtceu:tin_cable` (any properties) are in the region?
+factory-06: How many blocks with id `gtceu:cupronickel_coil_block` (any properties) are in the region?
+factory-07: Which `gtceu:heat_proof_casing` block is nearest to the position x=14, y=4, z=7 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+factory-08: Which block state is directly west (x-1) of the position x=11, y=1, z=6?
+factory-09: The steam turbine is at x=1, y=1, z=2. A "machine" is any block whose id starts with `gtceu:lv_`, except `gtceu:lv_steam_turbine`, `gtceu:lv_input_bus`, `gtceu:lv_output_bus` and `gtceu:lv_energy_input_hatch`. A machine is "powered" if it shares a face with a `gtceu:tin_cable` block that is linked to the steam turbine through a chain of face-adjacent `gtceu:tin_cable` blocks whose first cable shares a face with the turbine. Only tin_cable conducts; fluid pipes do not. List the positions of ALL machines that are NOT powered.
+factory-10: A machine is "powered" if it shares a face with a `gtceu:tin_cable` block that is linked to the steam turbine through a chain of face-adjacent `gtceu:tin_cable` blocks whose first cable shares a face with the turbine. Only tin_cable conducts; fluid pipes do not. Exactly one air block, if replaced by a single `gtceu:tin_cable`, would make 3 currently unpowered machines powered at once. Give that position.
+factory-11: Consider only `gtceu:tin_cable` blocks; two cables belong to the same group if they are linked by a chain of face-adjacent cables. How many separate groups are there?
+factory-12: There are 3 Electric Blast Furnace multiblocks, each a 3x4x3 box (x,y,z sizes) with minimum corners (2,1,19), (8,1,19), (14,1,19). The first one is built correctly and all of them are meant to be identical. Furnace number 2 has exactly one cell that differs from the correct pattern. Give its position.
+factory-13: There are 3 Electric Blast Furnace multiblocks, each a 3x4x3 box (x,y,z sizes) with minimum corners (2,1,19), (8,1,19), (14,1,19). The first one is built correctly and all of them are meant to be identical. Furnace number 2 has exactly one wrong cell. Which block state SHOULD be at that cell?
+factory-14: There are 3 Electric Blast Furnace multiblocks, each a 3x4x3 box (x,y,z sizes) with minimum corners (2,1,19), (8,1,19), (14,1,19). The first one is built correctly and all of them are meant to be identical. Furnace number 3 has exactly one cell that differs from the correct pattern. Give its position.
+factory-15: There are 3 Electric Blast Furnace multiblocks, each a 3x4x3 box (x,y,z sizes) with minimum corners (2,1,19), (8,1,19), (14,1,19). The first one is built correctly and all of them are meant to be identical. Furnace number 3 has exactly one wrong cell. Which block state SHOULD be at that cell?
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

@@ -1,0 +1,1554 @@
+{
+ "proxies": [
+  "cl100k",
+  "o200k",
+  "claude_legacy"
+ ],
+ "tool_defs_tokens": {
+  "cl100k": 1393,
+  "o200k": 1447,
+  "claude_legacy": 1502
+ },
+ "prompts": [
+  {
+   "arm": "json_sparse",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 18576,
+    "o200k": 18610,
+    "claude_legacy": 20494
+   },
+   "data": {
+    "cl100k": 17383,
+    "o200k": 17423,
+    "claude_legacy": 19244
+   },
+   "primer": {
+    "cl100k": 50,
+    "o200k": 50,
+    "claude_legacy": 55
+   },
+   "bytes": 49149
+  },
+  {
+   "arm": "json_sparse",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 42556,
+    "o200k": 42603,
+    "claude_legacy": 48557
+   },
+   "data": {
+    "cl100k": 41742,
+    "o200k": 41786,
+    "claude_legacy": 47707
+   },
+   "primer": {
+    "cl100k": 50,
+    "o200k": 50,
+    "claude_legacy": 55
+   },
+   "bytes": 114143
+  },
+  {
+   "arm": "json_sparse",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 54622,
+    "o200k": 55830,
+    "claude_legacy": 62844
+   },
+   "data": {
+    "cl100k": 53783,
+    "o200k": 54990,
+    "claude_legacy": 61977
+   },
+   "primer": {
+    "cl100k": 50,
+    "o200k": 50,
+    "claude_legacy": 55
+   },
+   "bytes": 139558
+  },
+  {
+   "arm": "json_sparse",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 42586,
+    "o200k": 42947,
+    "claude_legacy": 47944
+   },
+   "data": {
+    "cl100k": 41950,
+    "o200k": 42310,
+    "claude_legacy": 47266
+   },
+   "primer": {
+    "cl100k": 50,
+    "o200k": 50,
+    "claude_legacy": 55
+   },
+   "bytes": 109668
+  },
+  {
+   "arm": "json_sparse",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 18838,
+    "o200k": 18927,
+    "claude_legacy": 20849
+   },
+   "data": {
+    "cl100k": 18290,
+    "o200k": 18378,
+    "claude_legacy": 20267
+   },
+   "primer": {
+    "cl100k": 50,
+    "o200k": 50,
+    "claude_legacy": 55
+   },
+   "bytes": 52787
+  },
+  {
+   "arm": "grid",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 6418,
+    "o200k": 6413,
+    "claude_legacy": 6528
+   },
+   "data": {
+    "cl100k": 5175,
+    "o200k": 5176,
+    "claude_legacy": 5233
+   },
+   "primer": {
+    "cl100k": 100,
+    "o200k": 100,
+    "claude_legacy": 100
+   },
+   "bytes": 14490
+  },
+  {
+   "arm": "grid",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 7635,
+    "o200k": 7645,
+    "claude_legacy": 7741
+   },
+   "data": {
+    "cl100k": 6771,
+    "o200k": 6778,
+    "claude_legacy": 6846
+   },
+   "primer": {
+    "cl100k": 100,
+    "o200k": 100,
+    "claude_legacy": 100
+   },
+   "bytes": 16306
+  },
+  {
+   "arm": "grid",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 5474,
+    "o200k": 5477,
+    "claude_legacy": 5527
+   },
+   "data": {
+    "cl100k": 4585,
+    "o200k": 4587,
+    "claude_legacy": 4615
+   },
+   "primer": {
+    "cl100k": 100,
+    "o200k": 100,
+    "claude_legacy": 100
+   },
+   "bytes": 11660
+  },
+  {
+   "arm": "grid",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 5223,
+    "o200k": 5225,
+    "claude_legacy": 5280
+   },
+   "data": {
+    "cl100k": 4537,
+    "o200k": 4538,
+    "claude_legacy": 4557
+   },
+   "primer": {
+    "cl100k": 100,
+    "o200k": 100,
+    "claude_legacy": 100
+   },
+   "bytes": 10925
+  },
+  {
+   "arm": "grid",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 4686,
+    "o200k": 4727,
+    "claude_legacy": 5139
+   },
+   "data": {
+    "cl100k": 4088,
+    "o200k": 4128,
+    "claude_legacy": 4512
+   },
+   "primer": {
+    "cl100k": 100,
+    "o200k": 100,
+    "claude_legacy": 100
+   },
+   "bytes": 13046
+  },
+  {
+   "arm": "grid_packed",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2644,
+    "o200k": 2638,
+    "claude_legacy": 2623
+   },
+   "data": {
+    "cl100k": 1390,
+    "o200k": 1390,
+    "claude_legacy": 1317
+   },
+   "primer": {
+    "cl100k": 111,
+    "o200k": 111,
+    "claude_legacy": 111
+   },
+   "bytes": 10126
+  },
+  {
+   "arm": "grid_packed",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2813,
+    "o200k": 2786,
+    "claude_legacy": 2691
+   },
+   "data": {
+    "cl100k": 1938,
+    "o200k": 1908,
+    "claude_legacy": 1785
+   },
+   "primer": {
+    "cl100k": 111,
+    "o200k": 111,
+    "claude_legacy": 111
+   },
+   "bytes": 10472
+  },
+  {
+   "arm": "grid_packed",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2799,
+    "o200k": 2761,
+    "claude_legacy": 2801
+   },
+   "data": {
+    "cl100k": 1899,
+    "o200k": 1860,
+    "claude_legacy": 1878
+   },
+   "primer": {
+    "cl100k": 111,
+    "o200k": 111,
+    "claude_legacy": 111
+   },
+   "bytes": 7874
+  },
+  {
+   "arm": "grid_packed",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2078,
+    "o200k": 2082,
+    "claude_legacy": 2006
+   },
+   "data": {
+    "cl100k": 1381,
+    "o200k": 1384,
+    "claude_legacy": 1272
+   },
+   "primer": {
+    "cl100k": 111,
+    "o200k": 111,
+    "claude_legacy": 111
+   },
+   "bytes": 7139
+  },
+  {
+   "arm": "grid_packed",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3834,
+    "o200k": 3788,
+    "claude_legacy": 4146
+   },
+   "data": {
+    "cl100k": 3225,
+    "o200k": 3178,
+    "claude_legacy": 3508
+   },
+   "primer": {
+    "cl100k": 111,
+    "o200k": 111,
+    "claude_legacy": 111
+   },
+   "bytes": 13096
+  },
+  {
+   "arm": "rle_rows_dedup",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2168,
+    "o200k": 2163,
+    "claude_legacy": 2282
+   },
+   "data": {
+    "cl100k": 867,
+    "o200k": 868,
+    "claude_legacy": 925
+   },
+   "primer": {
+    "cl100k": 158,
+    "o200k": 158,
+    "claude_legacy": 162
+   },
+   "bytes": 6241
+  },
+  {
+   "arm": "rle_rows_dedup",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1919,
+    "o200k": 1929,
+    "claude_legacy": 2029
+   },
+   "data": {
+    "cl100k": 997,
+    "o200k": 1004,
+    "claude_legacy": 1072
+   },
+   "primer": {
+    "cl100k": 158,
+    "o200k": 158,
+    "claude_legacy": 162
+   },
+   "bytes": 5149
+  },
+  {
+   "arm": "rle_rows_dedup",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3171,
+    "o200k": 3174,
+    "claude_legacy": 3228
+   },
+   "data": {
+    "cl100k": 2224,
+    "o200k": 2226,
+    "claude_legacy": 2254
+   },
+   "primer": {
+    "cl100k": 158,
+    "o200k": 158,
+    "claude_legacy": 162
+   },
+   "bytes": 6450
+  },
+  {
+   "arm": "rle_rows_dedup",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1458,
+    "o200k": 1460,
+    "claude_legacy": 1519
+   },
+   "data": {
+    "cl100k": 714,
+    "o200k": 715,
+    "claude_legacy": 734
+   },
+   "primer": {
+    "cl100k": 158,
+    "o200k": 158,
+    "claude_legacy": 162
+   },
+   "bytes": 3639
+  },
+  {
+   "arm": "rle_rows_dedup",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3467,
+    "o200k": 3509,
+    "claude_legacy": 3924
+   },
+   "data": {
+    "cl100k": 2811,
+    "o200k": 2852,
+    "claude_legacy": 3235
+   },
+   "primer": {
+    "cl100k": 158,
+    "o200k": 158,
+    "claude_legacy": 162
+   },
+   "bytes": 10652
+  },
+  {
+   "arm": "rle_flat",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1999,
+    "o200k": 1994,
+    "claude_legacy": 2115
+   },
+   "data": {
+    "cl100k": 743,
+    "o200k": 744,
+    "claude_legacy": 801
+   },
+   "primer": {
+    "cl100k": 113,
+    "o200k": 113,
+    "claude_legacy": 119
+   },
+   "bytes": 5955
+  },
+  {
+   "arm": "rle_flat",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1688,
+    "o200k": 1698,
+    "claude_legacy": 1799
+   },
+   "data": {
+    "cl100k": 811,
+    "o200k": 818,
+    "claude_legacy": 885
+   },
+   "primer": {
+    "cl100k": 113,
+    "o200k": 113,
+    "claude_legacy": 119
+   },
+   "bytes": 4904
+  },
+  {
+   "arm": "rle_flat",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2718,
+    "o200k": 2721,
+    "claude_legacy": 2777
+   },
+   "data": {
+    "cl100k": 1816,
+    "o200k": 1818,
+    "claude_legacy": 1846
+   },
+   "primer": {
+    "cl100k": 113,
+    "o200k": 113,
+    "claude_legacy": 119
+   },
+   "bytes": 6103
+  },
+  {
+   "arm": "rle_flat",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1377,
+    "o200k": 1379,
+    "claude_legacy": 1440
+   },
+   "data": {
+    "cl100k": 678,
+    "o200k": 679,
+    "claude_legacy": 698
+   },
+   "primer": {
+    "cl100k": 113,
+    "o200k": 113,
+    "claude_legacy": 119
+   },
+   "bytes": 3655
+  },
+  {
+   "arm": "rle_flat",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3353,
+    "o200k": 3395,
+    "claude_legacy": 3812
+   },
+   "data": {
+    "cl100k": 2742,
+    "o200k": 2783,
+    "claude_legacy": 3166
+   },
+   "primer": {
+    "cl100k": 113,
+    "o200k": 113,
+    "claude_legacy": 119
+   },
+   "bytes": 10461
+  },
+  {
+   "arm": "cuboids",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2313,
+    "o200k": 2308,
+    "claude_legacy": 2242
+   },
+   "data": {
+    "cl100k": 1016,
+    "o200k": 1017,
+    "claude_legacy": 896
+   },
+   "primer": {
+    "cl100k": 154,
+    "o200k": 154,
+    "claude_legacy": 151
+   },
+   "bytes": 6185
+  },
+  {
+   "arm": "cuboids",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2016,
+    "o200k": 2026,
+    "claude_legacy": 1927
+   },
+   "data": {
+    "cl100k": 1098,
+    "o200k": 1105,
+    "claude_legacy": 981
+   },
+   "primer": {
+    "cl100k": 154,
+    "o200k": 154,
+    "claude_legacy": 151
+   },
+   "bytes": 4977
+  },
+  {
+   "arm": "cuboids",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 5135,
+    "o200k": 5138,
+    "claude_legacy": 4227
+   },
+   "data": {
+    "cl100k": 4192,
+    "o200k": 4194,
+    "claude_legacy": 3264
+   },
+   "primer": {
+    "cl100k": 154,
+    "o200k": 154,
+    "claude_legacy": 151
+   },
+   "bytes": 8184
+  },
+  {
+   "arm": "cuboids",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1866,
+    "o200k": 1868,
+    "claude_legacy": 1712
+   },
+   "data": {
+    "cl100k": 1126,
+    "o200k": 1127,
+    "claude_legacy": 938
+   },
+   "primer": {
+    "cl100k": 154,
+    "o200k": 154,
+    "claude_legacy": 151
+   },
+   "bytes": 3965
+  },
+  {
+   "arm": "cuboids",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 5158,
+    "o200k": 5202,
+    "claude_legacy": 4873
+   },
+   "data": {
+    "cl100k": 4506,
+    "o200k": 4549,
+    "claude_legacy": 4195
+   },
+   "primer": {
+    "cl100k": 154,
+    "o200k": 154,
+    "claude_legacy": 151
+   },
+   "bytes": 11926
+  },
+  {
+   "arm": "cuboids_paint",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2254,
+    "o200k": 2249,
+    "claude_legacy": 2214
+   },
+   "data": {
+    "cl100k": 934,
+    "o200k": 935,
+    "claude_legacy": 846
+   },
+   "primer": {
+    "cl100k": 177,
+    "o200k": 177,
+    "claude_legacy": 173
+   },
+   "bytes": 6183
+  },
+  {
+   "arm": "cuboids_paint",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1821,
+    "o200k": 1831,
+    "claude_legacy": 1791
+   },
+   "data": {
+    "cl100k": 880,
+    "o200k": 887,
+    "claude_legacy": 823
+   },
+   "primer": {
+    "cl100k": 177,
+    "o200k": 177,
+    "claude_legacy": 173
+   },
+   "bytes": 4846
+  },
+  {
+   "arm": "cuboids_paint",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3950,
+    "o200k": 3953,
+    "claude_legacy": 3367
+   },
+   "data": {
+    "cl100k": 2984,
+    "o200k": 2986,
+    "claude_legacy": 2382
+   },
+   "primer": {
+    "cl100k": 177,
+    "o200k": 177,
+    "claude_legacy": 173
+   },
+   "bytes": 6914
+  },
+  {
+   "arm": "cuboids_paint",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1505,
+    "o200k": 1507,
+    "claude_legacy": 1432
+   },
+   "data": {
+    "cl100k": 742,
+    "o200k": 743,
+    "claude_legacy": 636
+   },
+   "primer": {
+    "cl100k": 177,
+    "o200k": 177,
+    "claude_legacy": 173
+   },
+   "bytes": 3640
+  },
+  {
+   "arm": "cuboids_paint",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 4475,
+    "o200k": 4519,
+    "claude_legacy": 4433
+   },
+   "data": {
+    "cl100k": 3800,
+    "o200k": 3843,
+    "claude_legacy": 3733
+   },
+   "primer": {
+    "cl100k": 177,
+    "o200k": 177,
+    "claude_legacy": 173
+   },
+   "bytes": 11232
+  },
+  {
+   "arm": "cuboids_p3",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2131,
+    "o200k": 2126,
+    "claude_legacy": 2252
+   },
+   "data": {
+    "cl100k": 783,
+    "o200k": 784,
+    "claude_legacy": 857
+   },
+   "primer": {
+    "cl100k": 205,
+    "o200k": 205,
+    "claude_legacy": 200
+   },
+   "bytes": 6661
+  },
+  {
+   "arm": "cuboids_p3",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1727,
+    "o200k": 1737,
+    "claude_legacy": 1836
+   },
+   "data": {
+    "cl100k": 758,
+    "o200k": 765,
+    "claude_legacy": 841
+   },
+   "primer": {
+    "cl100k": 205,
+    "o200k": 205,
+    "claude_legacy": 200
+   },
+   "bytes": 5438
+  },
+  {
+   "arm": "cuboids_p3",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3271,
+    "o200k": 3274,
+    "claude_legacy": 3337
+   },
+   "data": {
+    "cl100k": 2277,
+    "o200k": 2279,
+    "claude_legacy": 2325
+   },
+   "primer": {
+    "cl100k": 205,
+    "o200k": 205,
+    "claude_legacy": 200
+   },
+   "bytes": 9371
+  },
+  {
+   "arm": "cuboids_p3",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1365,
+    "o200k": 1367,
+    "claude_legacy": 1415
+   },
+   "data": {
+    "cl100k": 574,
+    "o200k": 575,
+    "claude_legacy": 592
+   },
+   "primer": {
+    "cl100k": 205,
+    "o200k": 205,
+    "claude_legacy": 200
+   },
+   "bytes": 4197
+  },
+  {
+   "arm": "cuboids_p3",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 4032,
+    "o200k": 4076,
+    "claude_legacy": 4459
+   },
+   "data": {
+    "cl100k": 3329,
+    "o200k": 3372,
+    "claude_legacy": 3732
+   },
+   "primer": {
+    "cl100k": 205,
+    "o200k": 205,
+    "claude_legacy": 200
+   },
+   "bytes": 12657
+  },
+  {
+   "arm": "hybrid",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2460,
+    "o200k": 2455,
+    "claude_legacy": 2560
+   },
+   "data": {
+    "cl100k": 809,
+    "o200k": 810,
+    "claude_legacy": 854
+   },
+   "primer": {
+    "cl100k": 508,
+    "o200k": 508,
+    "claude_legacy": 511
+   },
+   "bytes": 7491
+  },
+  {
+   "arm": "hybrid",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2120,
+    "o200k": 2130,
+    "claude_legacy": 2221
+   },
+   "data": {
+    "cl100k": 848,
+    "o200k": 855,
+    "claude_legacy": 915
+   },
+   "primer": {
+    "cl100k": 508,
+    "o200k": 508,
+    "claude_legacy": 511
+   },
+   "bytes": 6346
+  },
+  {
+   "arm": "hybrid",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3124,
+    "o200k": 3127,
+    "claude_legacy": 3176
+   },
+   "data": {
+    "cl100k": 1827,
+    "o200k": 1829,
+    "claude_legacy": 1853
+   },
+   "primer": {
+    "cl100k": 508,
+    "o200k": 508,
+    "claude_legacy": 511
+   },
+   "bytes": 7540
+  },
+  {
+   "arm": "hybrid",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1783,
+    "o200k": 1785,
+    "claude_legacy": 1839
+   },
+   "data": {
+    "cl100k": 689,
+    "o200k": 690,
+    "claude_legacy": 705
+   },
+   "primer": {
+    "cl100k": 508,
+    "o200k": 508,
+    "claude_legacy": 511
+   },
+   "bytes": 5092
+  },
+  {
+   "arm": "hybrid",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3759,
+    "o200k": 3801,
+    "claude_legacy": 4211
+   },
+   "data": {
+    "cl100k": 2753,
+    "o200k": 2794,
+    "claude_legacy": 3173
+   },
+   "primer": {
+    "cl100k": 508,
+    "o200k": 508,
+    "claude_legacy": 511
+   },
+   "bytes": 11898
+  },
+  {
+   "arm": "dotgrid",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2082,
+    "o200k": 2077,
+    "claude_legacy": 2224
+   },
+   "data": {
+    "cl100k": 762,
+    "o200k": 763,
+    "claude_legacy": 850
+   },
+   "primer": {
+    "cl100k": 177,
+    "o200k": 177,
+    "claude_legacy": 179
+   },
+   "bytes": 6677
+  },
+  {
+   "arm": "dotgrid",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2004,
+    "o200k": 1997,
+    "claude_legacy": 2132
+   },
+   "data": {
+    "cl100k": 1063,
+    "o200k": 1053,
+    "claude_legacy": 1158
+   },
+   "primer": {
+    "cl100k": 177,
+    "o200k": 177,
+    "claude_legacy": 179
+   },
+   "bytes": 6430
+  },
+  {
+   "arm": "dotgrid",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3043,
+    "o200k": 3034,
+    "claude_legacy": 3136
+   },
+   "data": {
+    "cl100k": 2077,
+    "o200k": 2067,
+    "claude_legacy": 2145
+   },
+   "primer": {
+    "cl100k": 177,
+    "o200k": 177,
+    "claude_legacy": 179
+   },
+   "bytes": 8180
+  },
+  {
+   "arm": "dotgrid",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1629,
+    "o200k": 1627,
+    "claude_legacy": 1671
+   },
+   "data": {
+    "cl100k": 866,
+    "o200k": 863,
+    "claude_legacy": 869
+   },
+   "primer": {
+    "cl100k": 177,
+    "o200k": 177,
+    "claude_legacy": 179
+   },
+   "bytes": 4733
+  },
+  {
+   "arm": "dotgrid",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3651,
+    "o200k": 3635,
+    "claude_legacy": 4147
+   },
+   "data": {
+    "cl100k": 2976,
+    "o200k": 2959,
+    "claude_legacy": 3441
+   },
+   "primer": {
+    "cl100k": 177,
+    "o200k": 177,
+    "claude_legacy": 179
+   },
+   "bytes": 11644
+  },
+  {
+   "arm": "pa_mcmcp_boxes",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3096,
+    "o200k": 3092,
+    "claude_legacy": 3195
+   },
+   "data": {
+    "cl100k": 1886,
+    "o200k": 1888,
+    "claude_legacy": 1931
+   },
+   "primer": {
+    "cl100k": 68,
+    "o200k": 68,
+    "claude_legacy": 69
+   },
+   "bytes": 7743
+  },
+  {
+   "arm": "pa_mcmcp_boxes",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2720,
+    "o200k": 2731,
+    "claude_legacy": 2820
+   },
+   "data": {
+    "cl100k": 1889,
+    "o200k": 1897,
+    "claude_legacy": 1956
+   },
+   "primer": {
+    "cl100k": 68,
+    "o200k": 68,
+    "claude_legacy": 69
+   },
+   "bytes": 6267
+  },
+  {
+   "arm": "pa_mcmcp_boxes",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 7556,
+    "o200k": 7560,
+    "claude_legacy": 7611
+   },
+   "data": {
+    "cl100k": 6700,
+    "o200k": 6703,
+    "claude_legacy": 6730
+   },
+   "primer": {
+    "cl100k": 68,
+    "o200k": 68,
+    "claude_legacy": 69
+   },
+   "bytes": 12352
+  },
+  {
+   "arm": "pa_mcmcp_boxes",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2386,
+    "o200k": 2389,
+    "claude_legacy": 2445
+   },
+   "data": {
+    "cl100k": 1733,
+    "o200k": 1735,
+    "claude_legacy": 1753
+   },
+   "primer": {
+    "cl100k": 68,
+    "o200k": 68,
+    "claude_legacy": 69
+   },
+   "bytes": 4889
+  },
+  {
+   "arm": "pa_mcmcp_boxes",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 8624,
+    "o200k": 8641,
+    "claude_legacy": 8965
+   },
+   "data": {
+    "cl100k": 8059,
+    "o200k": 8075,
+    "claude_legacy": 8369
+   },
+   "primer": {
+    "cl100k": 68,
+    "o200k": 68,
+    "claude_legacy": 69
+   },
+   "bytes": 18411
+  },
+  {
+   "arm": "pa_mcmcp_slice",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3676,
+    "o200k": 3526,
+    "claude_legacy": 3736
+   },
+   "data": {
+    "cl100k": 2438,
+    "o200k": 2295,
+    "claude_legacy": 2445
+   },
+   "primer": {
+    "cl100k": 95,
+    "o200k": 95,
+    "claude_legacy": 96
+   },
+   "bytes": 13074
+  },
+  {
+   "arm": "pa_mcmcp_slice",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 4041,
+    "o200k": 3875,
+    "claude_legacy": 3971
+   },
+   "data": {
+    "cl100k": 3182,
+    "o200k": 3014,
+    "claude_legacy": 3080
+   },
+   "primer": {
+    "cl100k": 95,
+    "o200k": 95,
+    "claude_legacy": 96
+   },
+   "bytes": 13785
+  },
+  {
+   "arm": "pa_mcmcp_slice",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 4132,
+    "o200k": 3930,
+    "claude_legacy": 3961
+   },
+   "data": {
+    "cl100k": 3248,
+    "o200k": 3046,
+    "claude_legacy": 3053
+   },
+   "primer": {
+    "cl100k": 95,
+    "o200k": 95,
+    "claude_legacy": 96
+   },
+   "bytes": 10559
+  },
+  {
+   "arm": "pa_mcmcp_slice",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3240,
+    "o200k": 3081,
+    "claude_legacy": 3025
+   },
+   "data": {
+    "cl100k": 2559,
+    "o200k": 2400,
+    "claude_legacy": 2306
+   },
+   "primer": {
+    "cl100k": 95,
+    "o200k": 95,
+    "claude_legacy": 96
+   },
+   "bytes": 9480
+  },
+  {
+   "arm": "pa_mcmcp_slice",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": false,
+   "prompt": {
+    "cl100k": 6144,
+    "o200k": 6197,
+    "claude_legacy": 6634
+   },
+   "data": {
+    "cl100k": 5551,
+    "o200k": 5604,
+    "claude_legacy": 6011
+   },
+   "primer": {
+    "cl100k": 95,
+    "o200k": 95,
+    "claude_legacy": 96
+   },
+   "bytes": 19667
+  },
+  {
+   "arm": "pa_mcpfm_layers+states",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3200,
+    "o200k": 3196,
+    "claude_legacy": 3421
+   },
+   "data": {
+    "cl100k": 1987,
+    "o200k": 1989,
+    "claude_legacy": 2150
+   },
+   "primer": {
+    "cl100k": 71,
+    "o200k": 71,
+    "claude_legacy": 76
+   },
+   "bytes": 8201
+  },
+  {
+   "arm": "pa_mcpfm_layers+states",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 3417,
+    "o200k": 3428,
+    "claude_legacy": 3683
+   },
+   "data": {
+    "cl100k": 2583,
+    "o200k": 2591,
+    "claude_legacy": 2812
+   },
+   "primer": {
+    "cl100k": 71,
+    "o200k": 71,
+    "claude_legacy": 76
+   },
+   "bytes": 8107
+  },
+  {
+   "arm": "pa_mcpfm_layers+states",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 4758,
+    "o200k": 4762,
+    "claude_legacy": 5306
+   },
+   "data": {
+    "cl100k": 3899,
+    "o200k": 3902,
+    "claude_legacy": 4418
+   },
+   "primer": {
+    "cl100k": 71,
+    "o200k": 71,
+    "claude_legacy": 76
+   },
+   "bytes": 9125
+  },
+  {
+   "arm": "pa_mcpfm_layers+states",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 2888,
+    "o200k": 2891,
+    "claude_legacy": 3120
+   },
+   "data": {
+    "cl100k": 2232,
+    "o200k": 2234,
+    "claude_legacy": 2421
+   },
+   "primer": {
+    "cl100k": 71,
+    "o200k": 71,
+    "claude_legacy": 76
+   },
+   "bytes": 6420
+  },
+  {
+   "arm": "pa_mcpfm_layers+states",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 4655,
+    "o200k": 4672,
+    "claude_legacy": 5229
+   },
+   "data": {
+    "cl100k": 4087,
+    "o200k": 4103,
+    "claude_legacy": 4626
+   },
+   "primer": {
+    "cl100k": 71,
+    "o200k": 71,
+    "claude_legacy": 76
+   },
+   "bytes": 12767
+  },
+  {
+   "arm": "tools",
+   "world": "factory",
+   "questions": 15,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1988,
+    "o200k": 1982,
+    "claude_legacy": 2090
+   },
+   "data": {
+    "cl100k": 0,
+    "o200k": 0,
+    "claude_legacy": 0
+   },
+   "primer": {
+    "cl100k": 879,
+    "o200k": 879,
+    "claude_legacy": 930
+   },
+   "bytes": 7158
+  },
+  {
+   "arm": "tools",
+   "world": "village",
+   "questions": 14,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1609,
+    "o200k": 1612,
+    "claude_legacy": 1690
+   },
+   "data": {
+    "cl100k": 0,
+    "o200k": 0,
+    "claude_legacy": 0
+   },
+   "primer": {
+    "cl100k": 879,
+    "o200k": 879,
+    "claude_legacy": 930
+   },
+   "bytes": 5721
+  },
+  {
+   "arm": "tools",
+   "world": "cave",
+   "questions": 13,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1634,
+    "o200k": 1635,
+    "claude_legacy": 1707
+   },
+   "data": {
+    "cl100k": 0,
+    "o200k": 0,
+    "claude_legacy": 0
+   },
+   "primer": {
+    "cl100k": 879,
+    "o200k": 879,
+    "claude_legacy": 930
+   },
+   "bytes": 5690
+  },
+  {
+   "arm": "tools",
+   "world": "hills",
+   "questions": 11,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1431,
+    "o200k": 1432,
+    "claude_legacy": 1518
+   },
+   "data": {
+    "cl100k": 0,
+    "o200k": 0,
+    "claude_legacy": 0
+   },
+   "primer": {
+    "cl100k": 879,
+    "o200k": 879,
+    "claude_legacy": 930
+   },
+   "bytes": 5121
+  },
+  {
+   "arm": "tools",
+   "world": "modbase",
+   "questions": 9,
+   "data_lossless": true,
+   "prompt": {
+    "cl100k": 1345,
+    "o200k": 1346,
+    "claude_legacy": 1424
+   },
+   "data": {
+    "cl100k": 0,
+    "o200k": 0,
+    "claude_legacy": 0
+   },
+   "primer": {
+    "cl100k": 881,
+    "o200k": 881,
+    "claude_legacy": 932
+   },
+   "bytes": 4864
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+Below is a complete, exact description of a small Minecraft region of size 16x16x16 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..15, y 0..15, z 0..15. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps ids to block states. The region is cut into cubes of side 16 (smaller at the far edges). Each cube starts with a line `@ x y z <mode>` giving the region-local coordinate of the cube's minimum corner; ALL coordinates inside that cube's body are relative to that corner. Modes: `fill <id>` = the whole cube is one block. `boxes` = `default <id>` fills the whole box first. Then groups: a line with just a palette id, followed by boxes of that block, one per line, written `X Y Z` where each of X, Y, Z is either one number or an inclusive range `a-b` (so `0-15 4 2-3` is the 16x1x2 box x 0..15, y 4, z 2..3). Groups are applied IN ORDER and a later box OVERWRITES earlier ones: the block at a cell is given by the LAST box that contains it (or the default if none does). `rows` = one section per horizontal layer headed `y=<n>`, bottom to top; inside, one text row per z (first row z=0). A row is a list of runs along +x: `<id><count>` means `count` consecutive cells of that block, a bare `<id>` means one cell; runs in a row sum to the x size. A row `^N` means the next N rows are identical to the row above. A header `y=A..B` means layers A through B are all identical to the section that follows. `flat` = ONE run-length stream over the whole box in y-major order: index = (y*sz + z)*sx + x, i.e. x varies fastest, then z, then y. `<id><count>` is a run of `count` cells, a bare `<id>` is one cell; runs continue across row and layer boundaries. `packed` = one section per horizontal layer, bottom to top, headed `y=<n>`. Each section has one text row per z (first row z=0, increasing downward); within a row the cells run x=0,1,2,... left to right, with NO separator (one character per cell). Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 16 16 16
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:sand
+c minecraft:stone
+d minecraft:deepslate[axis=y]
+e minecraft:bedrock
+f minecraft:dirt
+g minecraft:water[level=0]
+h minecraft:grass_block[snowy=false]
+i minecraft:deepslate_coal_ore
+j minecraft:deepslate_diamond_ore
+k minecraft:gold_ore
+l minecraft:dandelion
+m minecraft:deepslate_redstone_ore[lit=false]
+sections 16
+@ 0 0 0 flat
+e256 d11 c3 d13 c3 d40 i d15 i d35 j d15 j d48 c3 d12 c4 d12 c4 d13 c3 d13 c3 d8 c10 d6 c10 d7 c9 d7 i d2 c6 d7 i d7 c d6 i2 d7 c d15 c d15 c d15 c d6 c10 d4 c12 m d c30 d2 c14 d4 c12 d5 c11 d2 c14 d2 c14 d2 c73 d2 c19 b3 c13 b4 c12 b4 c12 b4 c12 b5 c11 b5 c11 b5 c11 b6 c10 b9 c7 b9 c7 b9 c7 b9 c7 b9 c7 b10 c6 b10 c6 b10 c k2 c3 b9 c7 b9 c7 b9 c7 b9 c7 b9 c7 b9 c7 b9 c7 b10 c6 b15 c b15 c b15 c b15 c b15 c b15 c b15 c b14 c2 b14 c2 b13 c3 b12 c4 b12 c4 b11 c5 b12 c4 b13 c3 b15 c b15 f b15 f b15 f b15 f b15 f b15 f b15 f b14 f2 b14 f2 b13 f3 b12 f4 b12 f4 b11 f5 b12 f4 b13 f3 b15 f b15 f b15 f b15 f b15 f b15 f b15 f b15 f b14 f2 g3 b11 f2 g4 b9 f3 g4 b8 f4 g4 b8 f4 g5 b6 f5 g5 b7 f4 g5 b8 f3 g6 b9 f a9 b6 f a9 b6 f a9 b6 f a9 b6 f a9 b6 f a10 b5 f a10 b5 f a10 b4 f2 a9 b5 f2 a9 b4 f3 a9 b3 f4 a9 b3 f4 a9 b2 f5 a9 b3 f4 a9 b4 f3 a10 b5 f a15 h a15 h a15 h a15 h a15 h a15 h a15 h a14 h2 a14 h2 a13 h3 a12 h4 a12 h4 a11 h5 a12 h4 a13 h3 a15 h a157 l a1378
+
+## Questions
+hills-01: What is the exact block state at x=14, y=9, z=12?
+hills-02: What is the exact block state at x=11, y=7, z=12?
+hills-03: What is the exact block state at x=0, y=1, z=11?
+hills-04: What is the exact block state at x=8, y=2, z=15?
+hills-05: How many blocks with id `minecraft:dirt` (any properties) are in the region?
+hills-06: How many blocks with id `minecraft:deepslate_coal_ore` (any properties) are in the region?
+hills-07: In the vertical column x=3, z=12, what is the y of the highest block that is not `minecraft:air`?
+hills-08: In the vertical column x=10, z=5, what is the y of the highest block that is not `minecraft:air`?
+hills-09: In the vertical column x=14, z=14, what is the y of the highest block that is not `minecraft:air`?
+hills-10: Which `minecraft:deepslate_coal_ore` block is nearest to the position x=2, y=10, z=6 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+hills-11: Give the bounding box of all `minecraft:water` blocks (any properties) as [xmin,ymin,zmin,xmax,ymax,zmax].
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

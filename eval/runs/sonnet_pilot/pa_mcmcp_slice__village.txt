@@ -1,0 +1,17 @@
+SEEN: ...................."]}]}
+
+ANSWERS
+village-01: "minecraft:wall_torch[facing=south]"
+village-02: "minecraft:air"
+village-03: "minecraft:stone_bricks"
+village-04: "minecraft:grass_block[snowy=false]"
+village-05: 8
+village-06: 22
+village-07: 13
+village-08: 4
+village-09: [2,4,2,10,11,8]
+village-10: [9,2,11]
+village-11: false
+village-12: true
+village-13: 14
+village-14: [2,5,5]

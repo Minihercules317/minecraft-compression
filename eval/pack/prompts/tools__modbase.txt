@@ -1,0 +1,39 @@
+You are answering questions about a small Minecraft region of size 16x8x16 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..15, y 0..7, z 0..15.
+
+You do NOT get the region's contents directly. Use the query tools to inspect it; they run exact computations on the real data. Run a tool with this exact shell command form (and use NO other commands, files or code):
+  ./run.sh -m mcspatial.toolcli modbase <tool> '<json arguments>'
+for example:  ./run.sh -m mcspatial.toolcli modbase get_block '{"x":1,"y":1,"z":2}'
+Tools:
+- get_block(x, y, z): Exact block state at one position.
+- neighbors(x, y, z): Block states of a position and its six face neighbours.
+- count_blocks([query], [box]): Count blocks per state, optionally filtered by a query and a box. Block query: comma-separated terms. A term that is an existing block id (`minecraft:stone`) or full state matches exactly that block; any other term is a substring of the block id (`iron_ore`, `gtceu:lv_`); a term with `*` is a glob on the full state string (`*[facing=north]*`).
+- find_blocks(query, [near], [radius], [limit]): Positions of blocks matching a query; with `near` they are sorted by Manhattan distance. Block query: comma-separated terms. A term that is an existing block id (`minecraft:stone`) or full state matches exactly that block; any other term is a substring of the block id (`iron_ore`, `gtceu:lv_`); a term with `*` is a glob on the full state string (`*[facing=north]*`).
+- get_region(x1, y1, z1, x2, y2, z2, [view]): Exact contents of a box. view=boxes (default): non-overlapping cuboids per block state, air omitted - best for built structures. view=layers: one labelled character grid per y level - best for small irregular areas (max 4096 cells).
+- summarize_region(x1, y1, z1, x2, y2, z2, [cell]): Coarse composition of a large box: dominant blocks per cell^3 cube. Use to decide where to look closer.
+- connected_components(query, [box], [limit]): Groups of blocks matching a query that touch face-to-face (size and bounding box of each). Block query: comma-separated terms. A term that is an existing block id (`minecraft:stone`) or full state matches exactly that block; any other term is a substring of the block id (`iron_ore`, `gtceu:lv_`); a term with `*` is a glob on the full state string (`*[facing=north]*`).
+- trace_network(x, y, z, via, [targets], [box]): From a start block, follow face-adjacent blocks matching `via` (e.g. a cable or pipe id). With `targets` (a block query), report which matching blocks touch that network and which do NOT; without it, list every non-air block touching the network. Geometric adjacency only: it does not know mod-specific connection rules. Block query: comma-separated terms. A term that is an existing block id (`minecraft:stone`) or full state matches exactly that block; any other term is a substring of the block id (`iron_ore`, `gtceu:lv_`); a term with `*` is a glob on the full state string (`*[facing=north]*`).
+- path_exists(x1, y1, z1, x2, y2, z2, [through], [box]): Is there a face-connected path between two positions through blocks matching `through` (default air)? Returns the step count, or where the search got stuck and what blocks it.
+- diff_regions(ax, ay, az, bx, by, bz, sx, sy, sz): Cell-by-cell differences between two boxes of the same size given by their minimum corners (e.g. compare a working multiblock with a broken one).
+`box` arguments are [x1,y1,z1,x2,y2,z2]; `near` is [x,y,z]. Arguments in [brackets] are optional.
+
+## Questions
+modbase-01: What is the exact block state at x=3, y=4, z=3?
+modbase-02: What is the exact block state at x=14, y=4, z=14?
+modbase-03: What is the exact block state at x=1, y=0, z=13?
+modbase-04: What is the exact block state at x=5, y=3, z=2?
+modbase-05: What is the exact block state at x=6, y=3, z=13?
+modbase-06: How many blocks with id `bloodmagic:vibrant_stairs` (any properties) are in the region?
+modbase-07: How many blocks with id `draconicevolution:elementium_pipe` (any properties) are in the region?
+modbase-08: How many blocks whose id ends with `_machine` have the property `active=true`?
+modbase-09: Which `draconicevolution:elementium_pipe` block is nearest to the position x=6, y=2, z=3 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

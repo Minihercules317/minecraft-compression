@@ -1,0 +1,56 @@
+Below is a complete, exact description of a small Minecraft region of size 16x16x16 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..15, y 0..15, z 0..15. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps ids to block states. The region is cut into cubes of side 16 (smaller at the far edges). Each cube starts with a line `@ x y z <mode>` giving the region-local coordinate of the cube's minimum corner; ALL coordinates inside that cube's body are relative to that corner. Modes: `fill <id>` = the whole cube is one block. `boxes` = `default <id>` fills the whole box first. Then groups: a line with just a palette id, followed by boxes of that block, one per line, written `X Y Z` where each of X, Y, Z is either one number or an inclusive range `a-b` (so `0-15 4 2-3` is the 16x1x2 box x 0..15, y 4, z 2..3). Groups are applied IN ORDER and a later box OVERWRITES earlier ones: the block at a cell is given by the LAST box that contains it (or the default if none does). `rows` = one section per horizontal layer headed `y=<n>`, bottom to top; inside, one text row per z (first row z=0). A row is a list of runs along +x: `<id><count>` means `count` consecutive cells of that block, a bare `<id>` means one cell; runs in a row sum to the x size. A row `^N` means the next N rows are identical to the row above. A header `y=A..B` means layers A through B are all identical to the section that follows. `flat` = ONE run-length stream over the whole box in y-major order: index = (y*sz + z)*sx + x, i.e. x varies fastest, then z, then y. `<id><count>` is a run of `count` cells, a bare `<id>` is one cell; runs continue across row and layer boundaries. `packed` = one section per horizontal layer, bottom to top, headed `y=<n>`. Each section has one text row per z (first row z=0, increasing downward); within a row the cells run x=0,1,2,... left to right, with NO separator (one character per cell). Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 16 16 16
+origin 0 0 0
+palette
+a minecraft:stone
+b minecraft:deepslate[axis=y]
+c minecraft:air
+d minecraft:lava[level=0]
+e minecraft:tuff
+f minecraft:diorite
+g minecraft:andesite
+h minecraft:granite
+i minecraft:gravel
+j minecraft:moss_block
+k minecraft:deepslate_coal_ore
+l minecraft:dirt
+m minecraft:iron_ore
+n minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]
+o minecraft:copper_ore
+p minecraft:deepslate_iron_ore
+q minecraft:deepslate_diamond_ore
+r minecraft:deepslate_redstone_ore[lit=false]
+sections 16
+@ 0 0 0 flat
+i3 b e6 b5 d i3 b e6 b6 d4 b e4 d b6 d5 b3 d6 b5 d2 b3 d2 b4 d2 b3 d2 b3 d2 b9 d7 b9 d7 b9 d6 b10 d6 b10 d5 b11 d4 b12 d4 b9 d7 b9 d6 b10 d5 b11 i3 b e6 b6 i3 b e6 b6 d4 b e4 b7 d5 b3 d8 b3 d2 b3 d5 j d2 b3 d3 b d3 b9 d7 b9 d7 b9 j d5 b10 d4 j d b10 d2 j d2 b11 d j d2 b12 d4 b12 d4 b9 d6 b10 d5 b11 i2 c2 e6 b6 i2 c2 e6 b6 i c4 e4 b6 c6 b7 c6 b2 c2 b3 c5 b6 c n c7 b8 c b c3 b10 c5 b10 c6 b10 c6 b10 c5 b12 c3 b30 c b10 c2 b2 c3 b10 c6 b9 c5 e5 b6 c5 e5 b7 c4 e4 b6 c b c2 b c b9 c4 b2 c4 b4 c3 b c b6 c7 b11 c5 b12 c3 b j b c j b2 c6 b6 c2 b2 c5 b11 c4 q b13 r b32 k b8 c2 b3 c2 b10 c2 b c4 b7 c3 n c2 e5 b6 c5 e5 b6 c5 e4 b7 c5 j e2 b7 c4 b c4 b6 c4 j b5 c2 b4 c b c b8 c2 b3 c b c2 b7 c3 b c2 b c3 b2 c9 b2 c2 b2 c5 b62 k2 b7 c b14 c4 b c3 b8 c b2 e c2 e5 b8 e c2 e5 b6 c5 e5 b6 c6 e3 b7 c8 b7 c5 b3 c2 b6 c5 b4 c b3 p b c6 b4 c2 b2 p b c b c4 b4 c7 b c4 b6 c4 b17 c b15 c b14 j c b15 c b15 c5 b4 k2 b5 c a2 e c3 e4 b4 a2 e3 n c2 e4 b4 a2 b2 c3 e5 b6 c6 e3 b7 c8 a3 b5 c5 a2 c2 a2 b4 c5 f2 a c2 a2 b4 c5 b3 c2 b5 c7 b3 c3 b3 c2 b c3 b5 c7 b14 c2 b14 c2 b10 k b3 c b9 k b k b4 c b8 k b5 e c5 b4 k b6 c a4 c2 e4 b2 a2 l a5 c2 e4 b2 a8 c2 a10 b3 a c2 a7 b6 a2 c3 a5 b6 a3 c2 a5 b2 c4 f4 c2 a4 b2 c3 n f4 c2 f a2 b3 c4 f4 c3 b5 c g2 f b6 c2 b2 a c2 g3 b7 c6 g2 b11 a c a b10 k b3 c b15 c b14 c2 e b2 c3 b6 c5 a4 c a15 c a15 c2 a15 c a10 b2 a3 c2 a7 b4 a4 c2 a6 b4 f4 c2 a6 b3 f6 c2 a6 b f6 a2 c2 a5 c g2 f a5 c3 a4 c g2 a5 j c3 a5 g3 a5 c n c4 a2 g3 a4 l c6 a2 g4 a2 l2 c6 a2 b3 c a2 l j c3 a3 e2 b2 c3 a l c3 a3 b e2 a4 c a15 c a16 c a15 c a15 c2 a15 c2 a14 c2 a8 g a5 c2 a8 g a6 c2 a7 g2 a6 c2 a6 g2 a5 c3 a6 g2 a2 m a2 c2 a7 g3 a j a2 c a8 g3 c2 j a c a8 g2 c3 a l c l a7 g2 c6 m a11 c a15 c a32 c a15 c a15 c2 a9 g a4 c2 a9 g2 a3 c2 a9 g2 a3 c3 a8 g a5 c2 a8 g a2 c5 a10 c6 a8 f a c5 a9 f2 c6 a8 f2 c6 a8 f c7 m a10 c2 a15 c a15 c a16 c a15 c a15 c2 a9 g2 a4 c a9 g2 a3 c2 a9 g2 a3 c2 a9 g a4 c2 a13 c3 a11 c4 a10 f a c4 a5 m a4 f c6 h2 a2 m2 a3 f c3 n c2 h2 a3 m2 a2 c3 a c4 h a10 c2 a7 c a7 c a7 c a7 c a7 c a8 c a15 c a16 c a9 g2 a4 c2 a8 g3 a2 c2 a9 g2 a3 c2 a9 g a4 c a14 c2 a12 c3 a13 c a2 j a h a8 f c2 a2 h4 a7 f c2 a2 c2 h2 a4 f3 c3 a c4 h a c2 a f3 i2 a c2 a3 o2 a6 i a3 c a15 c a7 c a7 c2 a15 c a10 g a4 c2 a9 g3 a2 c2 a9 g3 a2 c2 a9 g3 a2 c a15 c a14 c2 a12 c4 a12 c4 h3 a7 f2 c5 h2 a4 f2 a f c6 h3 a f5 c8 h2 a2 f4 i2 a2 c2 a3 o a6 i a2 c2 a14 c2 a14 c2 a14 c2 a11 g a j a c2 a10 g3 a c2 a10 g3 a c2 a10 g3 a c2 a10 c a4 c2 a9 c a4 n c a14 c3 a11 c5 h a7 f3 c5 h a4 f2 a f2 c n c4 h2 a f5 c8 h2 a f5 i a3 c2 a13 c3 a12 c3 a12 c3 a13 c3 a12 g c3 a12 c5 a11 c5 a10 c3 g a c2 a9 c3 a3 c2 a9 c a5 c2 a15 c a14 h c h a7 f3 a2 h2 c h a7 f4 a h c2 h2 a2 f6 c6 h2 a3 f3
+
+## Questions
+cave-01: What is the exact block state at x=2, y=4, z=0?
+cave-02: What is the exact block state at x=8, y=3, z=10?
+cave-03: What is the exact block state at x=1, y=3, z=8?
+cave-04: What is the exact block state at x=9, y=8, z=10?
+cave-05: How many blocks with id `minecraft:deepslate_coal_ore` (any properties) are in the region?
+cave-06: How many blocks with id `minecraft:gravel` (any properties) are in the region?
+cave-07: Which `minecraft:deepslate_coal_ore` block is nearest to the position x=5, y=1, z=1 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+cave-08: Which `minecraft:iron_ore` block is nearest to the position x=7, y=2, z=7 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+cave-09: Can you get from x=4, y=15, z=1 to x=15, y=5, z=14 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-10: Can you get from x=0, y=2, z=14 to x=12, y=12, z=0 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-11: Can you get from x=12, y=12, z=0 to x=12, y=13, z=2 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-12: Can you get from x=12, y=13, z=2 to x=1, y=2, z=15 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+cave-13: How many `minecraft:air` blocks are inside the box x=4..9, y=4..8, z=4..9 (inclusive)?
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

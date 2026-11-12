@@ -1,0 +1,17 @@
+{
+ "arm": "rle_flat",
+ "world": "village",
+ "agent": "af05345b27468c97f",
+ "model": "claude-sonnet-5-5",
+ "completed": true,
+ "api_responses": 2,
+ "resumed_after_limit": false,
+ "tool_calls": 0,
+ "input_tokens": 62822,
+ "output_tokens": 14800,
+ "real_prompt_tokens_as_read": 4662,
+ "proxy_prompt_tokens_as_read": 1778,
+ "proxy_prompt_tokens_raw": 1698,
+ "protocol_violations": [],
+ "seen_ok": true
+}

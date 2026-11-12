@@ -1,0 +1,176 @@
+Below is a complete, exact description of a small Minecraft region of size 16x16x16 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..15, y 0..15, z 0..15. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps one-character ids to block states; `.` is the most common block. After `layers`: one section per horizontal layer headed `y=<n>`, bottom to top. Each row is `<z>|<cells>`: the number before the bar is the row's z, and after the bar there is exactly one id per cell for x=0,1,2,... with no separators (if ids are 2 characters wide, every cell is 2 characters). A line `^N` means the next N rows (the z values that are skipped) are identical to the row above. A header `y=A..B` means layers A through B are all identical to the section that follows. Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 16 16 16
+origin 0 0 0
+palette
+. minecraft:air
+a minecraft:sand
+b minecraft:stone
+c minecraft:deepslate[axis=y]
+d minecraft:bedrock
+e minecraft:dirt
+f minecraft:water[level=0]
+g minecraft:grass_block[snowy=false]
+h minecraft:deepslate_coal_ore
+i minecraft:deepslate_diamond_ore
+j minecraft:gold_ore
+k minecraft:dandelion
+l minecraft:deepslate_redstone_ore[lit=false]
+layers
+y=0
+0|dddddddddddddddd
+^15
+y=1
+0|cccccccccccbbbcc
+^1
+2|cccccccccccccccc
+^1
+4|cccccchccccccccc
+^1
+6|cccccccccccccccc
+7|cccccccccciccccc
+^1
+9|cccccccccccccccc
+^1
+11|cccccccccccbbbcc
+12|ccccccccccbbbbcc
+^1
+14|cccccccccccbbbcc
+^1
+y=2
+0|ccccccbbbbbbbbbb
+^1
+2|cccccccbbbbbbbbb
+3|ccccccchccbbbbbb
+4|ccccccchcccccccb
+5|cccccchhcccccccb
+6|cccccccccccccccb
+^2
+9|ccccccbbbbbbbbbb
+10|ccccbbbbbbbbbbbb
+11|lcbbbbbbbbbbbbbb
+12|bbbbbbbbbbbbbbbb
+13|ccbbbbbbbbbbbbbb
+14|ccccbbbbbbbbbbbb
+15|cccccbbbbbbbbbbb
+y=3
+0|ccbbbbbbbbbbbbbb
+^2
+3|bbbbbbbbbbbbbbbb
+^2
+6|bbbbbbbbbbbccbbb
+7|bbbbbbbbbbbbbbbb
+8|aaabbbbbbbbbbbbb
+9|aaaabbbbbbbbbbbb
+^2
+12|aaaaabbbbbbbbbbb
+^2
+15|aaaaaabbbbbbbbbb
+y=4
+0|aaaaaaaaabbbbbbb
+^4
+5|aaaaaaaaaabbbbbb
+^1
+7|aaaaaaaaaabjjbbb
+8|aaaaaaaaabbbbbbb
+^6
+15|aaaaaaaaaabbbbbb
+y=5
+0|aaaaaaaaaaaaaaab
+^6
+7|aaaaaaaaaaaaaabb
+^1
+9|aaaaaaaaaaaaabbb
+10|aaaaaaaaaaaabbbb
+^1
+12|aaaaaaaaaaabbbbb
+13|aaaaaaaaaaaabbbb
+14|aaaaaaaaaaaaabbb
+15|aaaaaaaaaaaaaaab
+y=6
+0|aaaaaaaaaaaaaaae
+^6
+7|aaaaaaaaaaaaaaee
+^1
+9|aaaaaaaaaaaaaeee
+10|aaaaaaaaaaaaeeee
+^1
+12|aaaaaaaaaaaeeeee
+13|aaaaaaaaaaaaeeee
+14|aaaaaaaaaaaaaeee
+15|aaaaaaaaaaaaaaae
+y=7
+0|aaaaaaaaaaaaaaae
+^6
+7|aaaaaaaaaaaaaaee
+8|fffaaaaaaaaaaaee
+9|ffffaaaaaaaaaeee
+10|ffffaaaaaaaaeeee
+^1
+12|fffffaaaaaaeeeee
+13|fffffaaaaaaaeeee
+14|fffffaaaaaaaaeee
+15|ffffffaaaaaaaaae
+y=8
+0|.........aaaaaae
+^4
+5|..........aaaaae
+^1
+7|..........aaaaee
+8|.........aaaaaee
+9|.........aaaaeee
+10|.........aaaeeee
+^1
+12|.........aaeeeee
+13|.........aaaeeee
+14|.........aaaaeee
+15|..........aaaaae
+y=9
+0|...............g
+^6
+7|..............gg
+^1
+9|.............ggg
+10|............gggg
+^1
+12|...........ggggg
+13|............gggg
+14|.............ggg
+15|...............g
+y=10
+0|................
+^8
+9|.............k..
+10|................
+^5
+y=11..15
+0|................
+^15
+
+## Questions
+hills-01: What is the exact block state at x=14, y=9, z=12?
+hills-02: What is the exact block state at x=11, y=7, z=12?
+hills-03: What is the exact block state at x=0, y=1, z=11?
+hills-04: What is the exact block state at x=8, y=2, z=15?
+hills-05: How many blocks with id `minecraft:dirt` (any properties) are in the region?
+hills-06: How many blocks with id `minecraft:deepslate_coal_ore` (any properties) are in the region?
+hills-07: In the vertical column x=3, z=12, what is the y of the highest block that is not `minecraft:air`?
+hills-08: In the vertical column x=10, z=5, what is the y of the highest block that is not `minecraft:air`?
+hills-09: In the vertical column x=14, z=14, what is the y of the highest block that is not `minecraft:air`?
+hills-10: Which `minecraft:deepslate_coal_ore` block is nearest to the position x=2, y=10, z=6 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+hills-11: Give the bounding box of all `minecraft:water` blocks (any properties) as [xmin,ymin,zmin,xmax,ymax,zmax].
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

@@ -1,0 +1,5 @@
+numpy
+tiktoken
+tokenizers
+# optional, only for the gated API scripts in scripts/:
+# anthropic

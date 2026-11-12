@@ -1,0 +1,291 @@
+size 16 16 16
+origin 0 0 0
+palette
+a minecraft:stone
+b minecraft:deepslate[axis=y]
+c minecraft:air
+d minecraft:lava[level=0]
+e minecraft:tuff
+f minecraft:diorite
+g minecraft:andesite
+h minecraft:granite
+i minecraft:gravel
+j minecraft:moss_block
+k minecraft:deepslate_coal_ore
+l minecraft:dirt
+m minecraft:iron_ore
+n minecraft:pointed_dripstone[thickness=tip,vertical_direction=down,waterlogged=false]
+o minecraft:copper_ore
+p minecraft:deepslate_iron_ore
+q minecraft:deepslate_diamond_ore
+r minecraft:deepslate_redstone_ore[lit=false]
+layers
+y=0
+i3 b e6 b5 d
+i3 b e6 b6
+d4 b e4 d b6
+d5 b3 d6 b2
+b3 d2 b3 d2 b4 d2
+b3 d2 b3 d2 b6
+b3 d7 b6
+^1
+b3 d6 b7
+^1
+b3 d5 b8
+b3 d4 b9
+^1
+d7 b9
+d6 b10
+d5 b11
+y=1
+i3 b e6 b6
+^1
+d4 b e4 b7
+d5 b3 d8
+b3 d2 b3 d5 j d2
+b3 d3 b d3 b6
+b3 d7 b6
+^1
+b3 j d5 b7
+b3 d4 j d b7
+b3 d2 j d2 b8
+b3 d j d2 b9
+b3 d4 b9
+^1
+d6 b10
+d5 b11
+y=2
+i2 c2 e6 b6
+^1
+i c4 e4 b6 c
+c5 b7 c4
+c2 b2 c2 b3 c5 b2
+b4 c n c7 b3
+b5 c b c3 b6
+b4 c5 b7
+b3 c6 b7
+^1
+b3 c5 b8
+b4 c3 b9
+b16
+b5 c b10
+c2 b2 c3 b9
+b c6 b9
+y=3
+c5 e5 b6
+^1
+b c4 e4 b6 c
+b c2 b c b9 c2
+c2 b2 c4 b4 c3 b
+c b6 c7 b2
+b9 c5 b2
+b10 c3 b j b
+c j b2 c6 b6
+c2 b2 c5 b7
+b4 c4 q b7
+b6 r b9
+b16
+b7 k b8
+c2 b3 c2 b9
+b c2 b c4 b7 c
+y=4
+c2 n c2 e5 b6
+c5 e5 b6
+c5 e4 b7
+c5 j e2 b7 c
+c3 b c4 b6 c2
+c2 j b5 c2 b4 c b
+c b8 c2 b3 c b
+c2 b7 c3 b c2 b
+c3 b2 c9 b2
+c2 b2 c5 b7
+b16
+^2
+b7 k2 b7
+c b14 c
+c3 b c3 b8 c
+y=5
+b2 e c2 e5 b6
+^1
+c5 e5 b6
+c6 e3 b7
+c8 b7 c
+c4 b3 c2 b6 c
+c4 b4 c b3 p b c2
+c4 b4 c2 b2 p b c b
+c4 b4 c7 b
+c4 b6 c4 b2
+b15 c
+^1
+b14 j c
+b15 c
+^1
+c4 b4 k2 b5 c
+y=6
+a2 e c3 e4 b4 a2
+e3 n c2 e4 b4 a2
+b2 c3 e5 b6
+c6 e3 b7
+c8 a3 b5
+c5 a2 c2 a2 b4 c
+c4 f2 a c2 a2 b4 c
+c4 b3 c2 b5 c2
+c5 b3 c3 b3 c2
+b c3 b5 c7
+b14 c2
+^1
+b10 k b3 c b
+b8 k b k b4 c
+b8 k b5 e c
+c4 b4 k b6 c
+y=7
+a4 c2 e4 b2 a2 l a
+a4 c2 e4 b2 a4
+a4 c2 a10
+b3 a c2 a7 b3
+b3 a2 c3 a5 b3
+b3 a3 c2 a5 b2 c
+c3 f4 c2 a4 b2 c
+c2 n f4 c2 f a2 b3 c
+c3 f4 c3 b5 c
+g2 f b6 c2 b2 a c2
+g3 b7 c6
+g2 b11 a c a
+b10 k b3 c b
+b14 c b
+b13 c2 e
+b2 c3 b6 c5
+y=8
+a4 c a11
+^1
+a4 c2 a10
+a5 c a10
+b2 a3 c2 a7 b2
+b2 a4 c2 a6 b2
+b2 f4 c2 a6 b2
+b f6 c2 a6 b
+f6 a2 c2 a5 c
+g2 f a5 c3 a4 c
+g2 a5 j c3 a5
+g3 a5 c n c4 a2
+g3 a4 l c6 a2
+g4 a2 l2 c6 a2
+b3 c a2 l j c3 a3 e2
+b2 c3 a l c3 a3 b e2
+y=9
+a4 c a11
+^1
+a5 c a10
+^1
+a5 c2 a9
+a6 c2 a8
+^1
+g a5 c2 a8
+g a6 c2 a7
+g2 a6 c2 a6
+g2 a5 c3 a6
+g2 a2 m a2 c2 a7
+g3 a j a2 c a8
+g3 c2 j a c a8
+g2 c3 a l c l a7
+g2 c6 m a7
+y=10
+a4 c a11
+^1
+a16
+a5 c a10
+^1
+a5 c2 a9
+g a4 c2 a9
+g2 a3 c2 a9
+g2 a3 c3 a8
+g a5 c2 a8
+g a2 c5 a8
+a2 c6 a8
+f a c5 a9
+f2 c6 a8
+^1
+f c7 m a7
+y=11
+a3 c2 a11
+a4 c a11
+^1
+a5 c a10
+^1
+a5 c2 a9
+g2 a4 c a9
+g2 a3 c2 a9
+^1
+g a4 c2 a9
+a4 c3 a9
+a2 c4 a10
+f a c4 a5 m a4
+f c6 h2 a2 m2 a3
+f c3 n c2 h2 a3 m2 a2
+c3 a c4 h a7
+y=12
+a3 c2 a7 c a3
+a4 c a7 c a3
+^1
+a5 c a10
+^1
+a6 c a9
+g2 a4 c2 a8
+g3 a2 c2 a9
+g2 a3 c2 a9
+g a4 c a10
+a4 c2 a10
+a2 c3 a11
+a2 c a2 j a h a8
+f c2 a2 h4 a7
+f c2 a2 c2 h2 a4 f3
+c3 a c4 h a c2 a f3
+y=13
+i2 a c2 a3 o2 a6
+i a3 c a11
+a4 c a7 c a3
+a4 c2 a10
+a5 c a10
+g a4 c2 a9
+g3 a2 c2 a9
+^1
+g3 a2 c a10
+a5 c a10
+a4 c2 a10
+a2 c4 a10
+a2 c4 h3 a7
+f2 c5 h2 a4 f2 a
+f c6 h3 a f5
+c8 h2 a2 f4
+y=14
+i2 a2 c2 a3 o a6
+i a2 c2 a11
+a3 c2 a11
+^2
+g a j a c2 a10
+g3 a c2 a10
+^2
+c a4 c2 a9
+c a4 n c a9
+a5 c3 a8
+a3 c5 h a7
+f3 c5 h a4 f2 a
+f2 c n c4 h2 a f5
+c8 h2 a f5
+y=15
+i a3 c2 a10
+a3 c3 a10
+a2 c3 a11
+a c3 a12
+^1
+g c3 a12
+c5 a11
+c5 a10 c
+c2 g a c2 a9 c
+c2 a3 c2 a9
+c a5 c2 a8
+a7 c a8
+a6 h c h a7
+f3 a2 h2 c h a7
+f4 a h c2 h2 a2 f4
+f2 c6 h2 a3 f3

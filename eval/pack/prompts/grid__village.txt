@@ -1,0 +1,330 @@
+Below is a complete, exact description of a small Minecraft region of size 24x16x16 (x east, y up, z south) whose minimum corner is world position (0,0,0), so x ranges 0..23, y 0..15, z 0..15. Work only from this data; do not write or run code, and do not use any tools.
+
+## How to read the data
+`palette` maps ids to block states. After `layers`: one section per horizontal layer, bottom to top, headed `y=<n>`. Each section has one text row per z (first row z=0, increasing downward); within a row the cells run x=0,1,2,... left to right, separated by spaces. Coordinates are x (east), y (up), z (south), 0-based and local to the region; world coordinate = origin + local.
+
+## Data
+size 24 16 16
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:stone
+c minecraft:dirt
+d minecraft:grass_block[snowy=false]
+e minecraft:stone_bricks
+f minecraft:oak_planks
+g minecraft:oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+h minecraft:oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+i minecraft:rail[shape=east_west,waterlogged=false]
+j minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+k minecraft:oak_log[axis=y]
+l minecraft:gravel
+m minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+n minecraft:wall_torch[facing=south]
+o minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+p minecraft:chest[facing=west,type=single,waterlogged=false]
+q minecraft:crafting_table
+r minecraft:furnace[facing=west,lit=false]
+s minecraft:oak_door[facing=east,half=lower,hinge=left,open=false,powered=false]
+t minecraft:oak_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+u minecraft:wall_torch[facing=north]
+layers
+y=0
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+y=1
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+a j a a a j a a a j a a a j l a a j a a a j a a
+i i i i i i i i i i i i i i l i i i i i i i i i
+a j a a a j a a a j a a a j l a a j a a a j a a
+b b b b b b b b b b b b b b b b b b b b b b b b
+b b b b b b b b b b b b b b b b b b b b b b b b
+y=2
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+a j a n a j a a a n a a a j l n a j a a a n a a
+a a a a a a a a a a a a a a l a a a a a a a a a
+a j a a a j a a a j a a a j l a a j a a a j a a
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+y=3
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+a f a a a f a a a f a a a f l a a f a a a f a a
+a f a a a f a a a f a a a f l a a f a a a f a a
+a f a a a f a a a f a a a f l a a f a a a f a a
+c c c c c c c c c c c c c c c c c c c c c c c c
+c c c c c c c c c c c c c c c c c c c c c c c c
+y=4
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d e e e e e e e e e d d d d d d d d d d d d d
+d d e f f f f f f f e d d d d d d d d d d d d d
+d d e f f f f f f f e d d d d d d d d d d d d d
+d d e f f f f f f f e d d d d d d d d d d d d d
+d d e f f f f f f f e d d d d d d d d d d d d d
+d d e f f f f f f f e d d d d d d d d d d d d d
+d d e e e e e e e e e d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+d d d d d d d d d d d d d d d d d d d d d d d d
+y=5
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a k e e e e e e e k a a a a a a a a a a a a a
+a a e a a a a a a q e a a a a a a a a a a a a a
+a a e a a a a a a r e a a a a a a a a a a a a a
+a a s a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a p e a a a a a a a a a a a a a
+a a k e e e e e e e k a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=6
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a k e m e m e m e k a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a o a a a a a a a a a a a a a
+a a t a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a o a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a k e m e m e m e k a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=7
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a k e e e e e e e k a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e u a a a a a a e a a a a a a a a a a a a a
+a a k e e e e e e e k a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=8
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a k e e e e e e e k a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a k e e e e e e e k a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=9
+a a a a a a a a a a a a a a a a a a a a a a a a
+a h h h h h h h h h h h a a a a a a a a a a a a
+a a e e e e e e e e e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e e e e e e e e e a a a a a a a a a a a a a
+a g g g g g g g g g g g a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=10
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a h h h h h h h h h h h a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a g g g g g g g g g g g a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=11
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a h h h h h h h h h h h a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a a e a a a a a a a e a a a a a a a a a a a a a
+a g g g g g g g g g g g a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=12
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a h h h h h h h h h h h a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a g g g g g g g g g g g a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=13
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a f f f f f f f f f f f a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=14
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+y=15
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+a a a a a a a a a a a a a a a a a a a a a a a a
+
+## Questions
+village-01: What is the exact block state at x=3, y=2, z=11?
+village-02: What is the exact block state at x=14, y=5, z=7?
+village-03: What is the exact block state at x=4, y=7, z=8?
+village-04: What is the exact block state at x=9, y=4, z=9?
+village-05: How many blocks with id `minecraft:glass_pane` (any properties) are in the region?
+village-06: How many blocks with id `minecraft:oak_fence` (any properties) are in the region?
+village-07: In the vertical column x=6, z=5, what is the y of the highest block that is not `minecraft:air`?
+village-08: In the vertical column x=18, z=4, what is the y of the highest block that is not `minecraft:air`?
+village-09: Give the bounding box of all `minecraft:stone_bricks` blocks (any properties) as [xmin,ymin,zmin,xmax,ymax,zmax].
+village-10: Which `minecraft:wall_torch` block is nearest to the position x=7, y=1, z=10 by Manhattan distance (|dx|+|dy|+|dz|)? Give its position.
+village-11: Can you get from x=0, y=2, z=12 to x=23, y=2, z=12 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+village-12: Can you get from x=0, y=2, z=12 to x=12, y=2, z=12 moving only through `minecraft:air` blocks, one step at a time between blocks that share a face (no diagonals)? Both endpoints are air.
+village-13: A mine tunnel 3 wide and 3 high runs along the x axis through y=1..3, z=11..13, from x=0 to x=23. At exactly one x its whole 3x3 cross-section is filled by a collapse. Which x?
+village-14: The house has one door (two `minecraft:oak_door` halves). Give the position of its LOWER half.
+
+## Answer format
+Answer every question. Finish your reply with a block of exactly this form, one line per question id:
+
+ANSWERS
+<id>: <value>
+
+where <value> is JSON: a block state as a string ("minecraft:stone" or "minecraft:oak_stairs[facing=north,...]", full
+state exactly as it appears in the data), an integer, true/false, a position as [x,y,z], a list of positions as
+[[x,y,z],...] (empty list [] if none), or a box as [xmin,ymin,zmin,xmax,ymax,zmax]. All positions are world
+coordinates. If you cannot determine an answer, still give your best single guess.

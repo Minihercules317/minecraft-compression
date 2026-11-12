@@ -1,0 +1,17 @@
+{
+ "arm": "rle_flat",
+ "world": "factory",
+ "agent": "a15f74421afbe528b",
+ "model": "claude-sonnet-5-5",
+ "completed": true,
+ "api_responses": 2,
+ "resumed_after_limit": true,
+ "tool_calls": 0,
+ "input_tokens": 63897,
+ "output_tokens": 28312,
+ "real_prompt_tokens_as_read": 5734,
+ "proxy_prompt_tokens_as_read": 2097,
+ "proxy_prompt_tokens_raw": 1994,
+ "protocol_violations": [],
+ "seen_ok": true
+}

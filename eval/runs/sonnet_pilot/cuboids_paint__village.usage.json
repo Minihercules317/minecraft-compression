@@ -1,0 +1,17 @@
+{
+ "arm": "cuboids_paint",
+ "world": "village",
+ "agent": "a9c92cea321c1a9ea",
+ "model": "claude-sonnet-5-5",
+ "completed": true,
+ "api_responses": 3,
+ "resumed_after_limit": true,
+ "tool_calls": 0,
+ "input_tokens": 99869,
+ "output_tokens": 2071,
+ "real_prompt_tokens_as_read": 5399,
+ "proxy_prompt_tokens_as_read": 2064,
+ "proxy_prompt_tokens_raw": 1831,
+ "protocol_violations": [],
+ "seen_ok": true
+}

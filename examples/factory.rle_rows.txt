@@ -1,0 +1,231 @@
+size 24 8 24
+origin 0 0 0
+palette
+a minecraft:air
+b minecraft:smooth_stone
+c gtceu:tin_cable
+d gtceu:cupronickel_coil_block
+e gtceu:heat_proof_casing
+f gtceu:bronze_fluid_pipe
+g gtceu:electric_blast_furnace[facing=north]
+h gtceu:lv_energy_input_hatch[facing=south]
+i gtceu:lv_input_bus[facing=north]
+j gtceu:lv_output_bus[facing=north]
+k gtceu:muffler_hatch[facing=up]
+l gtceu:bronze_drum
+m gtceu:lv_assembler[facing=west]
+n gtceu:lv_bender[facing=east]
+o gtceu:lv_centrifuge[facing=east]
+p gtceu:lv_chemical_reactor[facing=east]
+q gtceu:lv_compressor[facing=east]
+r gtceu:lv_electric_furnace[facing=west]
+s gtceu:lv_electrolyzer[facing=west]
+t gtceu:lv_extruder[facing=west]
+u gtceu:lv_lathe[facing=east]
+v gtceu:lv_macerator[facing=east]
+w gtceu:lv_ore_washer[facing=west]
+x gtceu:lv_wiremill[facing=west]
+y gtceu:kanthal_coil_block
+z gtceu:lv_fluid_solidifier[facing=north]
+aa gtceu:lv_steam_turbine[facing=east]
+layers
+y=0
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+b24
+y=1
+a24
+a24
+c aa c20 a2
+c a3 c a4 c a4 c a4 c a4
+c a2 v c a3 o c a3 v c a3 o c a4
+c a3 c a4 c a4 c a4 c a4
+c a3 c r a3 c s a3 c a r a2 c s a3
+c a3 c a4 c a4 c a4 c a4
+c a2 q c a3 p c a3 q c a3 p c a4
+c a3 c a4 c a9 c a4
+c a3 c x a3 c w a3 c x a3 c w a3
+c a3 c a4 c a4 c a4 c a4
+c a2 n c a3 u c a3 n c a3 u c a4
+c a3 c a4 c a4 c a4 c a4
+c a3 c m a3 c t a3 c m a3 c t a3
+c a5 z a17
+c l f20 l a
+c a23
+c a23
+c a i g j a3 i g j a3 i g j a7
+c a e3 a3 e3 a3 e3 a7
+c a e h e a3 e h e a3 e h e a7
+c17 a7
+a24
+y=2
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a2 d3 a3 d3 a3 d3 a7
+a2 d a d a3 d a d a3 d a d a7
+a2 d3 a3 d3 a3 y d2 a7
+a24
+a24
+y=3
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a2 d3 a3 d3 a3 d3 a7
+a2 d a d a3 d a5 d a d a7
+a2 d3 a3 d3 a3 d3 a7
+a24
+a24
+y=4
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a2 e3 a3 e3 a3 e3 a7
+a2 e k e a3 e k e a3 e k e a7
+a2 e3 a3 e3 a3 e3 a7
+a24
+a24
+y=5
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+y=6
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+y=7
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24
+a24

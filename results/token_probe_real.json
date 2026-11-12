@@ -1,0 +1,105 @@
+{
+ "model": "claude-sonnet-5-5",
+ "calibration": [
+  1985,
+  167
+ ],
+ "files": {
+  "01_letters_spaced": {
+   "real": 503,
+   "cl100k": 500,
+   "o200k": 500,
+   "claude_legacy": 500
+  },
+  "02_letters_packed": {
+   "real": 380,
+   "cl100k": 244,
+   "o200k": 245,
+   "claude_legacy": 257
+  },
+  "03_same_letter_packed": {
+   "real": 504,
+   "cl100k": 80,
+   "o200k": 80,
+   "claude_legacy": 60
+  },
+  "04_dots_packed": {
+   "real": 62,
+   "cl100k": 21,
+   "o200k": 21,
+   "claude_legacy": 40
+  },
+  "05_two_letter_ids_spaced": {
+   "real": 964,
+   "cl100k": 563,
+   "o200k": 542,
+   "claude_legacy": 605
+  },
+  "06_rle_runs": {
+   "real": 1482,
+   "cl100k": 1000,
+   "o200k": 1000,
+   "claude_legacy": 1000
+  },
+  "07_rle_runs_star": {
+   "real": 1984,
+   "cl100k": 1498,
+   "o200k": 1498,
+   "claude_legacy": 1928
+  },
+  "08_numbers_spaced": {
+   "real": 984,
+   "cl100k": 980,
+   "o200k": 980,
+   "claude_legacy": 500
+  },
+  "09_numbers_comma": {
+   "real": 983,
+   "cl100k": 980,
+   "o200k": 980,
+   "claude_legacy": 980
+  },
+  "10_ranges_spaced": {
+   "real": 1984,
+   "cl100k": 1980,
+   "o200k": 1980,
+   "claude_legacy": 1500
+  },
+  "11_padded3_packed": {
+   "real": 503,
+   "cl100k": 500,
+   "o200k": 500,
+   "claude_legacy": 592
+  },
+  "12_vanilla_states": {
+   "real": 2002,
+   "cl100k": 1159,
+   "o200k": 1202,
+   "claude_legacy": 1463
+  },
+  "13_modded_states": {
+   "real": 2767,
+   "cl100k": 1709,
+   "o200k": 1720,
+   "claude_legacy": 1987
+  },
+  "14_json_cells": {
+   "real": 3152,
+   "cl100k": 1941,
+   "o200k": 1973,
+   "claude_legacy": 2226
+  },
+  "15_mcmcp_box_json": {
+   "real": 1506,
+   "cl100k": 1401,
+   "o200k": 1401,
+   "claude_legacy": 1420
+  },
+  "16_short_words_spaced": {
+   "real": 1161,
+   "cl100k": 580,
+   "o200k": 580,
+   "claude_legacy": 580
+  }
+ }
+}

@@ -9,6 +9,9 @@ real), losslessness, speed, and a ground-truth spatial-reasoning eval.
 
 Nothing here is a Minecraft mod; it is a standalone Python study (numpy + two tokenizer libraries).
 
+Written by Claude (Claude Code), November 2026: the code, experiments and write-ups. The project owner set the
+question and direction and reviewed the results.
+
 ## Setup
 
 ```bash
@@ -18,7 +21,8 @@ uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
 
 `./run.sh` runs any script or module with `PYTHONPATH=src` and the local venv. No global packages are needed.
 The first tokenizer use downloads two public BPE vocabularies via `tiktoken`; `vendor/claude-legacy-tokenizer.json`
-is Anthropic's published Claude-2-era tokenizer (obtained from the `Xenova/claude-tokenizer` mirror on Hugging Face).
+is Anthropic's published Claude-2-era tokenizer (obtained from the `Xenova/claude-tokenizer` mirror on Hugging Face;
+byte-identical to the copy the MIT-licensed Anthropic Python SDK shipped, see `vendor/NOTICE`).
 
 ## Reproduce every result
 
@@ -102,3 +106,7 @@ from mcspatial import evals; from mcspatial.encoders import by_name
 w = evals.eval_worlds()['factory']
 print(by_name('cuboids_paint').encode(w))"
 ```
+
+## Licence
+
+MIT, see `LICENSE`.
